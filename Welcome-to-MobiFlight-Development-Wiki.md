@@ -1,4 +1,4 @@
-# Welcome to MobiFlight Development Wiki
+
 
 This Wiki is intended for all people who want to contribute to MobiFlight as a Developer. So if you are one of these people, then **I right away want to say thank you** for your time and effort that you will put into it.
 
