@@ -21,11 +21,14 @@ Alright, please take the time and check the following tools and set up your Mobi
 
 ### Setup Development Environment
 
-This is what you need:
+This is what you need to download and install:
 
 * .NET Framework 4.5+
 * Visual Studio Community 2019
 * Visual Studio Code
+* Arduino IDE
 * Git Client
+
+### Clone the MobiFlight Connector Repository
 
 See [[How to develop a new output device]]
