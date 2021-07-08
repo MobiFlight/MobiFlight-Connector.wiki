@@ -156,13 +156,13 @@ If you have questions or comments, be sure to join us in the Mobiflight forum an
  
 ### GLOSSARY OF TERMS
 		
-Boolean, bool	A type of variable that represents one bit of information and therefore only takes values of 1 or 0.  Also interpreted as True or False, or as ON or OFF. Extensively used to represent the state of switches, LEDs, or even entire systems.  It is the building block of binary logic.
+**Boolean, bool**	A type of variable that represents one bit of information and therefore only takes values of 1 or 0.  Also interpreted as True or False, or as ON or OFF. Extensively used to represent the state of switches, LEDs, or even entire systems.  It is the building block of binary logic.
 	
-LVAR	“Local Variables” created by the mod airplane designers, often used to provide support for functions not included in the simulator
+**LVAR	**“Local Variables” created by the mod airplane designers, often used to provide support for functions not included in the simulator
 
-RPN	“Reverse Polish Notation” Scripting language used in MSFS to program events, characterized by its reverse order notation, where numbers are entered first and the operands last
+**RPN	**“Reverse Polish Notation” Scripting language used in MSFS to program events, characterized by its reverse order notation, where numbers are entered first and the operands last
 
-WASM	“WebAssembly” is a new type of code that can be run in modern web browsers — it is a low-level assembly-like language with a compact binary format that runs with near-native performance
+**WASM	**“WebAssembly” is a new type of code that can be run in modern web browsers — it is a low-level assembly-like language with a compact binary format that runs with near-native performance
 
 
 ### ONLINE RESOURCES REFERENCE
