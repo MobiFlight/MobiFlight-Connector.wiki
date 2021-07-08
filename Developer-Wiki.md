@@ -31,4 +31,60 @@ This is what you need to download and install:
 
 ### Clone the MobiFlight Connector Repository
 
+## Getting started with your development environment
+
+### IDE
+You need to download the current Arduino IDE at:
+[https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
+
+#### IDE Settings
+We have to make sure that your Arduino IDEs finds the libraries that are in the MobiFlight repository.
+Therefore we create a sym link (actually a junction) of the "libraries" folder into your sketchbook folder.
+Also the Build script for the firmware needs to find your arduino compiler.
+
+Find more information on how to create junctions on Windows 7 or Windows 10 [using the LinkShell Extension](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html)
+
+* Create a junction from the External Libraries inside the users sketchbook-folder (see settings) and name it "libraries" - Now all libraries should be found when compiling.
+* Create a junction "arduino" from the Arduion IDE folder (e.g. arduino-1.8.0) inside "FirmwareSource" folder
+
+### External Libraries
+MobiFlight relies on a couple of publicly avaialble libraries. As long as we don't use submodules or subtree the libraries are fully included in the repository.
+
+**FirmwareSource/libraries**
+
+* AccelStepper - The library for the steppers with acceleration
+* Button - A library for software debounced buttons
+* CmdMessenger - The main communication library between PC and Arduino (bi-directional)
+* EEPROMEx - The library for writing and reading the configuration to and from the EEPROM section
+* LedControl - The library for controlling the LED modules
+* MF_Modules - Mainly wrapper classes around the original libraries
+* RotaryEncoderAcelleration - The rotary encoder library
+* TicksPerSecond - To measure time, needed for the energy saving mode
+
+### MobiFlight Libraries
+
+**FirmwareSource/libraries/MFModules**
+
+### MobiFlight Main Sketch
+
+* FirmwareSource/mobiflight_mega - for the MEGA2560
+* FirmwareSource/mobiflight_micro - for the Pro Micro
+* FirmwareSource/mobiflight_uno - for the Uno
+
+### Building the firmware
+Use the build script at /Build/build-firmware.bat and pass in three parameters
+
+1. The solution directory, the base folder where the Mobiflight project resides in, e.g. D:\MobiFlight
+2. The version, a string in format X_Y_Z, e.g. 1_7_1 for version 1.7.1 
+
+```
+D:\MobiFlight\Build > build-firmware.bat D:\MobiFlight 1_7_1
+```
+
+This will build the MobiFlight firmware for all supported platforms.
+
+---
+I am currently updating to 1.8.0 - once this is tested, let us all use this version
+---
+
 See [[How to develop a new output device]]
