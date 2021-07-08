@@ -38,10 +38,12 @@ will normally be shown the same way in our documented scripts.  Also, the units 
 
 9. Do notice some variables and event names have a > sign after the opening parenthesis.  This means to write a value to this variable or in the case of events, execute this event.  Be careful when transcribing code as it is very easy to miss entering the > and it is very hard to spot the error.  Examples follow:
 
-`(L:my_var) ++ (>L:my_var)	read my_var, increase value by 1, store in same variable`
-`1 (>L:ASCRJ_FCP_APPR)  	set the variable to a value of 1`
-`(>K:AP_AIRSPEED_ON)   	execute the autopilot air speed on event`
-`1000 (>K:AP_ALT_VAR_INC)	use parameter 1000 to execute autopilot altitude increase`
+```
+(L:my_var) ++ (>L:my_var)	read my_var, increase value by 1, store in same variable
+1 (>L:ASCRJ_FCP_APPR)  	        set the variable to a value of 1
+(>K:AP_AIRSPEED_ON)   	        execute the autopilot air speed on event
+1000 (>K:AP_ALT_VAR_INC)	use parameter 1000 to execute autopilot altitude increase
+```
 
 10. Do use unique names.  Each event name to be used in the wasm module must be unique within the context of the events.txt list of events.  Bear in mind that there are already over 2,200 documented event names.  To prevent unintended duplicate names, it is suggested to prefix all your events with the target airplane, for example
 
