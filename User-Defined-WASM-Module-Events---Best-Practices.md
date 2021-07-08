@@ -2,7 +2,7 @@ _Prepared by Jaime Leon_
 
 ## GENERAL DOS AND DON’TS
 
-1. Do learn RPN.  You will need to learn a little about this topic to understand the scripts used in MSFS.  The scripting language used by MSFS is called RPN (“Reverse Polish Notation”).  It is the way old HP engineering calculators worked, where numbers (or variables) are entered first and then the operand to be executed is entered last.  The evaluation of RPN scripts is done using a stack operation analogy.  See the RPN scripting reference down below.  Just to get a feel, the following example reads a variable value in feet and adds 100.
+1. **Do learn RPN.**  You will need to learn a little about this topic to understand the scripts used in MSFS.  The scripting language used by MSFS is called RPN (“Reverse Polish Notation”).  It is the way old HP engineering calculators worked, where numbers (or variables) are entered first and then the operand to be executed is entered last.  The evaluation of RPN scripts is done using a stack operation analogy.  See the RPN scripting reference down below.  Just to get a feel, the following example reads a variable value in feet and adds 100.
 ```
 (A: PLANE ALTITUDE, feet) 100 +
 ```
