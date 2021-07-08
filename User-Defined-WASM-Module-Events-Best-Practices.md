@@ -20,21 +20,21 @@ _Version 0.22_
 
 7. Variables and in-sim events (not wasm module events) names are enclosed in parenthesis.  No space after the opening, nor space before the closing parenthesis.  A variable will have a type (like A:, L:, H:, I:, M:, O:, etc), followed by the variable name, followed by an optional index (:1), followed by a comma, and followed by the optional units (percent, percent over 100, second, feet, mhz, khz, number, enum, bool, etc.).  As an example:  
 
-     `(A:ENGINE ANTI ICE:1, Bool) `
+(A:ENGINE ANTI ICE:1, Bool)
 
 is an A type variable (or “Avar”), whose name is ENGINE ANTI ICE, it is being accessed with an index of 1, and the variable is a Boolean (only takes 0 and 1 values).  The space after the comma is optional.
 
 8. **Do note that event and script names are not case sensitive**.  The event names may contain any combination of letters and numbers, including spaces and underscores.  The letters in the name are not case sensitive, but the variable types are required to be in upper case.  So, for example:
 
-     `MY_EVENT_NAME#0 (>L:MYVARIABLE_NAME)`
+MY_EVENT_NAME#0 (>L:MYVARIABLE_NAME)
 
 is the same name and code as the following:
 
-     `my_evenT_name#0 (>L:myVaRiaBle_Name)`
+my_evenT_name#0 (>L:myVaRiaBle_Name)
 
 Note the upper case “L” in the variable type is required.  The rest is not case sensitive.  Although not strictly necessary, we follow the case use (upper or lower) in the same way a variable is presented in MSFS. For example: 
 
-     `(L:XMLVAR_Pitot_1, bool)`
+(L:XMLVAR_Pitot_1, bool)
 
 will normally be shown the same way in our documented scripts.  Also, the units are not case sensitive: bool, Bool, and BOOL are all equivalent.
 
