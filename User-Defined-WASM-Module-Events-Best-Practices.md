@@ -26,11 +26,11 @@ is an A type variable (or “Avar”), whose name is ENGINE ANTI ICE, it is bein
 
 8. **Do note that event and script names are not case sensitive**.  The event names may contain any combination of letters and numbers, including spaces and underscores.  The letters in the name are not case sensitive, but the variable types are required to be in upper case.  So, for example:
 
-     `MY_EVENT_NAME#0 (>L:MYVARIABLE_NAME)`
+`MY_EVENT_NAME#0 (>L:MYVARIABLE_NAME)`
 
 is the same name and code as the following:
 
-     `my_evenT_name#0 (>L:myVaRiaBle_Name)`
+`my_evenT_name#0 (>L:myVaRiaBle_Name)`
 
 Note the upper case “L” in the variable type is required.  The rest is not case sensitive.  Although not strictly necessary, we follow the case use (upper or lower) in the same way a variable is presented in MSFS. For example: 
 
