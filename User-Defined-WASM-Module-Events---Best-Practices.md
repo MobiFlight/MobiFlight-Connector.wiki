@@ -4,9 +4,7 @@ _Prepared by Jaime Leon_
 
 1. Do learn RPN.  You will need to learn a little about this topic to understand the scripts used in MSFS.  The scripting language used by MSFS is called RPN (“Reverse Polish Notation”).  It is the way old HP engineering calculators worked, where numbers (or variables) are entered first and then the operand to be executed is entered last.  The evaluation of RPN scripts is done using a stack operation analogy.  See the RPN scripting reference down below.  Just to get a feel, the following example reads a variable value in feet and adds 100.
 
-`
 	(A: PLANE ALTITUDE, feet) 100 +
-`
 
 2. Do use the file events.user.txt to test your events.  This file is located in the wasm module folder under the Community folder of MSFS.  It has the same format as events.txt located in the same folder.  A template named "events.user.txt.inactive" is provided in the wasm installation for your convenience.  You can just rename by remove the ".inactive" from the name to use it.   Your events.user.txt file will remain untouched during any wasm module or events update.
 
