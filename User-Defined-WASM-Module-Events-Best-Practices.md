@@ -48,7 +48,7 @@ _Version 0.22_
 
      `1000 (>K:AP_ALT_VAR_INC)`		use parameter 1000 to execute autopilot altitude increase
 
-10. `Do use unique names.`  Each event name to be used by the wasm module must be unique within the context of the events.txt list of events.  Bear in mind that there are already over 2,200 documented event names.  When duplicate names exist, the latter definition will always overwrite the earlier definition, leading to potentially undesirable results.  To prevent unintended duplicate names, it is suggested to prefix all your events with the target airplane, for example
+10. **Do use unique names.**  Each event name to be used by the wasm module must be unique within the context of the events.txt list of events.  Bear in mind that there are already over 2,200 documented event names.  When duplicate names exist, the latter definition will always overwrite the earlier definition, leading to potentially undesirable results.  To prevent unintended duplicate names, it is suggested to prefix all your events with the target airplane, for example
 
      `WT_CJ4_AUTOPILOT_MASTER_ON`  or  `TBM930_PULSE_SWITCH_ON`  
 
