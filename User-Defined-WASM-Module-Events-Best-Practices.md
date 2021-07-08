@@ -168,21 +168,17 @@ WASM	“WebAssembly” is a new type of code that can be run in modern web brows
 ### ONLINE RESOURCES REFERENCE
 
 RPN Scripting (prepar3d): 
-[https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html)
+   [https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html)
 
 Community online events spreadsheet repository:
-
-[https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing)
+   [https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing)
 
 Mobiflight web page:
-
-[https://www.mobiflight.com/en/index.html](https://www.mobiflight.com/en/index.html)
+   [https://www.mobiflight.com/en/index.html](https://www.mobiflight.com/en/index.html)
 
 Mobiflight Github:
-
-[https://github.com/Mobiflight/MobiFlight-Connector](https://github.com/Mobiflight/MobiFlight-Connector)
+   [https://github.com/Mobiflight/MobiFlight-Connector](https://github.com/Mobiflight/MobiFlight-Connector)
 
 Mobiflight Discord server:
-
-[https://discord.gg/99vHbK7](https://discord.gg/99vHbK7)
+   [https://discord.gg/99vHbK7](https://discord.gg/99vHbK7)
 
