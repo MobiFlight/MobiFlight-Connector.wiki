@@ -17,11 +17,15 @@ All sources are available in the MobiFlight Github-Repository.
 
 ## Let's get started with development
 
+Alright, please take the time and check the following tools and set up your MobiFlight Development Environment
+
+### Setup Development Environment
+
 This is what you need:
 
 * .NET Framework 4.5+
-* MS Visual Studio Express C#
-* Official Arduino IDE
-* WinRAR
+* Visual Studio Community 2019
+* Visual Studio Code
+* Git Client
 
 See [[How to develop a new output device]]
