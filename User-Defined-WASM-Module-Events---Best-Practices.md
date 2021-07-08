@@ -91,7 +91,7 @@ The MF wasm allows the user to automatically create, read and write to L type va
 
 1.	Create a script in events.user.txt that writes the desired values to your Lvar.  It can be anything.  As an example, we can use the following script to toggle a Boolean variable called (L:MY_COUNTER) from 0 to 1 and back to 0, every time the event is executed.  Other examples are given below.
 
-MY_EVENT#(L:MY_COUNTER, Bool) ! (>L:MY_COUNTER, Bool)
+`MY_EVENT#(L:MY_COUNTER, Bool) ! (>L:MY_COUNTER, Bool)`
 
 2.	Add one line to your msfs2020_eventids_user.cip file with the name of your new event: 
 
@@ -101,7 +101,7 @@ MY_EVENT
 
 4.	Create an output configuration to read your Lvar.  Specify SimConnect (MSFS2020) and enter directly into the Variable field the name of your variable.  No need to select anything in the Group or Preset fields.
 
-(L:MY_COUNTER, bool)
+`(L:MY_COUNTER, bool)`
 
 5.	That’s it.  You may need to press Stop and Run to refresh the variables being monitored by the wasm module.  Test your setup.  Pressing the button should now show the Flight Sim value of the output config alternating between 0 and 1. 
 
@@ -111,10 +111,12 @@ MY_EVENT
 ## MORE CODE EXAMPLES OF POSSIBLE USE CASES
 
 Counter button 0 to 5 with wraparound
-`MY_TOGGLE_EVENT3#(L:MY_COUNTER3) ++ 5 % (>L:MY_COUNTER3)`
+`
+MY_TOGGLE_EVENT3#(L:MY_COUNTER3) ++ 5 % (>L:MY_COUNTER3)`
 
 Counter encoder 0 to 5 without wraparound
-`MY_COUNTER4_INC#(L:MY_COUNTER4) ++ 5 min (>L:MY_COUNTER4) `
+`
+MY_COUNTER4_INC#(L:MY_COUNTER4) ++ 5 min (>L:MY_COUNTER4) `
 `MY_COUNTER4_DEC#(L:MY_COUNTER4) -- 0 max (>L:MY_COUNTER4)`
 
 Counter encoder 0 to 9 with wraparound (clockwise event and counter clockwise event)
