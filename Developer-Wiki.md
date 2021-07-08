@@ -31,13 +31,11 @@ This is what you need to download and install:
 
 ### Clone the MobiFlight Connector Repository
 
-## Getting started with your development environment
 
-### IDE
+### Configure Arduino IDE
 You need to download the current Arduino IDE at:
 [https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
 
-#### IDE Settings
 We have to make sure that your Arduino IDEs finds the libraries that are in the MobiFlight repository.
 Therefore we create a sym link (actually a junction) of the "libraries" folder into your sketchbook folder.
 Also the Build script for the firmware needs to find your arduino compiler.
@@ -48,7 +46,7 @@ Find more information on how to create junctions on Windows 7 or Windows 10 [usi
 * Create a junction "arduino" from the Arduion IDE folder (e.g. arduino-1.8.0) inside "FirmwareSource" folder
 
 ### External Libraries
-MobiFlight relies on a couple of publicly avaialble libraries. As long as we don't use submodules or subtree the libraries are fully included in the repository.
+MobiFlight relies on a couple of publicly available libraries. As long as we don't use submodules or subtree the libraries are fully included in the repository.
 
 **FirmwareSource/libraries**
 
@@ -67,9 +65,7 @@ MobiFlight relies on a couple of publicly avaialble libraries. As long as we don
 
 ### MobiFlight Main Sketch
 
-* FirmwareSource/mobiflight_mega - for the MEGA2560
-* FirmwareSource/mobiflight_micro - for the Pro Micro
-* FirmwareSource/mobiflight_uno - for the Uno
+* FirmwareSource/mobiflight.ino - for the MEGA2560
 
 ### Building the firmware
 Use the build script at /Build/build-firmware.bat and pass in three parameters
@@ -82,9 +78,5 @@ D:\MobiFlight\Build > build-firmware.bat D:\MobiFlight 1_7_1
 ```
 
 This will build the MobiFlight firmware for all supported platforms.
-
----
-I am currently updating to 1.8.0 - once this is tested, let us all use this version
----
 
 See [[How to develop a new output device]]
