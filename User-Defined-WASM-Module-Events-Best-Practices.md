@@ -86,70 +86,9 @@ _Version 0.22_
 
 20. **Do contribute to our community.**  Once you have successfully tested an event, you are encouraged to contribute to the community by posting your events to the online spreadsheet repository.  The address is down below in the Online References.  If you don’t feel confortable doing this, you could instead post your findings in the MSFS2020 wasm module channel of the Mobiflight Discord server.  Someone will be able to add your findings to the online spreadsheet or help you do it.  When you make changes or additions to the spreadsheet, please post a message on the channel to let everyone know of the incoming changes.
 
-### DEVELOPER’S MODE, MODEL BEHAVIORS AND CONSOLE SCREEN
-
-This section is a very brief discussion of the Developer’s Mode of MSFS2020 and the parts of it that we use in searching and testing events.  The simulator provides a special user interface for development called Developer’s Mode.  It is activated from the Options menu of the simulator.  Once activated, a new menu will appear at the top bar of the simulator window.  Developer’s Mode gives you access to tools that allow you to see the inner workings of the simulator.  The Model Behaviors and the Console windows are two important components of Developer’s mode and are opened from the Window menu of the Developer’s Mode menu.
-
-First, the **Console** screen displays all the errors, warnings and messages generated internally by the simulator.  This window allows you to monitor what is being executed by MSFS.  The code sent by the Mobiflight wasm module to the simulator will appear as part of the error messages in the Console.  This can be very helpful in confirming that the instructions are well received by MSFS.  Also, the console will display any error messages related to problems encountered with the code received.
-
-**Model Behaviors** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
-
-The **Component Search** feature is used to find any component that has the search keyword in its name.  For example, entering the word “engine” will show as result all the components related to the airplane’s engines.  Additionally, a Templates filter can also be used to narrow down the search for particular templates.  For example, I like to enter the word “code” in the templates filter, so that all of the templates that contain this word will be highlighted in yellow, and all of the sections containing “code” in their name will show in red color, including the code. 
-
-The **Mouserect** section displays all the mouse interactions that the simulator does for a particular component selected.  It is located at the very bottom of the Model Behaviors window and it can be essential in tracking what code is being executed by MSFS.  
-
-Within the Mouserect section there is another subsection called Logger.  The Logger can display the status of any variables and events involved in the component selected.  It is very useful when tracking how variables behave in the simulator.  One mouse click on the in-sim control will immediately show in the Logger, confirming that you have selected the desired configuration.
-
-The Model Behaviors window has another tab called _“Local Variables”_.  There you can find a long list of all the local variables or Lvars currently being used by MSFS with their respective value.  This can be also useful in tracking how a certain Lvar changes in value when doing a particular action in the simulator.  It has a filter that allows us to search for variables containing certain text in their name.  For example, this feature is useful to monitor your own Lvars from the simulator side.
-
-### USER DEFINED L VARIABLES
-
-Wouldn't you like to create your own variables?  The MF wasm allows the user to automatically create, read and write to L: type variables (“Lvars”) for his or her own use.  These user Lvars are typically used for precondition evaluation in internal control of Mobiflight configurations.  This technique is very similar to the use of user offsets in FSUIPC.  Here is a brief explanation of the steps you need to follow:
-
-1. Create a script in events.user.txt that writes the desired values to your Lvar.  It can be anything.  As an example, let's use the following script to toggle a Boolean variable called `(L:MY_COUNTER)` from 0 to 1 and back to 0, every time the event is executed.  Other examples of possible use cases are given futher below.
-
-     `MY_EVENT#(L:MY_COUNTER, Bool) ! (>L:MY_COUNTER, Bool)`
-
-2. Add one line to your msfs2020_eventids_user.cip file with the name of your new event: 
-
-     `MY_EVENT`
-
-3. Create an input configuration.  Your event will need to be triggered from a Mobiflight input configuration.  It can be a button or an encoder depending on what you need to do.  This example is more suited for a button, so select a button from your board configuration.  Select MSFS2020 Events, Group: User and select your event name MY_EVENT as your “On Press” event.
-
-4. Create an output configuration to read your Lvar.  Specify SimConnect (MSFS2020) and enter directly into the Variable field the name of your variable.  No need to select anything in the Group or Preset fields.
-
-     `(L:MY_COUNTER, bool)`
-
-5. Save all your work and restart MSFS or use the touch command to have your new script recognized by the simulator.
-
-6. In Mobiflight, you may need to press Stop and Run in MF to refresh the variables being monitored by the wasm module.  
-
-7. Test your setup.  Pressing the button should now show the Flight Sim value of the output config alternating between 0 and 1.  When first testing a new event, I have found it is necessary to restart Mobiflight.
-
-8. You can now use this value to drive preconditions for other input or output configurations in the same way FSUIPC user offsets were used in the past.
-
-It is also possible to monitor the values of your Lvars from the simulator side, by looking at the Local Variables tab, in the Model Behaviors window.  If you named your variables with a unique prefix like “MY_”, it is even easier to find them by entering “my_” in the search filter.
-
-### MORE CODE EXAMPLES OF POSSIBLE USE CASES
-
-     Counter button 0 to 4 with wraparound
-
-     `MY_TOGGLE_EVENT3#(L:MY_COUNTER3) ++ 5 % (>L:MY_COUNTER3)`
-
-     Counter encoder 0 to 5 without wraparound (clockwise and counter clockwise event)
-
-     `MY_COUNTER4_INC#(L:MY_COUNTER4) ++ 5 min (>L:MY_COUNTER4) `
-     `MY_COUNTER4_DEC#(L:MY_COUNTER4) -- 0 max (>L:MY_COUNTER4)`
-
-     Counter encoder 0 to 8 with wraparound (clockwise and counter clockwise event)
-
-     `MY_COUNTER5_INC#(L:MY_COUNTER5) ++ 9 % (>L:MY_COUNTER5)`
-     `MY_COUNTER5_DEC#(L:MY_COUNTER5) 0 > if{ (L:MY_COUNTER5) -- (>L:MY_COUNTER5) } els{ 8 (>L:MY_COUNTER5) }`
-
-
 ### CONCLUSION
 
-Hopefully, this not-as-short-as-expected document was able to cover the basics and answer some of your questions on how to start searching and testing for simulator events for use in your panels, as well as how to use Lvars for your own internal panel control.  This search, testing and recording of simulator events is an ongoing effort of the Mobiflight community, so that other members can benefit from our previous accumulated experiences and be able to build panels or home cockpits for flight simulation more easily.  
+  This search, testing and recording of simulator events is an ongoing effort of the Mobiflight community, so that other members can benefit from our previous accumulated experiences and be able to build panels or home cockpits for flight simulation more easily.  
 
 If you have questions or comments, be sure to join us in the Mobiflight forum and the Mobiflight Discord server, where you will be able to find help from more experienced members and the latest news about this excellent piece of software.
 
