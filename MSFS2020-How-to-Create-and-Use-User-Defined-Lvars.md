@@ -16,7 +16,7 @@ Wouldn't you like to create your own variables?  The MF wasm allows the user to 
 
      `(L:MY_COUNTER, bool)`
 
-5. Save all your work and restart MSFS or use the touch command to have your new script recognized by the simulator.
+5. Save all your work and restart MSFS or use the touch command to have your new script recognized by the WASM module.
 
 6. In Mobiflight, you may need to press Stop and Run in MF to refresh the variables being monitored by the wasm module.  
 
