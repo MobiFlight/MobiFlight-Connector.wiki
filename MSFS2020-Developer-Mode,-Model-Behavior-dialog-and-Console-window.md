@@ -8,11 +8,13 @@ First, the **Console** screen displays all the errors, warnings and messages gen
 
 **Model Behavior dialog** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
 
-![image](https://user-images.githubusercontent.com/2587818/125200585-74e23e80-e274-11eb-97c4-ba3c35410269.png)
+![image](https://user-images.githubusercontent.com/2587818/125200830-326d3180-e275-11eb-8501-493e745dbefb.png)
 
 The **Component Search** feature is used to find any component that has the search keyword in its name.  For example, entering the word “engine” will show as result all the components related to the airplane’s engines.  Additionally, a Templates filter can also be used to narrow down the search for particular templates.  For example, I like to enter the word “code” in the templates filter, so that all of the templates that contain this word will be highlighted in yellow, and all of the sections containing “code” in their name will show in red color, including the code. 
 
-The **Mouserect** section displays all the mouse interactions that the simulator does for a particular component selected.  It is located at the very bottom of the Model Behaviors window and it can be essential in tracking what code is being executed by MSFS.  
+The **Mouserect** section displays all the mouse interactions that the simulator does for a particular component selected.  It is located at the very bottom of the Model Behaviors window and it can be essential in tracking what code is being executed by MSFS.  In this example we have selected the Citation CJ4 cockpit XML to begin with, and have narrowed our selection to Autopilot panel and the Heading select button. Scrolling to the very bottom we can see the button emits a "H" event called WT_CJ4_AP_HDG_PRESSED.
+
+![image](https://user-images.githubusercontent.com/2587818/125200860-59c3fe80-e275-11eb-8dcd-4e1fc54e6f00.png)
 
 Within the Mouserect section there is another subsection called Logger.  The Logger can display the status of any variables and events involved in the component selected.  It is very useful when tracking how variables behave in the simulator.  One mouse click on the in-sim control will immediately show in the Logger, confirming that you have selected the desired configuration.
 
