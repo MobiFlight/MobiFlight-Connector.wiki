@@ -1,6 +1,6 @@
 ### USER DEFINED L VARIABLES
 
-Wouldn't you like to create your own variables?  The MF wasm allows the user to automatically create, read and write to L: type variables (“Lvars”) for his or her own use.  These user Lvars are typically used for precondition evaluation in internal control of Mobiflight configurations.  This technique is very similar to the use of user offsets in FSUIPC.  Here is a brief explanation of the steps you need to follow:
+Wouldn't you like to create your own variables?  The MF WASM module allows the user to automatically create, read and write to L: type variables (“Lvars”) for his or her own use.  These user Lvars are typically used for precondition evaluation in internal control of Mobiflight configurations.  This technique is very similar to the use of user offsets in FSUIPC.  Here is a brief explanation of the steps you need to follow:
 
 1. Create a script in events.user.txt that writes the desired values to your Lvar.  It can be anything.  As an example, let's use the following script to toggle a Boolean variable called `(L:MY_COUNTER)` from 0 to 1 and back to 0, every time the event is executed.  Other examples of possible use cases are given futher below.
 
