@@ -7,7 +7,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 
 ### Wiki Guides
 
-* [[User Defined WASM Module Events - Best Practices]]
+* [[User Defined WASM Module Events Best Practices]]
 
 ## How to contribute
 If you are a developer check out our [[Developer Guide]]
