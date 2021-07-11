@@ -7,7 +7,8 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 
 ### Wiki Guides
 
-* [[User Defined WASM Module Events Best Practices]]
+* [[MSFS2020 How to Create and Use User Defined Lvars]]
+* [[MSFS2020 User Defined WASM Module Events Best Practices]]
 
 ## How to contribute
 If you are a developer check out our [[Developer Guide]]
