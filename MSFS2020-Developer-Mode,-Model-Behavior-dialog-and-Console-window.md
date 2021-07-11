@@ -1,8 +1,14 @@
 This section is a very brief discussion of the Developer Mode of MSFS2020 and the parts of it that we use in searching and testing events.  The simulator provides a special user interface for add-on content development called Developer Mode.  It is activated from the Options menu of the simulator.  Once activated, a new menu will appear at the top bar of the simulator window.  Developer Mode gives you access to tools that allow you to see the inner workings of the simulator.  The Model Behavior and the Console windows are two important components of Developer mode and are opened from the Window menu of the Developer Mode menu.
 
+![image](https://user-images.githubusercontent.com/2587818/125200335-4152e480-e273-11eb-9de7-8e1943cdd75c.png)
+
 First, the **Console** screen displays all the errors, warnings and messages generated internally by the simulator.  This window allows you to monitor what is being executed by MSFS.  The code sent by the Mobiflight wasm module to the simulator will appear as part of the error messages in the Console.  This can be very helpful in confirming that the instructions are well received by MSFS.  Also, the console will display any error messages related to problems encountered with the code received.
 
+![image](https://user-images.githubusercontent.com/2587818/125200781-ff2aa280-e274-11eb-950a-87cdd8994252.png)
+
 **Model Behavior dialog** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
+
+![image](https://user-images.githubusercontent.com/2587818/125200585-74e23e80-e274-11eb-97c4-ba3c35410269.png)
 
 The **Component Search** feature is used to find any component that has the search keyword in its name.  For example, entering the word “engine” will show as result all the components related to the airplane’s engines.  Additionally, a Templates filter can also be used to narrow down the search for particular templates.  For example, I like to enter the word “code” in the templates filter, so that all of the templates that contain this word will be highlighted in yellow, and all of the sections containing “code” in their name will show in red color, including the code. 
 
