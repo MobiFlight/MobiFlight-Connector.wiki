@@ -120,3 +120,6 @@ Mobiflight Github:
 
 Mobiflight Discord server:
 [https://discord.gg/99vHbK7](https://discord.gg/99vHbK7)
+
+Youtube Video:
+[https://www.youtube.com/watch?v=PKBjEl9E5A4](https://www.youtube.com/watch?v=PKBjEl9E5A4)
