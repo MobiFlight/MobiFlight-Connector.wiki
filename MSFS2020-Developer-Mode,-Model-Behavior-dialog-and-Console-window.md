@@ -8,7 +8,7 @@ First, the **Console** screen displays all the errors, warnings and messages gen
 
 **Model Behavior dialog** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
 
-The first level of the simulator structure deals with the various models used.  This information is stored in several xml files.  You need to search and select the appropriate xml file for your chosen airplane operation from the many options presented. The file name will usually contain the name of the airplane and the word "interior" or "cockpit". 
+The first level of the simulator structure deals with the various models used.  This information is stored in several xml files.  You need to search and select the appropriate xml file for your chosen airplane operation from the many options presented. The file name will usually contain the name of the airplane and the word "interior" or "cockpit". In the image below we show the xml selection for the Citation CJ4 Cockpit.
 
 ![image](https://user-images.githubusercontent.com/2587818/125200830-326d3180-e275-11eb-8501-493e745dbefb.png)
 
