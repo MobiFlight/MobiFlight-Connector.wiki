@@ -13,7 +13,7 @@ Now you have Mobiflight installed like the screenshot bellow.<BR />
 
 ## Installation troubleshooting
 
-If you have some problems with the installer, on the folder you can find "install.log.txt" to see what happen during install.<BR />
+If you have some problems with the installer, on the folder you can find "install.log.txt" to see what happen during install.If you don't have this file, is because you don't have write access to this folder.<BR />
 You can find some help on your discord's installation channel <a href="https://discord.gg/nAVAvzxe">HERE</a> and provide the install.log.txt.<BR />
 
 ## Mobiflight-Installer EXPERT mode
