@@ -10,7 +10,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * [[Mobiflight Connector BETA version installation]]
 * [[Modules]]
 * [[MobiFlight Connector Files Structure]]
-* [[MobiFlight Uninstall]]
+* [[MobiFlight Connector Uninstall]]
 ### MobiFlight Connector
 * [[Mobiflight Connector MAIN WIDOW]]
 ### MSFS2020
