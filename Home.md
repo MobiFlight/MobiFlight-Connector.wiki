@@ -9,6 +9,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 ### INSTALLATION
 * [[MobiFlight Connector Installation]]
 * [[Mobiflight Connector BETA version installation]]
+* [[Modules]]
 ### MobiFlight Connector
 * [[Mobiflight Connector MAIN WIDOW]]
 ### MSFS2020
