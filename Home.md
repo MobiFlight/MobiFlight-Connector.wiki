@@ -20,6 +20,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
 * [[Example 7 segment display]]
+* [[Example Servo motor]]
 ### MSFS2020
 * [[MSFS2020 Install WASM module and Event List]]
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
