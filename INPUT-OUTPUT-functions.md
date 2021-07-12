@@ -3,7 +3,7 @@ The following functions are currently supported by the MobiFlight firmware:<BR/>
 <li>Switches</li>
 <li>Encoders</li>
 <H2>OUTPUT</H2>
-<li>Simple outputsuch as LEDs</li>
+<li>Simple output such as LEDs</li>
 <li>7 segments modules base on MAX7219 chip only</li>
 <li>Servos motors</li>
 <li>Stepper motors</li>
