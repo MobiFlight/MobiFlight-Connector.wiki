@@ -473,7 +473,7 @@
 <p>In the "value"-field the following "if"-expression</p>
 <pre>if($&gt;1900,$-100,$+1800)</pre>
 <p>is used. We want to reduce the MHz-part of COM1 reading every time the "On Left" event is triggered. The solution is more or less straight forward and easy to read if you are familiar with Excel. <br>As long as the current value is greater than 1900 (119.00) we can reduce it by 100 ($-100). If the value of the COM1 reading already is smaller than 1900, e.g. (1850) 118.50, we want to make sure that it "wraps around" going up to 3650 (136.50). Therefore 1800 is added.</p>
-<p>A complete documentation can be found on the <a class="external" title="nCalc Documentation" href="https://github.com/ncalc/ncalc" rel="external nofollow" target="_blank">Website of the expression engine library</a>.</p>
+<p>A complete documentation can be found on the <a class="external" title="nCalc Documentation" href="https://github.com/ncalc/ncalc/wiki" rel="external nofollow" target="_blank">Website of the expression engine library</a>.</p>
 <p class="alert alert-info"><strong>Hint:</strong><br>Currently no real validation of your formula is performed. If the formula has a problem then an error message will be shown when the configuration is executed.</p>
 </div>
 
