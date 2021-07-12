@@ -16,6 +16,8 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * [[Mobiflight Connector MAIN WINDOW]]
 * [[Flash module with MobiFlight firmware]]
 * [[INPUT OUTPUT functions]]
+### Examples and tutorials
+* [[Examples Output LEDs]]
 ### MSFS2020
 * [[MSFS2020 Install WASM module and Event List]]
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
