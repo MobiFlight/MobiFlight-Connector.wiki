@@ -30,5 +30,6 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * <a href="https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit#gid=1409921011">MSFS2020 Events Community File</a>
 ### X-Plane
 * [[X-Plane How To]]
+### [[FAQ]]
 ## How to contribute
 If you are a developer check out our [[Developer Guide]]
