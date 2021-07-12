@@ -72,7 +72,7 @@ _Version 0.22_
 
 18. **Do update your events.txt file.**  As new events are entered into the online spreadsheet, updates are published so that all users of MF can have the latest events.  This is currently updated every weekend by the community member @rofl-er.
 
-19. **Do restart MSFS2020 or use the “touch” command.**   You have created new events in event.user.txt.  In order for MSFS to recognize any changes made to your events.user.txt, the MF wasm module must be reloaded by the simulator.  This is done by restarting the game, a process that can easily take 10 minutes.  
+19. **Do restart MSFS2020 or use the “touch” command.**   You have created new events in event.user.txt.  Now, in order for the MF WASM module to recognize any changes made to your events.user.txt, it must be reloaded by the simulator.  This is done by restarting the game, a process that can easily take 10 minutes.  
 
      Alternatively, we have found a workaround to force MSFS to reload the MF wasm module without restarting the simulator.  This method involves running a batch file that changes the date/time stamp on the wasm module StandaloneModule.wasm and layout.json files.  You can get this “touch.cmd” script file from the MSFS2020 WASM MODULE channel in the Discord server or you can copy and paste the following lines:
 
