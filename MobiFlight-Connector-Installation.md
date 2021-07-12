@@ -19,4 +19,4 @@ You can find some help on your discord's installation channel <a href="https://d
 
 You can use the Mobiflight-Installer expert mode to install version that you want (easy to fast switch).<BR />
 You need to start Mobiflight-Installer with "/expert" switch.<BR />
-You can download this <a href="http://connectoo.fr/mf/MobiFlight-Installer%20%EXPERT%20%Mode.lnk">LINK</a> and copy him to your mobiflight folder to strart the installer in EXPERT mode.<BR />
+You can download this <a href="MobiFlight-Installer-EXPERT-Mode.lnk">LINK</a> and copy him to your mobiflight folder to strart the installer in EXPERT mode.<BR />
