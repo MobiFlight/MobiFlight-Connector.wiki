@@ -3,7 +3,7 @@
 You can download Mobiflight-Installer <a href="https://github.com/Mobiflight/MobiFlight-Connector/releases/tag/8.2.0">HERE on GitHub</a><BR />
 
 ## Installation
-Video Tutorial --> <a href="https://www.youtube.com/watch?v=QClMNh4FV58">Youtube</a><BR />
+<iframe width="560" height="315" src="https://www.youtube.com/embed/QClMNh4FV58" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 First, you need to create a folder where you want to install Mobiflight.<BR />
 You need to have Write Access on this folder, if not you can add rights with a right clic on this folder and choose "properties", go to tabs "security" and add "users" or "everyone" with total control.<BR/>
