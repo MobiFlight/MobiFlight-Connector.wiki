@@ -15,7 +15,7 @@ Now you have Mobiflight installed like the screenshot bellow.<BR />
 If you have some problems with the installer, on the folder you can find "install.log.txt" to see what happen during install.<BR />
 You can find some help on your discord's installation channel <a href="https://discord.gg/nAVAvzxe">HERE</a> and provide the install.log.txt.<BR />
 
-## Use Mobiflight-Installer EXPERT mode
+## Mobiflight-Installer EXPERT mode
 
 You can use the Mobiflight-Installer expert mode to install version that you want (easy to fast switch).<BR />
 You need to start Mobiflight-Installer with "/expert" switch.<BR />
