@@ -27,7 +27,7 @@
 <li><strong>Settings </strong>- Mobiflight-Connector main settings</li>
 </ul>
 </li>
-<li><strong>Help </strong>-
+<li><strong>Help </strong>
 <ul>
 <li><strong>Open help in web</strong> - brings you to the current website</li>
 <li><strong>Check for update</strong> - checks on the internet if updates are available</li>
