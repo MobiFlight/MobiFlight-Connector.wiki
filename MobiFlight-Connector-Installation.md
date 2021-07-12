@@ -1,0 +1,16 @@
+## Download Mobiflight-Installer
+
+You can download Mobiflight-Installer <a href="https://github.com/Mobiflight/MobiFlight-Connector/releases/tag/8.2.0">HERE on GitHub</a><BR />
+
+## Installation
+
+First, you need to create a folder where you want to install Mobiflight.<BR />
+You need to have Write Access on this folder, if not you can add rights with a right clic on this folder and choose "properties", go to tabs "security" and add "users" or "everyone" with total control.<BR/>
+Copy the Mobiflight-Installer to this folder and start the installer (DO NOT Start as admin, just start normaly with double click).
+Now you have Mobiflight installed like the screenshot bellow.<BR />
+<img src="http://connectoo.fr/mf/MF-install-1.png" />
+
+## Installation troubleshooting
+
+If you have some problems with the installer, on the folder you can find "install.log.txt" to see what happen during install.<BR />
+You can find some help on your discord's installation channel <a href="https://discord.gg/nAVAvzxe">HERE</a> and provide the install.log.txt.<BR />
