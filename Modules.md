@@ -23,7 +23,7 @@
 </ul>
 </div>
 <h2>modules drivers</h2>
-Before Mobiflight can see modules, you need to install the driver corresponding to your board.<BR />
+Before Mobiflight can see modules, you need to install the driver corresponding to your board.
 <li><b>Originals Arduino Boards</b></li>
 You need to install Arduino IDE --> <a href="https://www.arduino.cc/en/software">DOWNLOAD</a><BR />
 <li><b>Chineses boards with CH340G</b></li>
