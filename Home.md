@@ -6,7 +6,7 @@ If you are new to MobiFlight, the best way to get started is to visit the offici
 Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/UCxsoCWDKRyu3MpQKNZEXUYA) and [Community Videos](https://www.mobiflight.com/en/tutorials/community-guides/youtube-video-tutorials.html)
 
 ### INSTALLATION
-* [[MobiFlight Connector Installation]]
+* [[MobiFlight Connector Installation]]<a href=""><img src="" /></a>
 * [[Mobiflight Connector BETA version installation]]
 * [[Modules]]
 * [[MobiFlight Connector Files Structure]]
