@@ -1,6 +1,6 @@
 # How to install BETA version
 ## BACKUP MobiFlight
-First, you need to backup from your current installation.<BR />
+First, you need to backup your current installation.<BR />
 You need to copy your entire mobiflight folder to make a backup.<BR /><BR />
 ## Enable BETA
 <img src="http://connectoo.fr/mf/mf-install-beta-1.png" /><BR /><BR />
