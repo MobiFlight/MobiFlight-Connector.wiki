@@ -12,7 +12,7 @@
 
 <p>The menu bar contains the following items</p>
 <ul>
-<li><strong>File </strong>- allows to load &amp; save configurations and additionally allows quick access to the last five configs loaded by the user.</li>
+<li><strong>File </strong></li>
 <ul>
 <li><strong>New</strong>-Create a new MF config file</li>
 <li><strong>Open</strong>-Open MF config file</li>
@@ -20,7 +20,7 @@
 <li><strong>Save As</strong>-Save a copy of current MF config file</li>
 <li><strong>Recent Documents</strong>-Open a config file from last 5 open</li>
 </ul>
-<li><strong>Extras</strong> - the following menu items exist<br>
+<li><strong>Extras</strong><br>
 <ul>
 <li><strong>MSFS2020</strong> - Install MSFS2020 WASM  module and Events</li>
 <li><strong>Manage Orphaned serial</strong> - Opens dialog to manage orphaned serials of arcaze modules in current config</li>
