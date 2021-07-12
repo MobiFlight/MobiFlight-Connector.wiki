@@ -27,6 +27,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
-
+### X-Plane
+* [[X-Plane How To]]
 ## How to contribute
 If you are a developer check out our [[Developer Guide]]
