@@ -12,6 +12,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 ### MobiFlight Connector
 * [[Mobiflight Connector MAIN WIDOW]]
 ### MSFS2020
+* [[MSFS2020 Install WASM module and Event List]]
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
