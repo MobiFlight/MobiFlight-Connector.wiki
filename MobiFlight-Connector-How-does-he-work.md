@@ -1,1 +1,1 @@
-to do
+<img src="http://connectoo.fr/mf/MF-how-it-work.png" /><BR /><BR />
