@@ -5,8 +5,11 @@ If you are new to MobiFlight, the best way to get started is to visit the offici
 
 Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/UCxsoCWDKRyu3MpQKNZEXUYA) and [Community Videos](https://www.mobiflight.com/en/tutorials/community-guides/youtube-video-tutorials.html)
 
-### Wiki Guides
-
+## WIKI
+# INSTALLATION
+* [[MobiFlight Connector Installation]]
+* [[Mobiflight Connector BETA version installation]]
+# MSFS2020
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
