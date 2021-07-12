@@ -13,7 +13,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 * [[MobiFlight Connector Uninstall]]&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 ### MobiFlight Connector
 * [[Mobiflight Connector MAIN WIDOW]]
-* [[Flash module firmware]]
+* [[Flash module with MobiFlight firmware]]
 ### MSFS2020
 * [[MSFS2020 Install WASM module and Event List]]
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
