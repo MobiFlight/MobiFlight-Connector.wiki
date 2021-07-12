@@ -7,6 +7,7 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 
 ### INSTALLATION
 * [[MobiFlight Connector Installation]]
+** Direct video
 * [[Mobiflight Connector BETA version installation]]
 * [[Modules]]
 * [[MobiFlight Connector Files Structure]]
