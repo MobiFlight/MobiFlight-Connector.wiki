@@ -30,8 +30,8 @@ It is also possible to monitor the values of your Lvars from the simulator side,
 
 Simple ON/OFF events, for example to make a "annunciator lights test" pushbutton set a variable on button press, and use it as a config reference on your warning light configuration as an | (OR):
 
-LIGHTS_TEST_ON#1 (>L:LIGHTS_TEST)
-LIGHTS_TEST_OFF#0 (>L:LIGHTS_TEST)
+     `LIGHTS_TEST_ON#1 (>L:LIGHTS_TEST)`
+     `LIGHTS_TEST_OFF#0 (>L:LIGHTS_TEST)`
 
 Counter button 0 to 4 with wraparound
 
