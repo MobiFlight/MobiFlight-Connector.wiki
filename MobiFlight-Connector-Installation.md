@@ -1,6 +1,6 @@
 ## Download Mobiflight
 
-You can download Mobiflight for free on the official [MobiFlight website](https://mobiflight.com/download.html).
+You can download Mobiflight for free on the official [MobiFlight Website](https://mobiflight.com/download.html).
 
 ## Installation
 <a href="https://www.youtube.com/watch?v=QClMNh4FV58">Video Tutorial <img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
