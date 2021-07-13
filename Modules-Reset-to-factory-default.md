@@ -8,6 +8,9 @@ Extract the ZIP archive to your MobiFlight folder like the screenshot below
 
 ## Close MobiFlight
 Before, you need to close MobiFlight, be sure is not running on background, and unplug all modules.<BR />
+## Pro Micro Special Step
+If you have a pro micro, before plug the module, you need to add a wire on RST and GND pin, to force the module on bootloader mod.<BR />
+<img src="http://connectoo.fr/mf/module-reset-to-factory-5.png" />
 ## Plug module and identify COM port number
 
 Plug the module that you want to erase, and unplugg all others to avoid mistakes.<BR />
