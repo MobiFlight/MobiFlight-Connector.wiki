@@ -10,7 +10,7 @@ Wouldn't you like to create your own variables?  The MF WASM module allows the u
 
      `MY_EVENT`
 
-3. Create an input configuration.  Your event will need to be triggered from a Mobiflight input configuration.  It can be a button or an encoder depending on what you need to do.  This example is more suited for a button, so select a button from your board configuration.  Select MSFS2020 Events, Group: User and select your event name MY_EVENT as your “On Press” event.
+3. Create an input configuration.  Your event will need to be triggered from a Mobiflight input configuration.  It can be a button, a switch, or an encoder depending on what you need to do.  This example is more suited for a button, so select a button from your board configuration.  Select MSFS2020 Events, Group: User and select your event name MY_EVENT as your “On Press” event.
 
 4. Create an output configuration to read your Lvar.  Specify SimConnect (MSFS2020) and enter directly into the Variable field the name of your variable.  No need to select anything in the Group or Preset fields.
 
