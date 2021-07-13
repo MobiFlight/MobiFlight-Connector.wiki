@@ -8,7 +8,7 @@ _Version 0.22_
 
      `(A: PLANE ALTITUDE, feet) 100 +`
 
-2. **Do use the file events.user.txt to test your events.**  This file is located in the wasm module folder under the Community folder of MSFS.  It has the same format as events.txt located in the same folder.  A template named "events.user.txt.inactive" is provided in the wasm installation for your convenience.  You can just rename by remove the ".inactive" from the name to use it.   Your events.user.txt file will remain untouched during any wasm module or events update.
+2. **Do use the file events.user.txt to test your events.**  This file is located in the wasm module folder under the Community folder of MSFS.  It has the same format as events.txt located in the same folder.  A template named "events.user.txt.inactive" is provided in the wasm installation for your convenience.  You can just rename the template by removing the ".inactive" extension from the name to use it.   Your events.user.txt file will remain untouched during any wasm module or events update.
 
 3. **Do keep a backup of your events.user.txt file.**  In testing, many things can go wrong, so it is a good idea to always backup your work to a different location.
 
