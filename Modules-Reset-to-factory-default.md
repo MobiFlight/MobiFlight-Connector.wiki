@@ -19,3 +19,15 @@ For this example our module use the COM8 serial port, so the port number is "8".
 If you have more than 1 serial COM port, becarefull to choose the right one, you can unplug your module to be sure, if you unplug your module the COM port will be disappear.
 
 ## Reset module to factory default
+
+On "emergency-tools" folder you can find 3 commands scripts, use the right script accordingly to the list below:<BR />
+* Mega 2560 R3 --> mega_reset_to_factory.cmd
+* Mega Pro Mini --> mega_reset_to_factory.cmd
+* Micro Pro --> micro_reset_to_factory.cmd
+* Arduino Uno --> uno_reset_to_factory.cmd
+
+Start the script and type the number COM port use by your module (Only the number).<BR />
+<img src="http://connectoo.fr/mf/module-reset-to-factory-3.png" /><BR/>
+The script start to erase EEPROM memory and FLASH memory (Not boot memory).
+<img src="http://connectoo.fr/mf/module-reset-to-factory-4.png" /><BR/>
+That it you can unplug your module, is reset to factory default.
