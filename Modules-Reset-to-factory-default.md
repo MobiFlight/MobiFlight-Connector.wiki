@@ -7,7 +7,7 @@ Extract the ZIP archive to your MobiFlight folder like the screenshot below
 <img src="http://connectoo.fr/mf/module-reset-to-factory-1.png" />
 
 ## Close MobiFlight
-Before, you need to close MobiFlight, be sure is not running on background.<BR />
+Before, you need to close MobiFlight, be sure is not running on background, and unplug all modules.<BR />
 ## Plug module and identify COM port number
 
 Plug the module that you want to erase, and unplugg all others to avoid mistakes.<BR />
