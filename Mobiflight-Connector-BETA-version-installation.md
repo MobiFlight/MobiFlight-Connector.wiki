@@ -3,8 +3,11 @@
 First, you need to backup your current installation.<BR />
 You need to copy your entire mobiflight folder to make a backup.<BR /><BR />
 ## Enable BETA
-<img src="http://connectoo.fr/mf/mf-install-beta-1.png" /><BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-beta-2.png" /><BR /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-beta-1.png?raw=true)
+
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-beta-2.png?raw=true)
+
 ## Start the upgrade
-<img src="http://connectoo.fr/mf/mf-install-beta-3.png" /><BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-beta-4.png" /><BR /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-beta-3.png?raw=true)
+
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-beta-4.png?raw=true)
