@@ -5,13 +5,13 @@ You can download Mobiflight for free on the official [MobiFlight Website](https:
 ## Installation
 
 ### Video Tutorial
-What this short [Video Tutorial](https://www.youtube.com/watch?v=QClMNh4FV58) on <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+Whatch this short [Video Tutorial on](https://www.youtube.com/watch?v=QClMNh4FV58)<a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
 ### Step by Step
 * First, you need to create a folder where you want to install Mobiflight. 
 * Copy "Mobiflight-Installer.exe" to this folder and start the installer by double-clicking on the icon. MobiFlight does not require admin permissions.
 * Now you have Mobiflight installed like the screenshot below.
-![](http://connectoo.fr/mf/MF-install-1.png)
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/MF-install-1.png?raw=true)
 * Double-Click on "MobiFlight-Connector.exe" and start building your home cockpit.
 
 ### What next?
