@@ -55,3 +55,9 @@ Counter encoder 0 to 8 with wraparound (clockwise and counter clockwise event)
   MY_COUNTER5_INC#(L:MY_COUNTER5) ++ 9 % (>L:MY_COUNTER5)
   MY_COUNTER5_DEC#(L:MY_COUNTER5) 0 > if{ (L:MY_COUNTER5) -- (>L:MY_COUNTER5) } els{ 8 (>L:MY_COUNTER5) }
 ~~~~
+
+Counter button 0 to 4 and reverse count back to 0
+
+~~~~
+  MY_MODE_SELECT#(L:MODE_SELECTED) 0 == (L:my_increment) 0 == or if{ 1 (>L:my_increment) }  (L:MODE_SELECTED) (L:my_increment) + d (>L:MODE_SELECTED) 4 == if{ -1 (>L:my_increment) }
+~~~~
