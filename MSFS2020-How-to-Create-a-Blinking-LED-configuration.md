@@ -35,7 +35,9 @@ The same effect can be achieved with only one output configuration by moving all
 
 ## VARIATIONS ARE POSSIBLE FOR OTHER USE CASES
 
-This type of technique can be used with some modifications in other instances, like blinking values in an LCD screen.  The frequency of the blink can also be adjusted by changing the formula used in the blink.  For example you can increase the frequency to twice per second by multiplying the E: variable times 2.
+This type of technique can be used with some modifications in other instances, like blinking values in an LCD screen.  
+
+The frequency of the blink can also be adjusted by changing the formula used in the blink.  For example you can increase the frequency to twice per second by multiplying the E: variable times 2.
 
      `(E:SIMULATION TIME, second) 2 * 2 %`
 
