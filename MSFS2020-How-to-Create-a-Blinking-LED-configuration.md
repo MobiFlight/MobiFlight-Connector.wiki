@@ -1,4 +1,4 @@
-## How to Create a Blinking LED With Mobiflight and WASM Module
+# How to Create a Blinking LED With Mobiflight and WASM Module
 
 ## Two Output Config Method
 
