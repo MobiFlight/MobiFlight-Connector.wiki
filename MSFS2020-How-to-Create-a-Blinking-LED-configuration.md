@@ -1,6 +1,6 @@
 ## HOW TO CREATE A BLINKING LED WITH MOBIFLIGHT AND WASM MODULE
 
-## TWO OUTPUT CONFIG METHOD
+## Two Output Config Method
 
 In this tutorial we will keep things simple by just configuring an LED that blinks first, nothing else.  This procedure assumes you already have a working installation of Mobiflight, the wasm module and at least one LED connected to your board and configured in Mobiflight Modules.  
 
@@ -34,7 +34,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 This method has the convenience that the blink output configuration is separate from the variable that actually blinks, so the blink config can be used in multiple other blinking outputs, if so desired. 
 
-## ALTERNATE METHOD USING ONLY ONE OUTPUT CONFIGURATION
+## Alternate Method Using One Output Configuration
 
 The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field. The syntax is the same as any other WASM module event, except there is no event name. The math operations described earlier are condensed into one expression with something like the following statement:
 
