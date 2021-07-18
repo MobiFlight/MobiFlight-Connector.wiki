@@ -9,3 +9,6 @@ This variable displays the time in seconds elapsed since the simulator started.
 2.	Add some integer math to this variable by applying the modulo function with 2 as divider.
 (E:SIMULATOR TIME, second) 2 %
 This simple statement will now display an alternating value of 0 and 1 each second.  You can name this config as "Blink 1 second".  You could configure a LED to display with this output, but it would not be very useful, as the LED will blink forever.  So we next add a variable to control when to blink.
+
+![image](https://user-images.githubusercontent.com/86563553/126080978-896878c1-e3d7-453e-abab-89b75266e6fd.png)
+
