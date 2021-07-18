@@ -2,7 +2,7 @@
 
 ## TWO OUTPUT CONFIG METHOD
 
-In this tutorial, we will keep things simple by just configuring an LED that blinks first, nothing else.  This procedure assumes you already have a working installation of Mobiflight, the wasm module and at least one LED connected to your board and configured in Mobiflight Modules.  
+In this tutorial we will keep things simple by just configuring an LED that blinks first, nothing else.  This procedure assumes you already have a working installation of Mobiflight, the wasm module and at least one LED connected to your board and configured in Mobiflight Modules.  
 
 1.	Create an output config that will use the simulator time variable.  Enter this variable name in the Variable field of the output config window.
 
