@@ -33,6 +33,8 @@ The same effect can be achieved with only one output configuration by moving all
 
 ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
 
+## VARIATIONS ARE POSSIBLE FOR OTHER USE CASES
+
 This type of technique can be used with some modifications in other instances, like blinking values in an LCD screen.  The frequency of the blink can also be adjusted by changing the formula used in the blink.  For example you can increase the frequency to twice per second by multiplying the E: variable times 2.
 
      `(E:SIMULATION TIME, second) 2 * 2 %`
