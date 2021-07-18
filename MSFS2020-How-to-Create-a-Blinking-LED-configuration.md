@@ -12,3 +12,8 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
      ![image](https://user-images.githubusercontent.com/86563553/126080978-896878c1-e3d7-453e-abab-89b75266e6fd.png)
 
+3.	Create an output config for the variable you wish to display with the blinking LED.  For example the classic Parking Brake variable used in the old Mobiflight tutuorial:
+(A:BRAKE PARKING INDICATOR,Bool)
+
+     ![image](https://user-images.githubusercontent.com/86563553/126081019-727ad9f9-f92c-441e-97fb-e2dcefea5dc1.png)
+
