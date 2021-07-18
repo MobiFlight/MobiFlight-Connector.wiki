@@ -3,7 +3,7 @@
 In this tutorial, we will keep things simple by just configuring an LED that blinks first, nothing else.  This procedure assumes you already have a working installation of Mobiflight, the wasm module and at least one LED connected to your board and configured in Mobiflight Modules.  
 
 1.	Create an output config that will use the simulator time variable.  Enter this variable name in the Variable field of the output config window.
-(E: SIMULATOR TIME, second)
+`(E: SIMULATION TIME, second)`
 This variable displays the time in seconds elapsed since the simulator started.  
 
 2.	Add some integer math to this variable by applying the modulo function with 2 as divider.
