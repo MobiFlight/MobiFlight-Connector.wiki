@@ -29,7 +29,9 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
      ![image](https://user-images.githubusercontent.com/86563553/126081046-c0853b98-a4ff-4519-a03c-2173455adc1f.png)
 
-6.	Save your MF config.  Your LED will now blink once per second when the Parking Brake is ON.
+6.	Save your MF config.  Your LED will now blink once per second when the Parking Brake is On.  
+
+This method has the convenience that the blink output configuration is separate from the variable that actually blinks, so the blink can be used in multiple other blinking outputs, if so desired. 
 
 ## ALTERNATE METHOD USING ONLY ONE OUTPUT CONFIGURATION
 
