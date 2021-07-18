@@ -35,7 +35,7 @@ This method has the convenience that the blink output configuration is separate 
 
 ## ALTERNATE METHOD USING ONLY ONE OUTPUT CONFIGURATION
 
-The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field. The math operations described earlier are condensed into one expression with something like the following statement:
+The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field. The syntax is the same as any other WASM module event, except there is no event name. The math operations described earlier are condensed into one expression with something like the following statement:
 
      `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATION TIME, second) 2 % *`
 
