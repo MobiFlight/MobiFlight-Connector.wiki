@@ -6,7 +6,7 @@ In this tutorial we will keep things simple by just configuring a LED that blink
 
 1.	Create an output config that will use the simulator time variable.  Enter this variable name in the Variable field of the output config window.
 
-`(E: SIMULATION TIME, second)`
+`(E:SIMULATION TIME, second)`
 
 This variable displays the time in seconds elapsed since the simulator started.  
 
