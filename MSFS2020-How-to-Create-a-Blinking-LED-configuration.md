@@ -20,7 +20,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 3.	Create an output config for the variable you wish to display with the blinking LED.  For example the classic Parking Brake variable used in the old Mobiflight tutuorial:
 
-     `(A:BRAKE PARKING INDICATOR,Bool)`
+`(A:BRAKE PARKING INDICATOR,Bool)`
 
 ![image](https://user-images.githubusercontent.com/86563553/126081019-727ad9f9-f92c-441e-97fb-e2dcefea5dc1.png)
 
@@ -28,7 +28,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 5.	We will now add the blink function by using the Transform field and bring the “Blink 1 second” config as a config reference.  Go to Config References and put a checkmark on the first config ref.  Select from the list of configs “Blink 1 second”.  Now use the placeholder for that config ref, which in this case it is the “#” sign and put the formula $*# in the Transform field.  Both variables in this formula only take values of either 0 or 1 so multiplying the two together results also in a value of 0 (if either variable is equal to 0) or 1 (only when both variables are equal to 1).
 
-     ![image](https://user-images.githubusercontent.com/86563553/126081046-c0853b98-a4ff-4519-a03c-2173455adc1f.png)
+![image](https://user-images.githubusercontent.com/86563553/126081046-c0853b98-a4ff-4519-a03c-2173455adc1f.png)
 
 6.	Save your MF config.  Your LED will now blink once per second when the Parking Brake is On.  
 
@@ -38,7 +38,7 @@ This method has the convenience that the blink output configuration is separate 
 
 The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field. The syntax is the same as any other WASM module event, except there is no event name. The math operations described earlier are condensed into one expression with something like the following statement:
 
-     `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATION TIME, second) 2 % *`
+`(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATION TIME, second) 2 % *`
 
 ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
 
@@ -48,9 +48,9 @@ This type of technique can be used with some modifications in other instances, l
 
 The frequency of the blink can also be adjusted by changing the formula used in the blink.  For example you can increase the frequency to twice per second by multiplying the E: variable times 2.
 
-     `(E:SIMULATION TIME, second) 2 * 2 %`
+`(E:SIMULATION TIME, second) 2 * 2 %`
 
 On the other hand you can have the frequency drop to once every 5 seconds by diving the variable by 5.
 
-     `(E:SIMULATION TIME, second) 5 / 2 %`
+`(E:SIMULATION TIME, second) 5 / 2 %`
 
