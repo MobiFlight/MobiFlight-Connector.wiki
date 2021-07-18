@@ -23,3 +23,11 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
      ![image](https://user-images.githubusercontent.com/86563553/126081046-c0853b98-a4ff-4519-a03c-2173455adc1f.png)
 
+
+## ALTERNATE METHOD USING ONLY ONE OUTPUT CONFIGURATION
+
+The same effect could be achieved with only one output configuration by moving all the math to the output configuration Variable field with something like the following statement:
+
+     `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATOR TIME, second) 2 % *`
+
+     ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
