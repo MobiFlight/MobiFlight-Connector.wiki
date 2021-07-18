@@ -33,7 +33,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 ## ALTERNATE METHOD USING ONLY ONE OUTPUT CONFIGURATION
 
-The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field with something like the following statement:
+The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field. The math operations described earlier are condensed into one expression with something like the following statement:
 
      `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATION TIME, second) 2 % *`
 
