@@ -29,7 +29,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 The same effect can be achieved with only one output configuration by moving all the math to the output configuration Variable field with something like the following statement:
 
-     `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATOR TIME, second) 2 % *`
+     `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATION TIME, second) 2 % *`
 
 ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
 
