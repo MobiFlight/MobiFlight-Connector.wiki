@@ -30,4 +30,5 @@ The same effect could be achieved with only one output configuration by moving a
 
      `(A:BRAKE PARKING INDICATOR,Bool) (E:SIMULATOR TIME, second) 2 % *`
 
+
      ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
