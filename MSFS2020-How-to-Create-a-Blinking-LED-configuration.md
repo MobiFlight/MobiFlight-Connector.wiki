@@ -26,7 +26,7 @@ This simple statement will now display an alternating value of 0 and 1 each seco
 
 4.	Configure the Display tab to use a LED in your board.  This part is identical to the LED for parking brake tutorial.  With this, You should now have a LED that turns on and off with the Parking Brake indicator.
 
-5.	We will now add the blink function by using the Transform field and bring in the “Blink 1 second” config as a config reference.  Go to Config References and put a checkmark on the first config ref.  Select from the list of configs “Blink 1 second”.  Now use the placeholder for that config ref, which in this case is the “#” sign and put the formula ` $*# ` in the Transform field.  Both variables in this formula only take values of either 0 or 1 so multiplying the two together results also in a value of 0 (if either variable is equal to 0) or 1 (only when both variables are equal to 1).
+5.	We will now add the blink function by using the Transform field and bring in the “Blink 1 second” config as a config reference.  Go to Config References and put a checkmark on the first config ref.  Select from the list of configs “Blink 1 second”.  Now use the placeholder for that config ref, which in this case is the “#” sign and put the formula ` $*# ` in the Transform field.  Both variables in this formula only take a value of either 0 or 1, so multiplying the two together results also in a value of 0 (if either variable is equal to 0) or 1 (only when both variables are equal to 1).
 
 ![image](https://user-images.githubusercontent.com/86563553/126081046-c0853b98-a4ff-4519-a03c-2173455adc1f.png)
 
@@ -42,7 +42,7 @@ The same effect can be achieved with only one output configuration by moving all
 
 ![image](https://user-images.githubusercontent.com/86563553/126081082-1aa25313-8a5f-401b-9136-089cac5d3f67.png)
 
-## Variations Are Possible For Other Use Cases
+## Possible Variations For Other Use Cases
 
 This type of technique can be used with some modifications in other instances, like blinking values in an LCD screen.  
 
@@ -50,7 +50,7 @@ The frequency of the blink can also be adjusted by changing the formula used in 
 
 `(E:SIMULATION TIME, second) 2 * 2 %`
 
-On the other hand, you can have the frequency drop to once every 5 seconds by diving the variable by 5.
+Conversely, you can reduce the frequency to once every 5 seconds by diving the variable by 5.
 
 `(E:SIMULATION TIME, second) 5 / 2 %`
 
