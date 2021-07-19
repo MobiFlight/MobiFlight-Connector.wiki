@@ -9,3 +9,4 @@ The following functions are currently supported by the MobiFlight firmware:<BR/>
 <li>Servos motors</li>
 <li>Stepper motors</li>
 <li>LCD displays</li>
+<li>PWM output (since 8.2.0.5)</li>
