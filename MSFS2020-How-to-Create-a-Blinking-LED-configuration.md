@@ -44,7 +44,7 @@ The same effect can be achieved with only one output configuration by moving the
 
 ## Possible Variations For Other Use Cases
 
-This type of technique can be used with some modifications in other instances, like blinking values in an LCD screen.  
+This type of technique can be used, with some modifications in the preconditions and formulas, in other instances like blinking values in an LCD screen, or implementing a three state LED indicator (OFF-ON-BLINK).  
 
 The frequency of the blink can also be adjusted by changing the formula used in the blink.  For example, you can increase the frequency to twice per second by multiplying the E: variable times 2.
 
@@ -53,4 +53,12 @@ The frequency of the blink can also be adjusted by changing the formula used in 
 Conversely, you can reduce the frequency to once every 5 seconds by diving the variable by 5.
 
 `(E:SIMULATION TIME, second) 5 / 2 %`
+
+We have seen in all of these examples a binary count.  But this count can be changed for other applications by modifying the divider in the modulo operation (%).  So for example a count from 0 to 5, every second, is just as easily programmed with:
+
+`(E:SIMULATION TIME, second) 6 %`
+
+or for every half second:
+
+`(E:SIMULATION TIME, second) 2 / 6 %`
 
