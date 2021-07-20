@@ -58,7 +58,7 @@ We have seen in all of these examples a binary count.  But this count can be cha
 
 `(E:SIMULATION TIME, second) 6 %`
 
-or for every half second:
+or for every two seconds:
 
 `(E:SIMULATION TIME, second) 2 / 6 %`
 
