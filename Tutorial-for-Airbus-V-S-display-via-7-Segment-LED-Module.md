@@ -1,5 +1,7 @@
 # _This Wiki is a work-in-progress_
 
+# Process Overview
+
 ## Ultimate Goal
 This tutorial will walk through the process of displaying the V/S value from the FBW (FlyByWire) A32NX project's Airbus A320. Following this tutorial will demonstrate the usage of MobiFlight Preconditions and combining multiple values onto a single LED module.
 
@@ -23,7 +25,15 @@ Software:
 * [FlyByWire Simulators A32NX Mod](https://flybywiresim.com/a32nx/)
 
 ## Data Elements to be Used
-Here's the data elements we'll need to create our composite display:
-| Logical Element | SimConnect Variable | Usage |
-| --- | --- | --- |
-| V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Sim value for V/S
+Here's the data elements we'll need to create our composite display. Each one will be explained in more detail in the Implementation section below. We're going to be placing different sources of data into specific LED characters within the same LED module.
+| Logical Element | SimConnect Variable | Transform | Comparison Settings | Usage | LED Range |
+| --- | --- | --- |  --- |  --- |  --- |
+| V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Abs($/100) | | Sim value for V/S | 2-3 |
+| V/S Rate (Dashes) | | | Literal "--" | Sim value for V/S | 2-3 |
+| V/S Small Zeros | | | Literal "oo" | Two lower case o's (not zeros) | 4-5 |
+| V/S Small Zeros (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 4-5 |
+| V/S Sign | | | Conditional literal "-" | Indicate when a V/S rate is negative | 1 |
+| V/S Sign (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 1 |
+| V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | |
+ 
+# Implementation
