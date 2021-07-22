@@ -1,0 +1,29 @@
+# _This Wiki is a work-in-progress_
+
+## Ultimate Goal
+This tutorial will walk through the process of displaying the V/S value from the FBW (FlyByWire) A32NX project's Airbus A320. Following this tutorial will demonstrate the usage of MobiFlight Preconditions and combining multiple values onto a single LED module.
+
+The results will yield:
+[placeholder for picture]
+
+This will be accomplished by composing multiple MobiFlight data elements:
+* Negation of the displayed value without moving the numerical data
+* Small zeros in the tens and ones digits
+* The appropriate "dashes" placeholder when V/S is managed
+
+## Prerequisites
+This tutorial assumes you already have a working MobiFlight installation and have gone through the [[Example 7 segment display]] example.
+
+Hardware needed:
+* 7 segment LED module
+* A MobiFlight supported Ardunio
+
+Software:
+* Microsoft Flight Simulator 2020
+* [FlyByWire Simulators A32NX Mod](https://flybywiresim.com/a32nx/)
+
+## Data Elements to be Used
+Here's the data elements we'll need to create our composite display:
+| Logical Element | SimConnect Variable | Usage |
+| --- | --- | --- |
+| V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Sim value for V/S
