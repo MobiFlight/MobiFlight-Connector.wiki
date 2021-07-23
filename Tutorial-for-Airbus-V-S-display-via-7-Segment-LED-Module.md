@@ -36,7 +36,7 @@ Here's the data elements we'll need to create our composite display. Each one wi
 | V/S Sign (Dashes) | | | Literal "-" | Placeholder when V/S is Managed | 1 | V/S is Managed = 1 |
 | V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | | |
 
-Important: We can't use a dashes placeholder ("------") for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
+Important: We can't use a single instance of the dashes placeholder ("------") for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
  
 # Implementation
 Additional details forthcoming
