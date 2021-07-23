@@ -32,7 +32,7 @@ Here's the data elements we'll need to create our composite display. Each one wi
 | V/S Rate (Dashes) | | | Literal "--" | Sim value for V/S | 2-3 | V/S is Managed = 1 |
 | V/S Small Zeros | | | Literal "oo" | Two lower case o's (not zeros) | 4-5 | V/S is Managed = 0 |
 | V/S Small Zeros (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 4-5 | V/S is Managed = 1 |
-| V/S Sign | | | Conditional literal "-" | Indicate when a V/S rate is negative | 1 | V/S is Managed = 0 |
+| V/S Sign | | | Conditional literal "-" | Indicates when a V/S rate is negative | 1 | V/S is Managed = 0 |
 | V/S Sign (Dashes) | | | Literal "-" | Placeholder when V/S is Managed | 1 | V/S is Managed = 1 |
 | V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | | |
 
