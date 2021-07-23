@@ -26,15 +26,15 @@ Software:
 
 ## Data Elements to be Used
 Here's the data elements we'll need to create our composite display. Each one will be explained in more detail in the Implementation section below. We're going to be placing different sources of data into specific LED characters within the same LED module.
-| Logical Element | SimConnect Variable | Transform | Comparison Settings | Usage | LED Range |
-| --- | --- | --- |  --- |  --- |  --- |
-| V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Abs($/100) | | Sim value for V/S | 2-3 |
-| V/S Rate (Dashes) | | | Literal "--" | Sim value for V/S | 2-3 |
-| V/S Small Zeros | | | Literal "oo" | Two lower case o's (not zeros) | 4-5 |
-| V/S Small Zeros (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 4-5 |
-| V/S Sign | | | Conditional literal "-" | Indicate when a V/S rate is negative | 1 |
-| V/S Sign (Dashes) | | | Literal "-" | Placeholder when V/S is Managed | 1 |
-| V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | |
+| Logical Element | SimConnect Variable | Transform | Comparison Settings | Usage | LED Range | Precondition |
+| --- | --- | --- |  --- |  --- |  --- | --- |
+| V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Abs($/100) | | Sim value for V/S | 2-3 | V/S is Managed = 0 |
+| V/S Rate (Dashes) | | | Literal "--" | Sim value for V/S | 2-3 | V/S is Managed = 1 |
+| V/S Small Zeros | | | Literal "oo" | Two lower case o's (not zeros) | 4-5 | V/S is Managed = 0 |
+| V/S Small Zeros (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 4-5 | V/S is Managed = 1 |
+| V/S Sign | | | Conditional literal "-" | Indicate when a V/S rate is negative | 1 | V/S is Managed = 0 |
+| V/S Sign (Dashes) | | | Literal "-" | Placeholder when V/S is Managed | 1 | V/S is Managed = 1 |
+| V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | | |
 
 Important: We can't use a dashes placeholder ("------") for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
  
