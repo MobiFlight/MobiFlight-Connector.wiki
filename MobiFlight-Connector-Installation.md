@@ -12,7 +12,7 @@ Whatch this short [Video Tutorial on](https://www.youtube.com/watch?v=QClMNh4FV5
 * Copy "Mobiflight-Installer.exe" to this folder and start the installer by double-clicking on the icon. MobiFlight does not require admin permissions.
 * Now you have Mobiflight installed like the screenshot below.
 
-![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/MF-install-1.png?raw=true)
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-1.png?raw=true)
 * Double-Click on "MobiFlight-Connector.exe" and start building your home cockpit.
 
 ### What next?
