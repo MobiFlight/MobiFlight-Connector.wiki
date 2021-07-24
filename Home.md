@@ -19,7 +19,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Mobiflight Connector Main Window]]
 * [[Flash module with MobiFlight firmware]]
 * [[Input Output functions]]
-* [[/Merging-configuration-files]]
+* [[Merging-configuration-files]]
 ### Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
