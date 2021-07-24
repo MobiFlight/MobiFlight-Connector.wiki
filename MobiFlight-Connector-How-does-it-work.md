@@ -1,1 +1,1 @@
-<img src="http://connectoo.fr/mf/MF-how-it-work.png" /><BR /><BR />
+<img src="https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/MF-how-it-work.png?raw=true" /><BR /><BR />
