@@ -1,1 +1,1 @@
-<img src="https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/MF-how-it-work.png?raw=true" /><BR /><BR />
+<img src="https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-how-it-work.png?raw=true" /><BR /><BR />
