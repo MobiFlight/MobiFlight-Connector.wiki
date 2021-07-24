@@ -3,11 +3,11 @@
 ## Install WASM module for MSFS 2020
 First, you need to close MSFS2020.<BR />
 On MobiFlight you can Auto Install the WASM module, select menu "Extras" --> "MSFS2020" --> "Install WASM module".<BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-wasm-1.png" /><BR /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-wasm-1.png?raw=true)
 If the WASM is install correctly, you get this message :<BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-wasm-2.png" /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-wasm-2.png?raw=true)
 ## Update Event list
 To update the Event list, select menu "Extras" --> "MSFS2020" --> "Download latest events".<BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-wasm-3.png" /><BR /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-wasm-3.png?raw=true)
 You have this message if the update is a success<BR /><BR />
-<img src="http://connectoo.fr/mf/mf-install-wasm-4.png" /><BR /><BR />
+![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-wasm-4.png?raw=true)
