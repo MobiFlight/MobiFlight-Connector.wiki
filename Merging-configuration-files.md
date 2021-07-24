@@ -5,9 +5,7 @@ The way this works is worth a bit of explanation, so that you can follow a sensi
 It is of course totally possible to have just a single configuration file that has everything on your home cockpit, but there are two use cases that benefit greatly from the functionality of config merging: 
 
  - Plane-specific configurations - If you have some panels that you use for all aircraft and then type-specific ones that are used only for certain planes, it would be nice to make any changes or updates to just one file instead of all of the different plane-specifig configs that use the same panel.
- - If you contribute to, or build openly designed panels and circuit boards using the [MobiFlight panel design template] 
-   (https://github.com/Mobiflight/mobiflight-templates) panel template and [open hardware MobiFlight panel repository] 
-   (https://github.com/Mobiflight/mobiflight-panels) they will generally have configuration files assocociated with them, 
+ - If you contribute to, or build or use the openly designed panels and circuit boards using the [MobiFlight panel design template](https://github.com/Mobiflight/mobiflight-templates) and [MobiFlight panel repository](https://github.com/Mobiflight/mobiflight-panels) they will generally have configuration files assocociated with them, 
    and those also might get updated later.
 
 By using a very simple workflow you can use "Merge config" to your advantage if you need separate config files for different aircraft.
