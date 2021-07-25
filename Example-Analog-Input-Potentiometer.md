@@ -8,3 +8,10 @@ On this example i use a mega2560.<BR/>
 ## MobiFlight configuration
 Add new input on MobiFlight and edit it.<BR />
 ![](https://connectoo.fr/mf/tuto-pot4.png)
+![](https://connectoo.fr/mf/tuto-pot5.png)
+<BR />
+On this example i will store the value to New MF variables, named "test" has a number.<BR />
+The value of the potentiometer is between 0 and 1023, and you need to use "@" to get the potentiometer value.<BR />
+## Create an output to test
+![](https://connectoo.fr/mf/tuto-pot6.png)
+![](https://connectoo.fr/mf/tuto-pot7.png)
