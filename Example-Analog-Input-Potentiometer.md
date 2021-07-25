@@ -7,4 +7,4 @@ On this example i use a mega2560.<BR/>
 ![](https://connectoo.fr/mf/tuto-pot2.png)
 ## MobiFlight configuration
 Add new input on MobiFlight and edit it.<BR />
-![](https://connectoo.fr/mf/tuto-pot3.png)
+![](https://connectoo.fr/mf/tuto-pot4.png)
