@@ -1,3 +1,7 @@
+# NOTE: The beta version of MobiFlight now supports internal variables.
+
+You very likely want to use the internal MobiFlight user variables intead of user-defined L-vars for most cases. These user-defined L-vars can however be useful in case you want to pass information between MobiFlight and other software that uses SimConnect.
+
 ### USER DEFINED L VARIABLES
 
 Wouldn't you like to create your own variables?  The MF WASM module allows the user to automatically create, read and write to L: type variables (“Lvars”) for his or her own use.  These user Lvars are typically used for precondition evaluation in internal control of Mobiflight configurations.  This technique is very similar to the use of user offsets in FSUIPC.  Here is a brief explanation of the steps you need to follow:
