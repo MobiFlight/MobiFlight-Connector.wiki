@@ -15,3 +15,9 @@ The value of the potentiometer is between 0 and 1023, and you need to use "@" to
 ## Create an output to test
 ![](https://connectoo.fr/mf/tuto-pot6.png)
 ![](https://connectoo.fr/mf/tuto-pot7.png)
+<BR />
+Choose "Mobiflight Variable", and set the name "test" has a number.<BR />
+## Active offline mode for testing
+Open Mobiflight settings and active "offline mode".<BR />
+![](https://connectoo.fr/mf/tuto-pot8.png)<BR/>
+Now you can "RUN", and turn the potentiometer, the output value store to "test" must change from 1 to 1023.
