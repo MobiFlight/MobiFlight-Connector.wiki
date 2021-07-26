@@ -45,3 +45,7 @@ We'll walk through the initial setup process and a few item mappings.
 First, we'll want to ensure we have the LED module configured. This can be accessed under the menu item Extras -> Settings, then click on the MobiFlight Modules. You should see that your Output is configured with the appropriate settings. In this example, we'll using the Name "VS Display".
 
 ![image](https://user-images.githubusercontent.com/2242776/127073438-ec043f98-6d1e-4958-9101-070d5d77edec.png)
+
+Following the table above (Data Elements to be Used), create a new Mapping with the description "V/S Rate", using the SimConnect variable of "(L:A32NX_AUTOPILOT_VS_SELECTED)". Since the value is always represented in hundreds, we want to disregard the sim's tens and ones values by dividing the value by 100. Furthermore, we are going to manually provide our own sign value, since MobiFlight would shift the underlying values to the right in our display to accommodate the negative sign. Therefore, we'll include a transformation of Abs($/100).
+
+![image](https://user-images.githubusercontent.com/2242776/127074088-42fdca15-fe17-4e91-af2f-38945be59f76.png)
