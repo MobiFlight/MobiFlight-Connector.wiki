@@ -40,4 +40,7 @@ Here's the data elements we'll need to create our composite display. Each one wi
 Important: We can't use a single instance of the dashes placeholder ("------") for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
  
 # Implementation
-Additional details forthcoming
+We'll walk through the initial setup process and a few item mappings.
+
+First, we'll want to ensure we have the LED module configured. This can be accessed under the menu item Extras -> Settings, then click on the MobiFlight Modules. You should see that your Output is configured with the appropriate settings. In this example, we'll using the Name "VS Display".
+![image](https://user-images.githubusercontent.com/2242776/127073438-ec043f98-6d1e-4958-9101-070d5d77edec.png)
