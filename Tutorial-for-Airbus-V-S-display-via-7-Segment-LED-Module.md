@@ -6,7 +6,7 @@
 This tutorial will walk through the process of displaying the V/S value from the FBW (FlyByWire) A32NX project's Airbus A320. Following this tutorial will demonstrate the usage of MobiFlight Preconditions and combining multiple values onto a single LED module.
 
 The results will yield:
-[placeholder for picture]
+![](https://user-images.githubusercontent.com/2242776/127072313-ab48d102-12cc-4b1d-92bc-56884d51d162.jpg)
 
 This will be accomplished by composing multiple MobiFlight data elements:
 * Negation of the displayed value without moving the numerical data
