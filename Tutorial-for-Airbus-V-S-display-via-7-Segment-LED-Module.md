@@ -53,3 +53,8 @@ Following the table above (Data Elements to be Used), create a new Mapping with 
 Now we specify the LCD module we previously created and map it to the appropriate LED Range, being sure to check "Use Left Padding" with the value of "0" (so a transformed value of 2, for example, would display as 02):
 
 ![image](https://user-images.githubusercontent.com/2242776/127074400-77cba44a-ae5b-4992-92fd-bce56c297097.png)
+
+This is a good time to check that your display is functional, it displays the thousands and hundreds places, and does *not* display a negative sign at this point. It should look like this:
+
+![image](https://user-images.githubusercontent.com/2242776/127074724-d2bc4f8b-77ed-491b-964c-382da93bad02.png)
+
