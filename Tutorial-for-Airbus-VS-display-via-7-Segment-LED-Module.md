@@ -94,6 +94,17 @@ First we create a Mapping to determine if V/S is managed. Create a configuration
 
 Now that we have this, you can use it to create preconditions (in pairs) to swap out each of the field groups with literal dashes in managed mode. We'll just the walk through this for one of the fields, V/S Rate (characters 2-3).
 
-Edit the "V/S Rate" mapping, and add a precondition to only process the mapping when "V/S is Managed" is equal to 1:
+Edit the "V/S Rate" mapping, and add a precondition to only process the mapping when "V/S is Managed" is equal to 0:
 
-![image](https://user-images.githubusercontent.com/2242776/127076434-d6b7e088-80c1-40fa-89fb-4e589b38518b.png)
+![image](https://user-images.githubusercontent.com/2242776/127076907-d31ede22-7fd6-423a-9bc7-cbd105eee406.png)
+
+Now we pair it with a literal "--" value (two dashes, since the field we're replace is two digits long). Create a new mapping, "V/S Rate (Dashes)", SimConnect type with no Variable specified, using the same "comparison" trick shown above (for the small zeros) to display two dashes:
+
+![image](https://user-images.githubusercontent.com/2242776/127076704-7643928d-aa3b-4582-9b3c-cf1d85160886.png)
+
+Under the display tab, choose the same display fields to which we are "pairing" the value:
+
+![image](https://user-images.githubusercontent.com/2242776/127076791-9570cbcd-31d2-4108-9f8f-2f4a2e9764b0.png)
+
+And then under the precondition tab, indicate this configuration is only evaluated when "V/S is Managed" is equal to 1:
+![image](https://user-images.githubusercontent.com/2242776/127076836-9326c4f2-02b5-4bde-a766-f48a8e201d87.png)
