@@ -92,6 +92,8 @@ Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduc
 
 ![image](https://user-images.githubusercontent.com/86563553/127091344-4946a1ec-4669-4ebb-a9bf-79da0ce041d8.png)
 
+This config example uses an analog potentiometer as input device.  The analog position of the pot is read and adjusted to a range of 0-16383, and then sent to a K: event to set the position of the airplane spoilers.  The value is converted to percent and stored in a user L: variable that can then be displayed as an output.
+
 NOTES ON THE NEW FEATURE:
 * The input event trigger can be a button, an encoder, or the new analog type (pots)
 * Instead of calling an event name in events.txt, the code in the box is sent for execution
