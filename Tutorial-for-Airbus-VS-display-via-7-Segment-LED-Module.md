@@ -84,7 +84,7 @@ At this point you should see this when running the configuration and setting a n
 ![image](https://user-images.githubusercontent.com/2242776/127076066-ab9af7c5-78cd-49aa-87ff-978c51a4d6c8.png)
 
 ## Managed V/S
-Almost there! Now we want to replace the displayed values with negative signs if the V/S is managed. NOTE: We cannot replace all the LED character positions at the same time. This must be done in a manner that "pairs" the managed and non-managed mode for each of the field groups: 1, 2-3, 4-5.
+Almost there! Now we want to replace the displayed values with dashes if the V/S is managed. NOTE: We cannot replace all the LED character positions at the same time. This must be done in a manner that "pairs" the managed and non-managed mode for each of the field groups: 1, 2-3, 4-5.
 
 First, we create a Mapping to determine if V/S is managed. Create a configuration "V/S is Managed", using the SimConnect variable of "(L:A32NX_FCU_VS_MANAGED)"
 
