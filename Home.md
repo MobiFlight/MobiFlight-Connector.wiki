@@ -26,7 +26,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Example 7 segment display]]
 * [[Example Servo motor]]
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
-* [[Tutorial for Airbus V/S display via 7-Segment LED Module]]
+* [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
 ### MSFS2020
 * [[MSFS2020 Install WASM module and Event List]]
