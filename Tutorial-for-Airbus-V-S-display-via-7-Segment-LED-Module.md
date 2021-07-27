@@ -76,3 +76,7 @@ You can now test that the negative sign appears appropriately in position one wh
 This is an easy one. Create a new Mapping, "V/S Small Zeros", choose SimConnect as the Variable Type, but don't specify any variable, since we're going to show a literal value. Under the "Compare" tab, change the "Comparison Settings" to display "oo" (two lower case o letters from the alphabet) if the "current value is" equal to zero (always true in this case).
 
 ![image](https://user-images.githubusercontent.com/2242776/127075897-2b673d95-9ef3-4c19-93ee-3e64eb8b70c7.png)
+
+Then go to the "Display" tab and specify the positions as 4 and 5:
+
+![image](https://user-images.githubusercontent.com/2242776/127075935-d91d5eb5-dc7c-47f8-b7f7-1defbe9ee4f4.png)
