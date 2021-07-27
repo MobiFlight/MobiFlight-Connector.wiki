@@ -86,6 +86,23 @@ _Version 0.22_
 
 20. **Do contribute to our community.**  Once you have successfully tested an event, you are encouraged to contribute to the community by posting your events to the online spreadsheet repository.  The address is down below in the Online References.  If you don’t feel confortable doing this, you could instead post your findings in the MSFS2020 wasm module channel of the Mobiflight Discord server.  Someone will be able to add your findings to the online spreadsheet or help you do it.  When you make changes or additions to the spreadsheet, please post a message on the channel to let everyone know of the incoming changes.
 
+### NEW CUSTOM INPUT CODE BOX (SECTION UNDER CONSTRUCTION)
+
+Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduced in the Inputs Config Wizard: **"Custom Input"**. This feature provides a code box where the user is free to define whatever code he wishes to run in the simulator.  This is a very powerful tool that allows us to basically specify any valid RPN code for input execution, in combination with config references and preconditions.  
+
+![image](https://user-images.githubusercontent.com/86563553/127091344-4946a1ec-4669-4ebb-a9bf-79da0ce041d8.png)
+
+NOTES ON THE NEW FEATURE:
+The input event trigger can be a button, an encoder, or the new analog type (pots)
+Instead of calling an event name in events.txt, the code in the box is sent for execution
+No event name is needed
+The code cannot be longer than 255 characters
+Config references can be included using their respective placeholders
+Opens the possibility to now send parameters to SET type events, e.g. `@ (>K:SPOILERS_SET)`
+All the code entered in the Custom Input box is stored in the MF mcc file
+
+The implications can be significant for people that want to test new events or code.  Writing code in events.user.txt can still be done and works as before, but it is not really necessary anymore.  The code in Custom Input is managed by Mobiflight and sent for execution to MSFS2020, whenever it is required.  Neither the simulator, nor the MF WASM module need to have prior knowledge of this code, in order for it to be executed.  This implies that testing new code with the Custom Input box does not require you to restart the simulator, nor use the "touch" command anymore.
+
 ### CONCLUSION
 
   This search, testing and recording of simulator events is an ongoing effort of the Mobiflight community, so that other members can benefit from our previous accumulated experiences and be able to build panels or home cockpits for flight simulation more easily.  
