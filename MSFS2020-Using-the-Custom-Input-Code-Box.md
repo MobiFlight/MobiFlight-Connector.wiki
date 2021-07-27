@@ -1,4 +1,4 @@
-### NEW CUSTOM INPUT CODE BOX (SECTION UNDER CONSTRUCTION)
+### NEW CUSTOM INPUT CODE BOX
 
 Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduced in the Inputs Config Wizard: **"Custom Input"**. This feature provides a code box where the user is free to define whatever code he wishes to run in the simulator.  This is a very powerful tool that allows us to basically specify any valid RPN code for input execution, in combination with config references and preconditions.  
 
