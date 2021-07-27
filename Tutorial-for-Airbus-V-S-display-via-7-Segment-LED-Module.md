@@ -46,6 +46,8 @@ First, we'll want to ensure we have the LED module configured. This can be acces
 
 ![image](https://user-images.githubusercontent.com/2242776/127073438-ec043f98-6d1e-4958-9101-070d5d77edec.png)
 
+## V/S Rate
+
 Following the table above (Data Elements to be Used), create a new Mapping with the description "V/S Rate", using the SimConnect variable of "(L:A32NX_AUTOPILOT_VS_SELECTED)". Since the value is always represented in hundreds, we want to disregard the sim's tens and ones values by dividing the value by 100. Furthermore, we are going to manually provide our own sign value, since MobiFlight would shift the underlying values to the right in our display to accommodate the negative sign. Therefore, we'll include a transformation of Abs($/100).
 
 ![image](https://user-images.githubusercontent.com/2242776/127074088-42fdca15-fe17-4e91-af2f-38945be59f76.png)
@@ -57,4 +59,9 @@ Now we specify the LCD module we previously created and map it to the appropriat
 This is a good time to check that your display is functional, it displays the thousands and hundreds places, and does *not* display a negative sign at this point. It should look like this:
 
 ![image](https://user-images.githubusercontent.com/2242776/127074724-d2bc4f8b-77ed-491b-964c-382da93bad02.png)
+
+## V/S Negative Sign
+Now let's create a new Mapping with the description "V/S Sign". For this mapping, use the SimConnect "(L:A32NX_AUTOPILOT_VS_SELECTED)" once again. Under the Compare tab, display a negative sign if the value is less than zero, otherwise a blank string value of one space " " without the quotes. (You can see that there's a blank space entered into the "else set to" field directly before the cursor in the following screenshot)
+
+![image](https://user-images.githubusercontent.com/2242776/127075140-3403f069-239e-4f15-8bcc-73e6c62449a8.png)
 
