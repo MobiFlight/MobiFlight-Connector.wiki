@@ -108,3 +108,15 @@ Under the display tab, choose the same display fields to which we are "pairing" 
 
 And then under the precondition tab, indicate this configuration is only evaluated when "V/S is Managed" is equal to 1:
 ![image](https://user-images.githubusercontent.com/2242776/127076836-9326c4f2-02b5-4bde-a766-f48a8e201d87.png)
+
+This is a good time to test that the V/S Rate field (digits 2-3) are correctly replaced with dashes when the V/S Rate is in managed mode:
+
+![image](https://user-images.githubusercontent.com/2242776/127077111-b0b38b7a-e027-409a-9652-66ba30379eaa.png)
+
+## Complete the Remaining Placeholders
+Now, you'll need to repeat the previous logical steps (in the "Managed V/S" section) for all the other field groups: V/S Sign (character 1) and V/S Small Zeros (characters 4-5). Be careful that you choose the appropriate number of dashes to replace in your placeholder pair for each field group.
+
+## Wrapping Up
+Once you've completed the process, you should have a V/S indicator that maps exactly to the sim, with the exception of the plus sign for positive climb rates (you can't display them on a normal 7-segment LED display).
+
+Happy flying!
