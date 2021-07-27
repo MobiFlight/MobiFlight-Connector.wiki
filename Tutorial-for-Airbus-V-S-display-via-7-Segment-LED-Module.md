@@ -49,3 +49,7 @@ First, we'll want to ensure we have the LED module configured. This can be acces
 Following the table above (Data Elements to be Used), create a new Mapping with the description "V/S Rate", using the SimConnect variable of "(L:A32NX_AUTOPILOT_VS_SELECTED)". Since the value is always represented in hundreds, we want to disregard the sim's tens and ones values by dividing the value by 100. Furthermore, we are going to manually provide our own sign value, since MobiFlight would shift the underlying values to the right in our display to accommodate the negative sign. Therefore, we'll include a transformation of Abs($/100).
 
 ![image](https://user-images.githubusercontent.com/2242776/127074088-42fdca15-fe17-4e91-af2f-38945be59f76.png)
+
+Now we specify the LCD module we previously created and map it to the appropriate LED Range, being sure to check "Use Left Padding" with the value of "0" (so a transformed value of 2, for example, would display as 02):
+
+![image](https://user-images.githubusercontent.com/2242776/127074400-77cba44a-ae5b-4992-92fd-bce56c297097.png)
