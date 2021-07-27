@@ -80,3 +80,20 @@ This is an easy one. Create a new Mapping, "V/S Small Zeros", choose SimConnect 
 Then go to the "Display" tab and specify the positions as 4 and 5:
 
 ![image](https://user-images.githubusercontent.com/2242776/127075935-d91d5eb5-dc7c-47f8-b7f7-1defbe9ee4f4.png)
+
+At this point you should see this when running the configuration and setting a negative V/S value within the sim:
+
+![image](https://user-images.githubusercontent.com/2242776/127076066-ab9af7c5-78cd-49aa-87ff-978c51a4d6c8.png)
+
+## Managed V/S
+Almost there! Now we want to replace the displayed values with negative signs if the V/S is managed. NOTE: We cannot replace all the LED character positions at the same time. This must be done in a manner that "pairs" the managed and non-managed mode for each of the field groups: 1, 2-3, 4-5.
+
+First we create a Mapping to determine if V/S is managed. Create a configuration "V/S is Managed", using the SimConnect variable of "(L:A32NX_FCU_VS_MANAGED)"
+
+![image](https://user-images.githubusercontent.com/2242776/127076314-ff92ed40-d245-46bb-9ec8-d2e3b7061fd4.png)
+
+Now that we have this, you can use it to create preconditions (in pairs) to swap out each of the field groups with literal dashes in managed mode. We'll just the walk through this for one of the fields, V/S Rate (characters 2-3).
+
+Edit the "V/S Rate" mapping, and add a precondition to only process the mapping when "V/S is Managed" is equal to 1:
+
+![image](https://user-images.githubusercontent.com/2242776/127076434-d6b7e088-80c1-40fa-89fb-4e589b38518b.png)
