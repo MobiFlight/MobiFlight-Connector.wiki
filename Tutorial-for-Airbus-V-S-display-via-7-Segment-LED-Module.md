@@ -65,3 +65,9 @@ Now let's create a new Mapping with the description "V/S Sign". For this mapping
 
 ![image](https://user-images.githubusercontent.com/2242776/127075140-3403f069-239e-4f15-8bcc-73e6c62449a8.png)
 
+Under the Display tab, specify digit 1 for the position.
+
+![image](https://user-images.githubusercontent.com/2242776/127075169-f53714d9-13a7-43ca-999b-b055b7b3ac73.png)
+
+You can now test that the negative sign appears appropriately in position one when changing your V/S Rate to a negative value within the sim.
+
