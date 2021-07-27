@@ -1,5 +1,3 @@
-# _This Wiki is a work-in-progress_
-
 # Process Overview
 
 ## Ultimate Goal
@@ -26,7 +24,7 @@ Software:
 * [FlyByWire Simulators A32NX Mod](https://flybywiresim.com/a32nx/)
 
 ## Data Elements to be Used
-Here's the data elements we'll need to create our composite display. Each one will be explained in more detail in the Implementation section below. We're going to be placing different sources of data into specific LED characters within the same LED module.
+Here are the data elements we'll need to create our composite display. Each one will be explained in more detail in the Implementation section below. We're going to be placing different sources of data into specific LED characters within the same LED module.
 | Logical Element | SimConnect Variable | Transform | Comparison Settings | Usage | LED Range | Precondition |
 | --- | --- | --- |  --- |  --- |  --- | --- |
 | V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Abs($/100) | | Sim value for V/S | 2-3 | V/S is Managed = 0 |
@@ -42,7 +40,7 @@ Important: We can't use a single instance of the dashes placeholder ("------") f
 # Implementation
 We'll walk through the initial setup process and a few item mappings.
 
-First, we'll want to ensure we have the LED module configured. This can be accessed under the menu item Extras -> Settings, then click on the MobiFlight Modules. You should see that your Output is configured with the appropriate settings. In this example, we'll using the Name "VS Display".
+First, we'll want to ensure we have the LED module configured. This can be accessed under the menu item Extras -> Settings, then click on the MobiFlight Modules. You should see that your Output is configured with the appropriate settings. In this example, we'll use the Name "VS Display".
 
 ![image](https://user-images.githubusercontent.com/2242776/127073438-ec043f98-6d1e-4958-9101-070d5d77edec.png)
 
@@ -88,17 +86,17 @@ At this point you should see this when running the configuration and setting a n
 ## Managed V/S
 Almost there! Now we want to replace the displayed values with negative signs if the V/S is managed. NOTE: We cannot replace all the LED character positions at the same time. This must be done in a manner that "pairs" the managed and non-managed mode for each of the field groups: 1, 2-3, 4-5.
 
-First we create a Mapping to determine if V/S is managed. Create a configuration "V/S is Managed", using the SimConnect variable of "(L:A32NX_FCU_VS_MANAGED)"
+First, we create a Mapping to determine if V/S is managed. Create a configuration "V/S is Managed", using the SimConnect variable of "(L:A32NX_FCU_VS_MANAGED)"
 
 ![image](https://user-images.githubusercontent.com/2242776/127076314-ff92ed40-d245-46bb-9ec8-d2e3b7061fd4.png)
 
-Now that we have this, you can use it to create preconditions (in pairs) to swap out each of the field groups with literal dashes in managed mode. We'll just the walk through this for one of the fields, V/S Rate (characters 2-3).
+Now that we have this, you can use it to create preconditions (in pairs) to swap out each of the field groups with literal dashes in managed mode. We'll walk through this for one of the fields, V/S Rate (characters 2-3).
 
 Edit the "V/S Rate" mapping, and add a precondition to only process the mapping when "V/S is Managed" is equal to 0:
 
 ![image](https://user-images.githubusercontent.com/2242776/127076907-d31ede22-7fd6-423a-9bc7-cbd105eee406.png)
 
-Now we pair it with a literal "--" value (two dashes, since the field we're replace is two digits long). Create a new mapping, "V/S Rate (Dashes)", SimConnect type with no Variable specified, using the same "comparison" trick shown above (for the small zeros) to display two dashes:
+Now we pair it with a literal "--" value (two dashes, since the field we're going to replace is two digits long). Create a new mapping, "V/S Rate (Dashes)", SimConnect type with no Variable specified, using the same "comparison" trick shown above (for the small zeros) to display two dashes:
 
 ![image](https://user-images.githubusercontent.com/2242776/127076704-7643928d-aa3b-4582-9b3c-cf1d85160886.png)
 
