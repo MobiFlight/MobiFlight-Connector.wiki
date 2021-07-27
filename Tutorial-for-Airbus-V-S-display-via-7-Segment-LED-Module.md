@@ -70,4 +70,4 @@ Under the Display tab, specify digit 1 for the position.
 ![image](https://user-images.githubusercontent.com/2242776/127075169-f53714d9-13a7-43ca-999b-b055b7b3ac73.png)
 
 You can now test that the negative sign appears appropriately in position one when changing your V/S Rate to a negative value within the sim.
-
+![image](https://user-images.githubusercontent.com/2242776/127075512-344b0c27-7c24-4934-af0e-598ed590dfa7.png)
