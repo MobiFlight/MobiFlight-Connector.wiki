@@ -58,7 +58,7 @@ Now we specify the LCD module we previously created and map it to the appropriat
 
 This is a good time to check that your display is functional, it displays the thousands and hundreds places, and does *not* display a negative sign at this point. It should look like this:
 
-![image](https://user-images.githubusercontent.com/2242776/127074724-d2bc4f8b-77ed-491b-964c-382da93bad02.png)
+![image](https://user-images.githubusercontent.com/2242776/127075634-2aed0e7c-4752-453e-b8a6-371319a96fdf.png)
 
 ## V/S Negative Sign
 Now let's create a new Mapping with the description "V/S Sign". For this mapping, use the SimConnect "(L:A32NX_AUTOPILOT_VS_SELECTED)" once again. Under the Compare tab, display a negative sign if the value is less than zero, otherwise a blank string value of one space " " without the quotes. (You can see that there's a blank space entered into the "else set to" field directly before the cursor in the following screenshot)
