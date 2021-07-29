@@ -58,7 +58,7 @@ _Version 0.22_
 
 13. **Do pay close attention to the spaces in the code.**  The code parser is very unforgiving.  There is no space after the if and els clauses.  There is no space after the opening and before the closing parenthesis in a variable name.  There MUST be at least one space between two variables or between any other elements in a script.
 
-14. **Do be careful when transcribing.**  We have not yet found a way to copy/paste from the model behaviors window, so, at this time, careful transcription of the code presented in MSFS is the only way to work.
+14. **New InputEvents tab in Model Behaviors.**  Since MSFS2020 version 1.18.13, a redesign of the Model Behaviors window was made.  Among the new features, there is a tab called **"InputEvents"** that shows all the registered events for a particular airplane, with the code related to each event.  When selecting one event in this page, there is an option to "Add to control panel" which opens a new box to the right with the event details. Variations of the same event are presented in tabs: Init, Value, Inc, Dec and Set.  The code presented in these boxes can be selected with the mouse and copy/pasted to a code editor.  This makes it far easier to extract, edit and test events. Many more functions are available from this tab, but are beyond the scope of this writing.
 
 15. **Do mind how events.user.txt is processed.**  The WASM module will always merge events.user.txt over events.txt when starting up.  Please note that this process implies that any new names in events.user.txt will be added, and any duplicate names will be overwritten.  Also please note that the contents of events.user.txt WILL ALWAYS PREVAIL over the contents of events.txt.  This means you can change an existing event code by putting its name with the new code for it in events.user.txt.  Do be careful and mind what you are doing.  You have to remember that your code in events.user.txt is the one being executed.   When in doubt, it is safer to use new names for your tests.
 
@@ -105,6 +105,9 @@ If you have questions or comments, be sure to join us in the Mobiflight forum an
 
 
 ### ONLINE RESOURCES REFERENCE
+
+MSFS SDK Documentation:
+[https://docs.flightsimulator.com/html/index.htm#t=Introduction%2FIntroduction.htm&rhsearch=status&ux=search](https://docs.flightsimulator.com/html/index.htm#t=Introduction%2FIntroduction.htm&rhsearch=status&ux=search)
 
 RPN Scripting (prepar3d): 
 [https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html)
