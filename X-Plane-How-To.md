@@ -51,7 +51,7 @@
 <p>Thanks to slammer88 for providing the examples!</p>
 <h4>Example: Zibo Mod 737-800</h4>
 <p>There is another config shared for the popular Zibo 737-800 Mod:</p>
-<p><a href="forum/topic/5648.html">https://www.mobiflight.com/forum/topic/5648.html</a></p>
+<p><a href="https://www.mobiflight.com/forum/topic/5648.html">https://www.mobiflight.com/forum/topic/5648.html</a></p>
 <p>Thanks to Banzay for sharing this with us!</p>
 </div>
 
