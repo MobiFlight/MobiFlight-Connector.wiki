@@ -46,7 +46,7 @@
 <h3>Add your own entry</h3>
 <p>If you would like to create your custom configuration you just have to edit the config file and you will have to follow the syntax that XPUIPC supports. The config file itself explains the different options. It might be a little overwhelming in the beginning but take the time and read it a couple of times and you will understand how it works.</p>
 <h4>Basic Syntax with Examples</h4>
-<p>There is a nice tutorial that slammer88 has provided on the forums:&nbsp;<a href="forum/topic/2926.html">https://www.mobiflight.com/forum/topic/2926.html</a>&nbsp;</p>
+<p>There is a nice tutorial that slammer88 has provided on the forums:&nbsp;<a href="https://www.mobiflight.com/forum/topic/2926.html">https://www.mobiflight.com/forum/topic/2926.html</a>&nbsp;</p>
 <p>It explains how the syntax of how to read and write a DataRef and also how to trigger a command.</p>
 <p>Thanks to slammer88 for providing the examples!</p>
 <h4>Example: Zibo Mod 737-800</h4>
