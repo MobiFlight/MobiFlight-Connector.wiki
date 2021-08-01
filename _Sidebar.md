@@ -1,0 +1,34 @@
+## Installation
+* [[MobiFlight Connector Installation]] &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [[Mobiflight Connector BETA version installation]]
+* [[Modules]]
+* [[MobiFlight Connector Files Structure]]
+* [[MobiFlight Connector Uninstall]]&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [[Modules Reset to factory default]]
+## MobiFlight Connector - User Interface
+* [[MobiFlight Connector How does it work]]
+* [[Mobiflight Connector Main Window]]
+* [[Flash module with MobiFlight firmware]]
+* [[Input and Output devices]]
+* [[Input Actions]]
+* [[Merging configuration files]]
+## Examples and tutorials
+* [[Examples Output LEDs]]
+* [[Examples Input Switch]]
+* [[Example 7 segment display]]
+* [[Example Servo motor]]
+* [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
+* [[Tutorial for Airbus VS display via 7-Segment LED Module]]
+* [[Example Analog Input Potentiometer]]
+## MSFS2020
+* [[MSFS2020 Using the Custom Input Code Box]]
+* [[MSFS2020 Install WASM module and Event List]]
+* [[MSFS2020 How to Create and Use User Defined Lvars]]
+* [[MSFS2020 How to Create a Blinking LED configuration]]
+* [[MSFS2020 User Defined WASM Module Events Best Practices]]
+* [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
+* <a href="https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit#gid=1409921011">MSFS2020 Events Community File</a>
+## X-Plane
+* [[X-Plane How To]]
+## [[FAQ]]
+## How to contribute
