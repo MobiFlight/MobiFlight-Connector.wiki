@@ -31,4 +31,4 @@
 ## X-Plane
 * [[X-Plane How To]]
 ## [[FAQ]]
-## How to contribute
+## [[Developer Guide]]
