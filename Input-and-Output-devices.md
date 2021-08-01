@@ -50,7 +50,17 @@ Encoders support the following events
 ### Analog inputs
 Analog input devices can be connected to the analog pins of your MobiFlight Board. An analog input device will vary the voltage between 0-5V at the respective pin which will translated into a **value between 0 and 1024**.
 
+#### Device Settings
 <img src="images/input-type-analog-input.png" width="400" />
+
+**Pin Settings**
+* Pin - Only allows to choose from the analog pins that are available.
+
+**Sensitivity**
+* Can be set from high (1) to low (20) - the value indicates how much the value has to change at the analog input to actually trigger an input event. The smaller the value, the more events are triggered.
+
+**Name**
+* The name of the device (max 16 characters)
 
 #### Events
 Analog input devices provide the following events
