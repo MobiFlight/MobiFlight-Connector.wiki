@@ -28,6 +28,13 @@ You can use simple replacements, e.g. @ for the current input value (makes sense
 ## MobiFlight Variable
 <img src="images/input-action-mobiflight-variable.png" align="center" width="400" />
 
+You can store values in MobiFlight variables when a user triggers an input event.
+
+### Settings
+* Type - Number or String. Number stores value for variable as number; String stores value for variable as String.
+* Name - The name of the variable. There are no restriction or conventions. Names are case-senstive, e.g. "myVar" is not the same as "MYVAR" or "myvar"
+* Value - the value that you would like to store. You can use replacements, e.g. @ for the current input value (makes sense for the potentiometer), and you can reference placeholders defined for the config (on the config reference tabs). The value field also supports expressions.
+
 ## Retrigger Switches
 <img src="images/input-action-mobiflight-retrigger-switches.png" align="center" width="400" />
 
