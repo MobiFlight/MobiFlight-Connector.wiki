@@ -1,9 +1,9 @@
 ## Installation
-* [[MobiFlight Connector Installation]] &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [[MobiFlight Connector Installation]]
 * [[Mobiflight Connector BETA version installation]]
 * [[Modules]]
 * [[MobiFlight Connector Files Structure]]
-* [[MobiFlight Connector Uninstall]]&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
 ## MobiFlight Connector - User Interface
 * [[MobiFlight Connector How does it work]]
