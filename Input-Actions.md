@@ -12,6 +12,8 @@ MobiFlight provides different options as Input Actions when a user triggers an I
 For these Events, the following Input Actions are available:
 
 ## MSFS2020 - Events
+<img src="images/input-action-msfs2020-events.png" align="center" width="400" />
+
 ## MSFS2020 - Custom Input
 <img src="images/input-action-custom-input.png" align="center" width="400" />
 
@@ -24,14 +26,30 @@ You can use simple replacements, e.g. @ for the current input value (makes sense
 
 **Expression syntax is not possible** to prevent conflicts with the code.
 ## MobiFlight Variable
+<img src="images/input-action-mobiflight-variable.png" align="center" width="400" />
+
 ## Retrigger Switches
+<img src="images/input-action-mobiflight-retrigger-switches.png" align="center" width="400" />
+
 ## FSUIPC - Offset
+<img src="images/input-action-fsuipc-offset.png" align="center" width="400" />
+
 ## FSUIPC - EventID
+<img src="images/input-action-fsuipc-event.png" align="center" width="400" />
+
 ## FSUIPC - PMDG EventID
-## FSUIPC - EventID
+<img src="images/input-action-fsuipc-pmdg-event.png" align="center" width="400" />
+
 ## FSUIPC - Jeehell Events
+<img src="images/input-action-fsuipc-jeehell-events.png" align="center" width="400" />
+
 ## FSUIPC - Lua Macro
+<img src="images/input-action-fsuipc-macro.png" align="center" width="400" />
+
 ## Keyboard Input
+<img src="images/input-action-keyboard.png" align="center" width="400" />
+
 ## vJoy - Virtual Joystick
+<img src="images/input-action-vjoy-virtual-joystick.png" align="center" width="400" />
 
  
