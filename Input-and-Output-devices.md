@@ -18,14 +18,29 @@ Switches comes as momentary buttons (push button), latch buttons (they stay pres
 * (ON)-OFF-ON -These switches require two input pins. One On position is momentarily only as long as the user holds the switch. On release the switch snaps back to the OFF (middle) position. The opposite ON-position is a permanent position.
 ### Encoders
 Encoders are important for building cockpits because many avionics use them.
+
+#### Events
+Encoders support the following events
+* onLeft 
+* onLeftFast
+* onRight
+* onRightFast
+
+#### Devices
 * Single Shaft Encoders
 * Dual Shaft Encoders
+
 ### Analog inputs
 Analog input devices can be connected to the analog pins of your MobiFlight Board. An analog input device will vary the voltage between 0-5V at the respective pin which will translated into a **value between 0 and 1024**.
 
-#### Events
-Analog input devices provide _onChange_-Events and you can reference the current value by using the @-Symbol.
+<img src="images/input-type-analog-input.png" witdh="400" />
 
+#### Events
+Analog input devices provide the following events
+* onChange - is triggered when the input value changes (depending on sensitivity setting)
+and you can reference the current value by using the @-Symbol.
+
+#### Devices
 **Potentiometers** are the typical device that you can connect via an analog input.
 
 ## Outputs
