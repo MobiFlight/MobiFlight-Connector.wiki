@@ -1,6 +1,7 @@
 The following device types are currently supported by the MobiFlight firmware:
-## Inputs
-Input devices are all kinds of devices that allow a user to trigger an event through a hardware device.
+## Input devices
+Input devices are all kinds of devices that allow a user to trigger an input event through a hardware device.
+
 ### Buttons and Switches
 You can use any kind of buttons and switches. There are many forms and shapes:
 * Push buttons
@@ -19,8 +20,12 @@ Switches comes as momentary buttons (push button), latch buttons (they stay pres
 Encoders are important for building cockpits because many avionics use them.
 * Single Shaft Encoders
 * Dual Shaft Encoders
-### Analog inputs (since 9.0)
-* Potentiometers
+### Analog inputs
+Analog input devices can be connected to the analog pins of your MobiFlight Board. An analog input device will vary the voltage between 0-5V at the respective pin which will translated into a **value between 0 and 1024**.
+Analog input devices provide _onChange_-Events and you can reference the current value by using the @-Symbol.
+
+**Potentiometers** are the typical device that you can connect via an analog input.
+
 ## Outputs
 ### Simple output such as LEDs
 ### 7 segments modules base on MAX7219 chip only
