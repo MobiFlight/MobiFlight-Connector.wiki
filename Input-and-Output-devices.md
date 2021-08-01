@@ -22,7 +22,19 @@ Encoders are important for building cockpits because many avionics use them.
 #### Device Settings
 <img src="images/input-type-encoder.png" width="400" />
 
+**Pin Settings**
+* Left Pin
+* Right Pin
 
+**Type**
+* 1 detent per cycle (00)
+* 1 detent per cycle (11)
+* 2 detents per cycle (00, 11)
+* 2 detents per cycle (01, 10)
+* 4 detents per cycle
+
+**Name**
+* The name of the device (max 16 characters)
 
 #### Events
 Encoders support the following events
