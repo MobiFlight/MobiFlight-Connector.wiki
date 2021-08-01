@@ -7,10 +7,20 @@ You can use any kind of buttons and switches. There are many forms and shapes:
 * Tactile switches
 * Micro switches
 * Toggle switches
-* Kill
- switches
-# Encoders
-### Analog input (since 8.2.0.5)
+* Kill switches
+
+Switches comes as momentary buttons (push button), latch buttons (they stay pressed) or switches that have a handle that you can flip, where the position also can be momentary (ON), or stays ON. There are typical configurations for such switches:
+* ON-OFF - These switches require one input pin. The handle can be moved in ON position or in OFF position providing a low or high signal to the MobiFlight Board.
+* ON-ON - These switches require two input pins. The handle can be set to two different positions (on and off) but both have their own high signal. 
+* (ON)-OFF - Switch requires one input pin. On position is only momentarily as long as user holds the switch in the ON-position. On releasing the handle, the switch will go back to the OFF position.
+* ON-OFF-ON - These switches require two input pins. The handle can be set to three different positions ("on" on one side, off in the middle, "on" to other side). 
+* (ON)-OFF-ON -These switches require two input pins. One On position is momentarily only as long as the user holds the switch. On release the switch snaps back to the OFF (middle) position. The opposite ON-position is a permanent position.
+### Encoders
+Encoders are important for building cockpits because many avionics use them.
+* Single Shaft Encoders
+* Dual Shaft Encoders
+### Analog inputs (since 9.0)
+* Potentiometers
 ## Outputs
 ### Simple output such as LEDs
 ### 7 segments modules base on MAX7219 chip only
