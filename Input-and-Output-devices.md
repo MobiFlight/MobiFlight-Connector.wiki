@@ -21,10 +21,10 @@ Encoders are important for building cockpits because many avionics use them.
 
 #### Events
 Encoders support the following events
-* onLeft 
-* onLeftFast
-* onRight
-* onRightFast
+* **onLeft** - triggered on every detent when encoders turns left
+* **onLeftFast** - triggered when encoders is turned left fast (multiple detents per second)
+* **onRight** - triggered on every detent when encoders turns right
+* **onRightFast** - triggered when encoders is turned right fast (multiple detents per second)
 
 #### Devices
 * Single Shaft Encoders
@@ -37,11 +37,11 @@ Analog input devices can be connected to the analog pins of your MobiFlight Boar
 
 #### Events
 Analog input devices provide the following events
-* onChange - is triggered when the input value changes (depending on sensitivity setting)
+* **onChange** - is triggered when the input value changes (depending on sensitivity setting)
 and you can reference the current value by using the @-Symbol.
 
 #### Devices
-**Potentiometers** are the typical device that you can connect via an analog input.
+* **Potentiometers** are the typical device that you can connect via an analog input.
 
 ## Outputs
 ### Simple output such as LEDs
