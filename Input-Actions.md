@@ -1,6 +1,15 @@
 MobiFlight provides different options as Input Actions when a user triggers an input event, e.g. by pressing a button, turning an encoder or potentiometer.
 
-The following input actions are available:
+## Input Events
+* Button - onPress
+* Button - onRelease
+* Encoder - on Left
+* Encoder - on LeftFast
+* Encoder - on Right
+* Encoder - on RightFast
+* Analog Input - onChange
+
+For these Events, the following Input Actions are available:
 
 ## MSFS2020 - Events
 ## MSFS2020 - Custom Input
