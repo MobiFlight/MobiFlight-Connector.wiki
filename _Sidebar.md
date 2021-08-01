@@ -5,7 +5,7 @@
 * [[MobiFlight Connector Files Structure]]
 * [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
-## MobiFlight Connector - User Interface
+## User Interface
 * [[MobiFlight Connector How does it work]]
 * [[Mobiflight Connector Main Window]]
 * [[Flash module with MobiFlight firmware]]
