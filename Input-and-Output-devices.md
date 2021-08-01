@@ -19,7 +19,10 @@ Switches comes as momentary buttons (push button), latch buttons (they stay pres
 ### Encoders
 Encoders are important for building cockpits because many avionics use them.
 
+#### Device Settings
 <img src="images/input-type-encoder.png" width="400" />
+
+
 
 #### Events
 Encoders support the following events
