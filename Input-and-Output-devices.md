@@ -22,6 +22,8 @@ Encoders are important for building cockpits because many avionics use them.
 * Dual Shaft Encoders
 ### Analog inputs
 Analog input devices can be connected to the analog pins of your MobiFlight Board. An analog input device will vary the voltage between 0-5V at the respective pin which will translated into a **value between 0 and 1024**.
+
+#### Events
 Analog input devices provide _onChange_-Events and you can reference the current value by using the @-Symbol.
 
 **Potentiometers** are the typical device that you can connect via an analog input.
