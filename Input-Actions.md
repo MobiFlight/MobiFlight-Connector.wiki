@@ -11,5 +11,8 @@ The following input actions are available:
 ## FSUIPC - PMDG EventID
 ## FSUIPC - EventID
 ## FSUIPC - Jeehell Events
+## FSUIPC - Lua Macro
+## Keyboard Input
+## vJoy - Virtual Joystick
 
  
