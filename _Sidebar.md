@@ -10,6 +10,7 @@
 * [[Mobiflight Connector Main Window]]
 * [[Flash module with MobiFlight firmware]]
 * [[Input and Output devices]]
+* [[Sim Variables (for Output)]]
 * [[Input Actions]]
 * [[Merging configuration files]]
 ## Examples and tutorials
