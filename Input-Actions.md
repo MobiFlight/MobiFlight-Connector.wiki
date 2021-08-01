@@ -13,7 +13,7 @@ For these Events, the following Input Actions are available:
 
 ## MSFS2020 - Events
 ## MSFS2020 - Custom Input
-
+![](images/input-actions-custom-input.png)
 ## MobiFlight Variable
 ## Retrigger Switches
 ## FSUIPC - Offset
