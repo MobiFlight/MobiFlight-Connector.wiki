@@ -21,8 +21,8 @@ You can provide the code in the text box that shall be executed by MobiFlight. T
 There is no syntax check.
 
 You can use simple replacements, e.g. @ for the current input value (makes sense for the potentiometer), and you can reference placeholders defined for the config (on the config reference tabs). 
-**Expression syntax is not possible** to prevent conflicts with the code.
 
+**Expression syntax is not possible** to prevent conflicts with the code.
 ## MobiFlight Variable
 ## Retrigger Switches
 ## FSUIPC - Offset
