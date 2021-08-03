@@ -74,7 +74,7 @@ _Version 0.22_
 
 19. **Do restart MSFS2020 or use the “touch” command.**   You have created new events in event.user.txt.  Now, in order for the MF WASM module to recognize any changes made to your events.user.txt, it must be reloaded by the simulator.  This is done by restarting the game, a process that can easily take 10 minutes.  
 
-**   After Sim Update 5, unfortunately, the touch command does not work any more. **
+**After Sim Update 5, unfortunately, the touch command does not work any more.
 
  Alternatively, we have found a workaround to force MSFS to reload the MF wasm module without restarting the simulator.  This method involves running a batch file that changes the date/time stamp on the wasm module StandaloneModule.wasm and layout.json files.  You can get this “touch.cmd” script file from the MSFS2020 WASM MODULE channel in the Discord server or you can copy and paste the following lines:
 
