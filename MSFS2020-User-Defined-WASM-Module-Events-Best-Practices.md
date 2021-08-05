@@ -111,7 +111,9 @@ If you have questions or comments, be sure to join us in the Mobiflight forum an
 MSFS SDK Documentation:
 [https://docs.flightsimulator.com/html/index.htm#t=Introduction%2FIntroduction.htm&rhsearch=status&ux=search](https://docs.flightsimulator.com/html/index.htm#t=Introduction%2FIntroduction.htm&rhsearch=status&ux=search)
 
-RPN Scripting (prepar3d): 
+RPN Scripting:
+[https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm](https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm)
+ 
 [https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html)
 
 Community online events spreadsheet repository:
