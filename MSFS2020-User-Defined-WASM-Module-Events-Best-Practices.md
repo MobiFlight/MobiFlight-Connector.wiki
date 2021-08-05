@@ -76,7 +76,7 @@ _Version 0.22_
 
      **After Sim Update 5, unfortunately, the touch command does not work any more.**
 
-     Alternatively, we have found a workaround to force MSFS to reload the MF wasm module without restarting the simulator.  This method involves running a batch file that changes the date/time stamp on the wasm module StandaloneModule.wasm and layout.json files.  You can get this “touch.cmd” script file from the MSFS2020 WASM MODULE channel in the Discord server or you can copy and paste the following lines:
+     TOUCH COMMAND IS OBSOLETE AFTER SU5. Alternatively, we have found a workaround to force MSFS to reload the MF wasm module without restarting the simulator.  This method involves running a batch file that changes the date/time stamp on the wasm module StandaloneModule.wasm and layout.json files.  You can get this “touch.cmd” script file from the MSFS2020 WASM MODULE channel in the Discord server or you can copy and paste the following lines:
 
      `@echo off`
 
@@ -86,7 +86,7 @@ _Version 0.22_
 
      Please note that you will need to change the path shown in quotes to the path where your installation has those specific files.  You can store this windows script file anywhere in your disk.  For example, on your Desktop.  Run this batch file every time you need to test a new or modified script.  Once the script is run, MSFS2020 will freeze for about 30-40 seconds while reloading the wasm module.
 
-20. **Do contribute to our community.**  Once you have successfully tested an event, you are encouraged to contribute to the community by posting your events to the online spreadsheet repository.  The address is down below in the Online References.  If you don’t feel confortable doing this, you could instead post your findings in the MSFS2020 wasm module channel of the Mobiflight Discord server.  Someone will be able to add your findings to the online spreadsheet or help you do it.  When you make changes or additions to the spreadsheet, please post a message on the channel to let everyone know of the incoming changes.
+20. **Do contribute to our community.**  Once you have successfully tested an event, you are encouraged to contribute to the community by posting your events to the **"Hubhop online events and variable presets database"**.  The address is shown down below in the Online References.  Hubhop replaces our old online spreadsheet repository to store all MSFS2020 events.  Events can be searched by Vendor, Airplane, or System.  You can search any event or enter your new events to the database, it is very easy to use.
 
 ### CONCLUSION
 
@@ -115,6 +115,9 @@ RPN Scripting:
 [https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm](https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm)
  
 [https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html](https://www.prepar3d.com/SDKv5/sdk/scripting/rpn_scripting.html)
+
+Community Hubhop events database website:
+[https://hubhop.mobiflight.com/#/](https://hubhop.mobiflight.com/#/)
 
 Community online events spreadsheet repository:
 [https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing)
