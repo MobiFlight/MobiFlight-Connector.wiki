@@ -1,6 +1,6 @@
 _Prepared by Jaime Leon	- 8-Jun-21_
 
-_Version 0.22_
+_Version 0.24_
 
 ### GENERAL DOS AND DON’TS
 
