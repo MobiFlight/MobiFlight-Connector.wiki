@@ -119,9 +119,6 @@ RPN Scripting:
 Hubhop online events and variables presets database:
 [https://hubhop.mobiflight.com/#/](https://hubhop.mobiflight.com/#/)
 
-Community online events spreadsheet repository:
-[https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit?usp=sharing)
-
 Mobiflight web page:
 [https://www.mobiflight.com/en/index.html](https://www.mobiflight.com/en/index.html)
 
