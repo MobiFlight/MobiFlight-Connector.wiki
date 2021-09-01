@@ -1,4 +1,4 @@
-### NEW CUSTOM INPUT CODE BOX
+### Custom Input Code Box
 
 Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduced in the Inputs Config Wizard: **"Custom Input"**. This feature provides a code box where the user is free to define whatever code he wishes to run in the simulator.  This is a very powerful tool that allows us to basically specify any valid RPN code for input execution, in combination with config references and preconditions.  
 
@@ -6,7 +6,7 @@ Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduc
 
 In this input config example, an analog potentiometer is used as input device.  Please note the use of the "@" as a placeholder for the pot reading.  The analog position of the pot is read and adjusted to a range of 0-16383, and then sent to a K: event to set the position of the airplane spoilers.  The same value pot reading is converted to percent and stored in a user L: variable that can then be displayed as an output.
 
-### NOTES ON THE NEW FEATURE
+### Notes on the feature
 
 * The input event trigger can be a button, an encoder, or the new analog type (pots)
 * Instead of calling an event name in events.txt, the code in the box is sent directly for execution
@@ -25,7 +25,7 @@ This won't work
 But you can use RPN to get around this
 `$ 1 + (>K:HEADING_BUG_SET)`
 
-### BENEFITS OF USING THE CUSTOM INPUT CODE BOX
+### Benefits of using the Custom Input Code Box
 
 The implications can be significant for users that may want to test new events or code.  
 * Writing and testing code in events.user.txt can still be done and works as before, but it is not necessary anymore.  
