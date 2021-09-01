@@ -17,6 +17,14 @@ In this input config example, an analog potentiometer is used as input device.  
 * Opens the possibility to send parameters to SET type events, e.g. `@ (>K:SPOILERS_SET)`
 * All the code entered in the Custom Input box is stored in the Mobiflight mcc file
 
+### Limitations
+You cannot use expression syntax in the code field.
+This won't work
+$+1 (>K:HEADING_BUG_SET)
+
+But you can use RPN to get around this
+$ 1 + (>K:HEADING_BUG_SET)
+
 ### BENEFITS OF USING THE CUSTOM INPUT CODE BOX
 
 The implications can be significant for users that may want to test new events or code.  
