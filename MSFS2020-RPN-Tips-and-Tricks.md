@@ -8,6 +8,6 @@ This page is intended to contain an unsorted list of snippets of RPN code to sol
 
    `7000 (>L:My Xpndr Code, number) (L:My Xpndr Code, BCO16) (>K:XPNDR_SET)` 
 
-   Here, we just store the decimal value in the Lvar and immediately recall its value with a different unit (BCO16) and feed that to the K: event.
+   Here, we just store the decimal value in a user defined Lvar and immediately recall its value with a different unit (BCO16) and feed that to the K: event.
 
 2. 
