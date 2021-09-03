@@ -68,5 +68,5 @@ The value to be stored and loaded can be a constant as in these examples or from
 
 `(L:my PAUSE_ON,bool) ! d (>L:my PAUSE_ON,bool) if{ (>K:PAUSE_ON) } els{ (>K:PAUSE_OFF) }`
 
-This code is used on a button to toggle the sim pause function.  The boolean Lvar is reversed with the ! operator and duplicated in the stack.  The first copy is used to store the reversed value back in the same variable.  The second copy is passed down and used in evaluating the if statement.  If true, set the pause ON.  If false, set the pause OFF.
+This code is used on a button to toggle the sim pause function.  The user defined boolean Lvar is reversed with the ! operator and duplicated in the stack.  The first copy is used to store the reversed value back in the same variable (toggle action).  The second copy is passed down and used in evaluating the if statement.  If true, set the pause ON.  If false, set the pause OFF.
 
