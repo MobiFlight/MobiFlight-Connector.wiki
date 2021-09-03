@@ -1,5 +1,5 @@
 ### RPN TIPS AND TRICKS
-This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.
+This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. 
 
 1. **Changing the units on a variable to suit the K: event.**  The K event for setting the Xpndr or Squawk code is (>K:XPNDR_SET) and it expects to receive this code in units "BCO16".  How do you convert a four digit decimal code to BCO16?  Easy.  Have MSFS do the conversion for you by using an Lvar as intermediate storage, 
 
@@ -9,7 +9,7 @@ This page is work in progress, intended to contain an unsorted list of snippets 
 
    Here, we just store the decimal value in a user defined Lvar and immediately recall its value with a different unit (BCO16) and feed that to the K: event.
 
-2. **Automate Spoiler deployment.**  In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is an boolean A: variable that tells us when the airplane is on the ground, which we can use (A:SIM ON GROUND)
+2. **Automate Spoiler deployment.**  In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  This trick involves using an Output config to run the automatic deployment code.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is an boolean A: variable that tells us when the airplane is on the ground, which we can use (A:SIM ON GROUND)
 
    First, set the spoilers to "Armed" by setting a button in your panel.  This code will toggle a user defined Lvar ON and OFF so you can switch the "Armed" mode if you change your mind in mid flight, but you cannot arm the spoilers if the plane is on the ground.  This same L: variable can be used in an Output config to turn on a Led indicator.
 
