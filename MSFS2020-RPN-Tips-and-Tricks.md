@@ -52,4 +52,8 @@ This is another tip using the Output config Variable field to execute code.  In 
 ### 6. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
 
-**Method A.**  For example 
+**Method A - Using s0 and l0 RPN instructions.**
+
+`1 s0 (>L:LIGHTING_TAXI_2) 
+2 l0 (>K:2:TAXI_LIGHTS_SET) 
+3 l0 (>K:2:TAXI_LIGHTS_SET)`
