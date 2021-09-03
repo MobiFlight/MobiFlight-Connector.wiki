@@ -21,7 +21,8 @@ In case your favorite airplane does not have automatic spoiler deployment when l
 
    `(A:SIM ON GROUND) (L:My_Spoilers_Armed) and if{ (>K:SPOILERS_ON) 0 (>L:My_Spoilers_Armed) }`
 
-   This code will check if the airplane touches the ground and the spoilers are armed, then the spoilers are immediately deployed.  Once the spoilers are deployed, the code also turns off the armed mode automatically, so you cannot redeploy the spoilers.
+   This code will check if the airplane touches the ground and the spoilers are armed, then the spoilers are immediately deployed.  Once the spoilers are deployed, the code also turns off the armed mode automatically, so you cannot redeploy the spoilers.  
+**WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this and it is limited to maximum 255 characters.  Use at your own discretion**
 
 ### 3. Potentiometer simple calibration.  
 Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
