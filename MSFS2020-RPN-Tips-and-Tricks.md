@@ -56,6 +56,10 @@ In this tip, we can make more efficient code by not having to recall the same va
 
    `1 s0 (>L:LIGHTING_TAXI_2) 2 l0 (>K:2:TAXI_LIGHTS_SET) 3 l0 (>K:2:TAXI_LIGHTS_SET)`
 
-At the beginning of the code, 1, the ON value, is pushed in the stack but instead of using it, s0 is executed to store the value without popping it out into register 0 (there are ten registers numbered 0-9).  The same value is popped and used to set the L: variable and then the two K: events using the command l0 (load stack from register 0).  Please note the same code can now be used to turn off the Runway lights by just substituting the 1 at the beginning with 0.
+At the beginning of the code, 1, the ON value, is pushed in the stack but instead of using it, s0 is executed to store the value without popping it out into register 0 (there are ten registers numbered 0-9).  The same value is popped and used to set the L: variable and then the two K: events using the command l0 (load stack from register 0).
 
-**Method A - Using "d" RPN instructions.**
+Please note the same code can now be used to turn off the Runway lights by just substituting the 1 at the beginning with 0.  This tip is very useful when the same value needs to be used multiple times.
+
+   `0 s0 (>L:LIGHTING_TAXI_2) 2 l0 (>K:2:TAXI_LIGHTS_SET) 3 l0 (>K:2:TAXI_LIGHTS_SET)`
+
+**Method A - Using "d" RPN instructions.** This tip can be handy when you need to pass the value once down the code.  The d instruction is for duplicate the top value in the stack.  A stack of 1 0 3 after d would result in 1 0 3 3.  So we can use this duplicate
