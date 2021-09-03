@@ -49,7 +49,12 @@ This is another tip using the Output config Variable field to execute code.  In 
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration](https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration)
 
-Another simple example can be turning on two fuel pumps with 5 seconds delay each.
+Another simple example of a time based event can be turning on two fuel pumps with 5 seconds delay each.
+
+(L:MyPumpsOn) ! (>L:MyPumpsOn)
+
+(L:MyPumpsOn) if { (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }
+
 TO BE CONTINUED
 
 ### 6. Passing a Parameter Down Without Having to Recall a Variable
