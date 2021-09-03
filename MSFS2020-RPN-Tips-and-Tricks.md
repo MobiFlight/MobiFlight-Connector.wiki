@@ -21,3 +21,7 @@ This page is work in progress, intended to contain an unsorted list of snippets 
 
    This code will check if the airplane touches ground and the spoilers are armed, then deploys the spoilers.  It also turns off the armed mode.
 
+3. **Potentiometer simple calibration.**  Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
+
+   `@ 18 - `
+
