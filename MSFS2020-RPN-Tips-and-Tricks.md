@@ -1,4 +1,4 @@
-### RPN TIPS AND TRICKS
+## RPN TIPS AND TRICKS
 This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. 
 
 ### 1. Changing the units on a variable to suit the K: event.  
