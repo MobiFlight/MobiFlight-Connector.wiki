@@ -28,3 +28,13 @@ Mobiflight recently included support for Analog Input (potentiometers). However,
 
    `@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
 
+The code presented above only remaps the 18 to 1020 minimum and maximum range of values from the example potentiometer to the standard 0 to 1023 of an arduino analog input.  You need to, of course, determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited to 203 to 850.
+
+This value may require further processing to get to the expected range for the input event in MSFS2020.  For example, the set throttle K: event (>K:THROTTLE_SET) requires input in the range 0 to 16383.  For this second case, the easiest would be to substitute the 1023 by 16383:
+
+   `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
+
+Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, so the code would need to be adjusted
+
+   `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
+
