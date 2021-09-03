@@ -52,8 +52,10 @@ This is another tip using the Output config Variable field to execute code.  In 
 ### 6. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
 
-**Method A - Using s0 and l0 RPN instructions.** This example code if for the Runway Lights of the FBW A320 turn on event.
+**Method A - Using s0 and l0 RPN instructions.** These are the store in register and load from register instructions. The number 0 after the instruction refers to the register number to be used. This example code below if for the Runway Lights of the FBW A320 turn on event.
 
    `1 s0 (>L:LIGHTING_TAXI_2) 2 l0 (>K:2:TAXI_LIGHTS_SET) 3 l0 (>K:2:TAXI_LIGHTS_SET)`
 
-At the beginning of the code, 1, the ON value, is pushed in the stack but instead of using it, s0 is executed to store the value without popping it out into register 0 (there are ten registers numbered 0-9).  Then the same value is used to set the L: variable and the two K: events using the command l0 (load stack from register 0).  Please note the same code can now be used to turn off the Runway lights by just substituting the 1 at the beginning with 0.
+At the beginning of the code, 1, the ON value, is pushed in the stack but instead of using it, s0 is executed to store the value without popping it out into register 0 (there are ten registers numbered 0-9).  The same value is popped and used to set the L: variable and then the two K: events using the command l0 (load stack from register 0).  Please note the same code can now be used to turn off the Runway lights by just substituting the 1 at the beginning with 0.
+
+**Method A - Using "d" RPN instructions.**
