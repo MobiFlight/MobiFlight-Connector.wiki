@@ -11,9 +11,9 @@ Say you want to set the code to 7000,
 Here, we just store the decimal value in a user defined Lvar and immediately recall its value with a different unit (BCO16) and feed that to the K: event.
 
 ### 2. Automate Spoiler deployment.  
-In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  This trick involves using an Output config to run the automatic deployment code.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is an boolean A: variable that tells us when the airplane is on the ground, which we can use (A:SIM ON GROUND)
+In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  This trick involves using an Output config to run the automatic deployment code.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is a boolean A: variable that tells us when the airplane is on the ground, which we can use (A:SIM ON GROUND)
 
-   First, set the spoilers to "Armed" by setting a button in your panel.  This code will toggle a user defined Lvar ON and OFF so you can switch the "Armed" mode if you change your mind in mid flight, but you cannot arm the spoilers if the plane is on the ground.  This same L: variable can be used in an Output config to turn on a Led indicator.
+   First, set the spoilers to "Armed" by setting a button in your panel.  This code will toggle a user defined Lvar ON and OFF so you can switch the "Armed" mode ON and OFF, if you change your mind in mid flight, but you should not be able to arm the spoilers if the plane is on the ground.  This same L: variable can be used in an Output config to turn on a Led indicator.
 
    `(A:SIM ON GROUND) ! if{ (L:My_Spoilers_Armed, bool) ! (>L:My_Spoilers_Armed, bool) }`
 
@@ -21,7 +21,7 @@ In case your favorite airplane does not have automatic spoiler deployment when l
 
    `(A:SIM ON GROUND) (L:My_Spoilers_Armed) and if{ (>K:SPOILERS_ON) 0 (>L:My_Spoilers_Armed) }`
 
-   This code will check if the airplane touches ground and the spoilers are armed, then deploys the spoilers.  It also turns off the armed mode.
+   This code will check if the airplane touches the ground and the spoilers are armed, then the spoilers are immediately deployed.  Once the spoilers are deployed, the code also turns off the armed mode automatically, so you cannot redeploy the spoilers.
 
 ### 3. Potentiometer simple calibration.  
 Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
