@@ -11,7 +11,7 @@ This page is work in progress, intended to contain an unsorted list of snippets 
 
 2. **Automate Spoiler deployment.**  In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is an boolean A: variable that tells us when the airplane is on the ground, which we can use (A:SIM ON GROUND)
 
-   First, set the spoilers to "Armed" by setting a button in your panel.  This code will toggle a user defined Lvar ON and OFF so you can switch the "Armed" mode if you change your mind in mid flight, but you cannot arm the spoilers if the plane is on the ground.  This same variable can be used in an Output config to turn on a Led indicator.
+   First, set the spoilers to "Armed" by setting a button in your panel.  This code will toggle a user defined Lvar ON and OFF so you can switch the "Armed" mode if you change your mind in mid flight, but you cannot arm the spoilers if the plane is on the ground.  This same L: variable can be used in an Output config to turn on a Led indicator.
 
    `(A:SIM ON GROUND) ! if{ (L:My_Spoilers_Armed, bool) ! (>L:My_Spoilers_Armed, bool) }`
 
