@@ -32,14 +32,14 @@ The code presented above only remaps the 18 to 1020 minimum and maximum range of
 
    `(potval - minval) * 1023 / (maxval - minval)`
 
-   Of course, you will need to determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited to 203 to 850.
+   Of course, you will need to determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited from 203 to 850.
 
 ### 4. Adjusting the Potentiometer Readings to a Different Range.
 After calibrating to the standard range, as explained above, the value may require further processing to actually get to the expected range for the input event in MSFS2020.  For example, the set throttle K: event (>K:THROTTLE_SET) requires input in the range 0 to 16383.  For this second case, the easiest would be to substitute the 1023 by 16383.  Please note we continue using as example the same potentiometer used in the previous example with a minimum reading of 18 and a maximum of 1020.
 
    `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
 
-Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, so the code would need to be adjusted
+Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, so the code will need to be adjusted
 
-   `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
+   `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
