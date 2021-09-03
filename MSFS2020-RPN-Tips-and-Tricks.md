@@ -62,4 +62,11 @@ Please note the same code can now be used to turn off the Runway lights by just 
 
    `0 s0 (>L:LIGHTING_TAXI_2) 2 l0 (>K:2:TAXI_LIGHTS_SET) 3 l0 (>K:2:TAXI_LIGHTS_SET)`
 
-**Method A - Using "d" RPN instructions.** This tip can be handy when you need to pass the value once down the code.  The d instruction is for duplicate the top value in the stack.  A stack of 1 0 3 after d would result in 1 0 3 3.  So we can use this duplicate
+The value to be stored and loaded can be a constant as in these examples or from another A: or L: variable.
+
+**Method A - Using the "d" RPN instruction.** This tip can be handy when you need to pass the value once down the code.  The d instruction is for duplicate the top value in the stack.  A stack of 1 0 3 after d would result in 1 0 3 3.  So we can use this duplicate to sequentially feed the same value to two code actions.
+
+`(L:my PAUSE_ON,bool) ! d (>L:my PAUSE_ON,bool) if{ (>K:PAUSE_ON) } els{ (>K:PAUSE_OFF) }`
+
+This code is used on a button to toggle the sim pause function.  The boolean Lvar is reversed with the ! operator and duplicated in the stack.  The first copy is used to store the reversed value back in the same variable.  The second copy is passed down and used in evaluating the if statement.  If true, set the pause ON.  If false, set the pause OFF.
+
