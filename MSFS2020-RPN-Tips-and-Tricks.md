@@ -15,7 +15,7 @@ This page is work in progress, intended to contain an unsorted list of snippets 
 
    `(A:SIM ON GROUND) ! if{ (L:My_Spoilers_Armed, bool) ! (>L:My_Spoilers_Armed, bool) }`
 
-   To automate the deployment, we can use an Output config entering this code in the "Variable field".
+   To automate the deployment, we use an Output config entering this code in the "Variable field" of the config wizard:
 
    `(A:SIM ON GROUND) (L:My_Spoilers_Armed) and if{ (>K:SPOILERS_ON) 0 (>L:My_Spoilers_Armed) }`
 
