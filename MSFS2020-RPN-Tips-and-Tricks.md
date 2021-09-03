@@ -51,9 +51,9 @@ This is another tip using the Output config Variable field to execute code.  In 
 
 Another simple example of a time based event can be turning on two fuel pumps with 5 seconds delay each.
 
-(L:MyPumpsOn) ! (>L:MyPumpsOn)
+`(L:MyPumpsOn) ! (>L:MyPumpsOn)`
 
-(L:MyPumpsOn) if { (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }
+`(L:MyPumpsOn) if { (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }`
 
 TO BE CONTINUED
 
