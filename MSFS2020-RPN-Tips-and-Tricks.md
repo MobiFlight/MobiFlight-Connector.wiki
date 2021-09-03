@@ -26,5 +26,5 @@ In case your favorite airplane does not have automatic spoiler deployment when l
 ### 3. Potentiometer simple calibration.  
 Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
 
-   `@ 18 - `
+   `@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
 
