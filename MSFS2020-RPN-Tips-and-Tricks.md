@@ -54,6 +54,8 @@ In this tip, we can make more efficient code by not having to recall the same va
 
 **Method A - Using s0 and l0 RPN instructions.**
 
-`1 s0 (>L:LIGHTING_TAXI_2) 
+`1 s0 (>L:LIGHTING_TAXI_2)
+
 2 l0 (>K:2:TAXI_LIGHTS_SET) 
+
 3 l0 (>K:2:TAXI_LIGHTS_SET)`
