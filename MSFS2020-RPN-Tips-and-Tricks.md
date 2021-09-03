@@ -48,6 +48,8 @@ This is another tip using the Output config Variable field to execute code.  In 
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration](https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration)
 
+Another simple example can be turning on two fuel pumps with 5 seconds delay each.
+TO BE CONTINUED
 
 ### 6. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
