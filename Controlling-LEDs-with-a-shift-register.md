@@ -23,7 +23,7 @@ Configure a new device for your Arduino as follows:
 Note that you are only mapping the three pins to load data into the 74HC595. The brightness control is configured as a separate device in the next section. If you use different pins than D5, D7, and D9 here is how you should map the dropdowns in MobiFlight to the pins on the 74HC595:
 
 | MobiFlight setting | 74HC595 input | 74HC595 pin |
-| --- | --- |
+| --- | --- | --- |
 | Latch | RCLK | 12 |
 | Clock | SRCLK | 11 |
 | Data | SER | 14 |
