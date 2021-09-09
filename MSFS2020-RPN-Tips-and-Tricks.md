@@ -101,6 +101,6 @@ This short code sets a user Lvar to 1, which is the flag that indicates that the
 
 For the ON RELEASE event:
 
-`(E:SIMULATION TIME,second) (L:MyStrTm) < if{ `
-`(L:myShortPress,bool) ! (>L:myShortPress) }`
+`(E:SIMULATION TIME,second) (L:MyStrTm) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }`
+
 `0 (>L:MyBtn1) 0 (>L:myStrTm) 0 (>L:LongPress) `
