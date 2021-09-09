@@ -94,11 +94,13 @@ This RPN trick is a more complex variation of the time based event tips given ab
 We begin by defining an input config for a button that will initiate the short or long press.  We will define all the actions of the short press using the button input config, as shown next.
 
 For the ON PRESS event:
+
 `1 (L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + (>L:myStrTm)`
 
 This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON. Then we read the current simulation time, next add 0.25 seconds to it and store it in another user Lvar: myStrTm.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests.
 
 For the ON RELEASE event:
+
 `(E:SIMULATION TIME,second) (L:MyStrTm) < if{ `
 `(L:myShortPress,bool) ! (>L:myShortPress) }`
 `0 (>L:MyBtn1) 0 (>L:myStrTm) 0 (>L:LongPress) `
