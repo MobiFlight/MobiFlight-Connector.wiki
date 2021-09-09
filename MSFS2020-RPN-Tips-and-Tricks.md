@@ -53,12 +53,13 @@ Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the 
 
    `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
-### 5. Time Based Events
+### 5. Blinking LED
 This is another tip using the Output config Variable field to execute code.  In this case, we are going to use an E: variable used to keep time in the sim: (E:SIMULATION TIME, seconds).  With this it is possible to set an Lvar that triggers a special event that unfolds over time.  A simple example can be to set up a blinking led, but this has been covered in another wiki already.  Here is the link to that page.
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration](https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration)
 
-Another simple example of a time based event can be turning on two fuel pumps with 5 seconds delay each.
+### 6. Running An Event Sequence with Pauses
+Another variation on the use of the SIMULATION TIME variable is running a sequence of events with a pause or delay.  As example, turning on two fuel pumps with 5 seconds delay each.
 
 `(L:MyPumpsOn) ! (>L:MyPumpsOn)`
 
@@ -66,7 +67,7 @@ Another simple example of a time based event can be turning on two fuel pumps wi
 
 TO BE CONTINUED
 
-### 6. Passing a Parameter Down Without Having to Recall a Variable
+### 7. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
 
 **Method A - Using s0 and l0 RPN instructions.** These are the store in register and load from register instructions. The number 0 after the instruction refers to the register number to be used.  There are ten registers numbered 0 to 9. This example code below if for the Runway Lights of the FBW A320 turn on event.
@@ -87,3 +88,17 @@ The value to be stored and loaded can be a constant as in these examples or from
 
 This code is used on a button to toggle the sim pause function.  The user defined boolean Lvar is reversed with the ! operator and duplicated in the stack.  The first copy is used to store the reversed value back in the same variable (toggle action).  The second copy is passed down and used in evaluating the if statement.  If true, set the pause ON.  If false, set the pause OFF.
 
+### 8. Simulating Short and Long Button Presses
+This RPN trick is a more complex variation of the time based event tips given above. Some airplanes have controls with two different functions for a short versus a long press of a button.  Mobiflight does not currently have this function, although it is planned for a future release.  Meanwhile, here is a way to hack this functionality.  It is not pretty, but it works.
+
+We begin by defining an input config for a button that will initiate the short or long press.  We will define all the actions of the short press using the button input config, as shown next.
+
+For the ON PRESS event:
+`1 (L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + (>L:myStrTm)`
+
+This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON. Then we read the current simulation time, next add 0.25 seconds to it and store it in another user Lvar: myStrTm.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests.
+
+For the ON RELEASE event:
+`(E:SIMULATION TIME,second) (L:MyStrTm) < if{ `
+`(L:myShortPress,bool) ! (>L:myShortPress) }`
+`0 (>L:MyBtn1) 0 (>L:myStrTm) 0 (>L:LongPress) `
