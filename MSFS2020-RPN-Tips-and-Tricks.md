@@ -6,13 +6,13 @@ The K event for setting the Xpndr or Squawk code is (>K:XPNDR_SET) and it expect
 
 Say you want to set the code to 7000,
 
-   `7000 (>L:My Xpndr Code, number) (L:My Xpndr Code, BCO16) (>K:XPNDR_SET)` 
+`7000 (>L:My Xpndr Code, number) (L:My Xpndr Code, BCO16) (>K:XPNDR_SET)` 
 
 Here, we just store the human readable decimal value in a user defined Lvar and immediately recall its value with a different unit (BCO16) and feed this converted value to the K: event.
 
 The same code can be used to very easily clear the transponder code:
 
-   `0 (>L:My Xpndr Code, number) (L:My Xpndr Code, BCO16) (>K:XPNDR_SET)`
+`0 (>L:My Xpndr Code, number) (L:My Xpndr Code, BCO16) (>K:XPNDR_SET)`
 
 ### 2. Automate Spoiler deployment.  
 In case your favorite airplane does not have automatic spoiler deployment when landing, here is a how to do it with RPN.  This trick involves using an Output config to run the automatic deployment code.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is a boolean A: variable that tells us when the airplane is on the ground, which we can use to trigger the event: (A:SIM ON GROUND)
@@ -21,7 +21,7 @@ In case your favorite airplane does not have automatic spoiler deployment when l
 
 Input config for the button (Custom Input code box):
 
-   `(A:SIM ON GROUND) ! if{ (L:My_Spoilers_Armed, bool) ! (>L:My_Spoilers_Armed, bool) }`
+`(A:SIM ON GROUND) ! if{ (L:My_Spoilers_Armed, bool) ! (>L:My_Spoilers_Armed, bool) }`
 
 To automate the deployment, we use an Output config entering this code in the "Variable field" of the config wizard:
 
@@ -36,22 +36,22 @@ This code will check if the airplane touches the ground and the spoilers are arm
 ### 3. Potentiometer simple calibration.  
 Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
 
-   `@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
+`@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
 
 The code presented above only remaps the 18 to 1020 minimum and maximum range of values from the example potentiometer to the standard 0 to 1023 of an arduino analog input.  The formula in more readable notation is:
 
-   `(potval - minval) * 1023 / (maxval - minval)`
+`(potval - minval) * 1023 / (maxval - minval)`
 
    Of course, you will need to determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited say from 203 to 850.
 
 ### 4. Adjusting the Potentiometer Readings to a Different Range.
 After calibrating to the standard range, as explained above, the value may require further processing to actually get to the expected range for the input event in MSFS2020.  For example, the set throttle K: event (>K:THROTTLE_SET) requires input in the range 0 to 16383.  For this second case, the easiest would be to substitute the 1023 by 16383.  Please note we continue using as example the same potentiometer used in the previous example with a minimum reading of 18 and a maximum of 1020.
 
-   `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
+`@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
 
 Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, so the code will need to be adjusted
 
-   `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
+`@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
 ### 5. Blinking LED
 This is another tip using the Output config Variable field to execute code.  In this case, we are going to use an E: variable used to keep time in the sim: (E:SIMULATION TIME, seconds).  With this it is possible to set an Lvar that triggers a special event that unfolds over time.  A simple example can be to set up a blinking led, but this has been covered in another wiki already.  Here is the link to that page.
@@ -63,7 +63,9 @@ Another variation on the use of the SIMULATION TIME variable is running a sequen
 
 `(L:MyPumpsOn) ! (>L:MyPumpsOn)`
 
-`(L:MyPumpsOn) if{ (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }`
+`(L:MyPumpsOn) if{ (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } `
+
+`els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }`
 
 TO BE CONTINUED
 
