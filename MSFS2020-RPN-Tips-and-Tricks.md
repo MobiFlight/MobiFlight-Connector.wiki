@@ -132,3 +132,5 @@ Example of the input config ON RELEASE code for a once through short and long pr
 `0 (>L:myBtn) 0 (>L:myTshort) 0 (>L:myTlong) 0 (>L:myLongPress) `
 
 The code is almost the same as the one presented in the input config above.  The only difference is the els clause that only runs if the time limit for the short press is exceeded.  To check that the code works, set up output config to read all the variables used: myBtn, myTshort, myTlong, myShortPress and myLongPress.
+
+Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane.  The encoder single button could be used to select COM or NAV with short press and Mhz and Khz with a long press.  On a button, short press could be used to select, long press to return. The possibilities are wide open. 
