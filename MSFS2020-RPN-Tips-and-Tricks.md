@@ -99,10 +99,14 @@ For the ON PRESS event:
 
 `1 (L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + (>L:myStrTm)`
 
-This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON. Then we read the current simulation time, next add 0.25 seconds to it and store it in another user Lvar: myStrTm.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests.
+This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON. Then we read the current simulation time, next add 0.25 seconds to it and store it in another user Lvar: myStrTm.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  It is added to the current time to store the time limit for the short press.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests.
 
 For the ON RELEASE event:
 
-`(E:SIMULATION TIME,second) (L:MyStrTm) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }`
+`(E:SIMULATION TIME,second) (L:myStrTm) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }`
 
-`0 (>L:MyBtn1) 0 (>L:myStrTm) 0 (>L:LongPress) `
+`0 (>L:MyBtn1) 0 (>L:myStrTm) 0 (>L:myLongPress) `
+
+This code is executed when the button is released, indicating the end of the short or long press event.  For convenience, we will include the code to handle the short press.  The short press is executed only if the button has been pressed for less than 0.25 seconds.  Since myStrTm has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press.  So, the code executes the short press command.  In this example, we are only toggling a user Lvar named "myShortPress" from 0 to 1 and back, but you could trigger any event setting Lvars, H: or K: events.  Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press. 
+
+The long press is handled in an output config because we need to check the time beyond the 0.25 second limit, which cannot be done from an input config.  Create and output config.  We will put some code in the Variable field.
