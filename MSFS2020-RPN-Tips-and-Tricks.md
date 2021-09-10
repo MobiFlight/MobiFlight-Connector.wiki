@@ -95,13 +95,13 @@ This RPN trick is a more complex variation of the time based event tips given ab
 
 In this example, to keep things simple, we will have a short press event that toggles one variable and a long press event that repeats the execution of the code every half second, while the button is held pressed.  
 
-We begin by defining an input config for a button that will initiate the short or long press.  Creat the input config and name it "Short Long Press".  We will define all the actions of the short press using the button input config, as shown next.
+We begin by defining an input config for a button that will initiate the short or long press.  Create the input config and name it "Short Long Press".  We will define all the actions of the short press using the button input config, as shown next.
 
 For the ON PRESS event:
 
 `1 (L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
 
-This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON. Then we read the current simulation time, next add 0.25 seconds to it and store it in another user Lvar: myTshort.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  It is added to the current time to store the time limit for the short press.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests. A second variable named myTlong is also set with the same time value for use in the long press event.
+This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON (the button is pressed). Then we read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort.  The 0.25 seconds is the amount of time the button must remain pressed, in order to trigger the long press event.  It is added to the current time to store the time limit for the short press.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests. A second variable named myTlong is also set with the same time value for use in the long press event.
 
 For the ON RELEASE event:
 
@@ -111,7 +111,7 @@ For the ON RELEASE event:
 
 This code is executed when the button is released, indicating the end of the short or long press event.  We will include here the code to handle the short press.  The short press is executed only if the button has been pressed for less than 0.25 seconds.  Since myStrTm has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press.  So, the code executes the short press command.  In this example, we are only toggling a user Lvar named "myShortPress" from 0 to 1 and back, but you could trigger any event setting Lvars, H: or K: events.  Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press. 
 
-The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the long press myBtn will have a value of 1.  Create and output config and name it "Long Press".  We will put some code in the Variable field.
+The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the long press myBtn will have a value of 1.  Create an output config and name it "Long Press".  We will put some code in the Variable field.
 
 `(L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{ `
 
@@ -119,7 +119,7 @@ The long press is handled in an output config because we need to repeatedly chec
 
 The first part of this code checks that myBtn is 1 (button is pressed) and the current time is greater than myTlong.  Remember myTlong contains the time limit of the long press, so any time greater means the button has been held for more than the time limit for the long press.  So we have a long press.  If true, then we execute the long press code.  If false, we just skip to the end.
 
-The second part of this code is the actual long press event.  First the myTlong is increased by 0.5 seconds and stored in myTlong.  This is the time limit for the next repetition long press event.  In this example we use 0.5 seconds as the repetition time.  You can adjust it to whatever suits your application.  Do not use values lower than 0.2 seconds so that the repetition time is comfortably larger than the simulator cycle time. To keep it simple, the long press event is just increasing a variable by 1, as many times as the event is repeated, while the button is held down. The event shown here only increases a variable, but any event trigger can also be used: setting Lvars, H: or K: events.
+The second part of this code is the actual long press event.  First the myTlong is increased by 0.5 seconds and stored in myTlong.  This is the time limit for the next repetition long press event.  In this example we use 0.5 seconds as the repetition time.  You can adjust it to whatever suits your application.  Do not use values lower than 0.2 seconds (5 repetitions per second) so that the repetition time is comfortably larger than the simulator cycle time. To keep it simple, the long press event is just increasing a variable by 1, as many times as the event is repeated, while the button is held down. The event shown here only increases a variable, but any event can also be used: setting Lvars, H: or K: events.
 
 If the long press event is meant to be run only once (no repetition while button is pressed) then the output config is not necessary.  You can simply add an "els{" clause to the code in the ON RELEASE event.
 
@@ -133,4 +133,4 @@ Example of the input config ON RELEASE code for a once through short and long pr
 
 The code is almost the same as the one presented in the input config above.  The only difference is the els clause that only runs if the time limit for the short press is exceeded.  To check that the code works, set up output config to read all the variables used: myBtn, myTshort, myTlong, myShortPress and myLongPress.
 
-Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane.  The encoder single button could be used to select COM or NAV with short press and Mhz and Khz with a long press.  On a button, short press could be used to select, long press to return. The possibilities are wide open. 
+Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane.  The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press.  On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open. 
