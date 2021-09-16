@@ -11,7 +11,7 @@ In this input config example, an analog potentiometer is used as input device.  
 * The input event trigger can be a button, an encoder, or the new analog type (pots)
 * Instead of calling an event name in events.txt, the code in the box is sent directly for execution
 * No event name is needed
-* The code is limited to a maximum of 255 characters
+* The code size limit was increased to a maximum of 1024 characters as of MF 9.0.0.3
 * The code can have line feeds to improve readability. 
 * Config references can be included using their respective placeholders
 * Opens the possibility to send parameters to SET type events, e.g. `@ (>K:SPOILERS_SET)`
