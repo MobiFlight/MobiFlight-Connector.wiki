@@ -17,7 +17,7 @@ The same code can be used to very easily clear the transponder code:
 ### 2. Automate Spoiler deployment.  
 In case your favorite airplane does not have automatic spoiler deployment when landing, here is how to do it with RPN.  This trick involves using an Output config to run the automatic deployment code.  The K: event for spoiler deployment is (>K:SPOILERS_ON).  There is a boolean A: variable that tells us when the airplane is on the ground, which we can use to trigger the event: (A:SIM ON GROUND)
 
-   First, set the spoilers to "Armed" mode by setting a user L: variable tied to a button in your panel.  This code will toggle this Lvar ON and OFF, so you can switch the "Armed" mode ON and OFF, if you change your mind in mid flight, and the code also checks that the airplane is not on the ground, so you cannot arm the spoilers if the plane is on the ground.  This same L: variable can be used in another Output config to turn on a Led indicator for your panel.
+   First, set the spoilers to "Armed" mode by setting a user L: variable tied to a button in your panel.  This code will toggle this Lvar, so you can switch the "Armed" mode ON and OFF, in case you change your mind in mid flight, and the code also checks that the airplane is not on the ground, so you cannot arm the spoilers if the plane is on the ground.  This same L: variable can be used in another Output config to turn on a Led indicator for your panel.
 
 Input config for the button (Custom Input code box):
 
