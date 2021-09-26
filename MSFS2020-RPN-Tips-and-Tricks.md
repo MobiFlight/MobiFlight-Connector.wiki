@@ -71,9 +71,9 @@ You will need to create an output config and put this code in the Variable field
 
 `els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) }`
 
+The code checks to see if MyPumpsOn is 1 (button was pressed), if false, nothing is done. If true, it initializes the five second timer MyStartTime and turns on the first pump with the K:FUEL_PUMP1 event.  The simulation continues to run normally, while the code checks and waits for five seconds (the els clause).  Once the five seconds expire, the if clause inside the els clause is true, the code turns on the second pump with K:FUEL_PUMP2 and resets back to 0 both Lvars used and is ready for the next button press.
 
-
-TO BE CONTINUED
+This technique can be used to introduce a delay in any procedure you wish to execute in the simulator, without stopping the simulator's normal execution. 
 
 ### 7. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
