@@ -61,7 +61,9 @@ This is another tip using the Output config Variable field to execute code.  In 
 ### 6. Running An Event Sequence with Pauses
 Another variation on the use of the SIMULATION TIME variable is running a sequence of events with a pause or delay.  As example, turning on two fuel pumps with 5 seconds delay each.
 
+Start by configuring a button in your panel to toggle a user Lvar:
 `(L:MyPumpsOn) ! (>L:MyPumpsOn)`
+
 
 `(L:MyPumpsOn) if{ (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } `
 
