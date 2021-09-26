@@ -34,11 +34,11 @@ This code will check if the airplane touches the ground and the spoilers are arm
 **WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this feature and it is limited to a maximum of 1024 characters.**
 
 ### 3. Potentiometer simple calibration.  
-Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
+Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The Arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range or you may be using only a part of the potentiometer range of rotation.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
 
 `@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
 
-The code presented above only remaps the 18 to 1020 minimum and maximum range of values from the example potentiometer to the standard 0 to 1023 of an arduino analog input.  The formula in more readable notation is:
+The code presented above only remaps the 18 to 1020 minimum and maximum range of values from the example potentiometer to the standard 0 to 1023 of an Arduino analog input.  The formula in more readable notation is:
 
 `(potval - minval) * 1023 / (maxval - minval)`
 
@@ -49,7 +49,7 @@ After calibrating to the standard range, as explained above, the value may requi
 
 `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
 
-Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, so the code will need to be adjusted
+Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, where negative values are for reverse thrust, so the code will need to be adjusted
 
 `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
