@@ -54,7 +54,7 @@ Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the 
 `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
 ### 5. Blinking LED
-This is another tip using the Output config Variable field to execute code.  In this case, we are going to use an E: variable used to keep time in the sim: (E:SIMULATION TIME, seconds).  With this it is possible to set an Lvar that triggers a special event that unfolds over time.  A simple example can be to set up a blinking led, but this has been covered in another wiki already.  Here is the link to that page.
+This is another tip using the Output config Variable field to execute code.  In this case, we use an E: variable used to keep time in the sim: (E:SIMULATION TIME, seconds).  With this it is possible to set an Lvar that triggers a special event that unfolds over time.  A simple example can be to set up a blinking led, but this has been covered in another wiki already.  Here is the link to that page.
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration](https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration)
 
@@ -73,7 +73,7 @@ You will need to create an output config and put this code in the Variable field
 
 The code checks to see if MyPumpsOn is 1 (button was pressed), if false, nothing is done. If true, it initializes the five second timer MyStartTime and turns on the first pump with the K:FUEL_PUMP1 event.  The simulation continues to run normally, while the code checks and waits for five seconds (the els clause).  Once the five seconds expire, the if clause inside the els clause is true, the code turns on the second pump with K:FUEL_PUMP2 and resets back to 0 both Lvars used and is ready for the next button press.
 
-This technique can be used to introduce a delay in any procedure you wish to execute in the simulator, without stopping the simulator's normal execution. 
+This technique can be used to introduce a delay in any procedure you wish to execute in the simulator, without stopping the simulator's normal execution.  Just as another example, turning a light on 3 seconds after a switch is pressed.
 
 ### 7. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
