@@ -1,5 +1,5 @@
 ## RPN TIPS AND TRICKS
-This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. 
+This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. For these case examples, the code presented should be put into the Custom Input box of the Input Config Wizard.
 
 ### 1. Changing the units on a variable to suit the K: Transponder Set event.  
 The K event for setting the Xpndr or Squawk code is (>K:XPNDR_SET) and it expects to receive this code in units "BCO16".  How do you convert a four digit decimal code to BCO16?  Easy.  Have MSFS do the conversion for you by using an Lvar as intermediate storage, 
