@@ -23,6 +23,7 @@
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
+* [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT.)
 ## MSFS2020
 * [[MSFS2020 Using the Custom Input Code Box]]
 * [[MSFS2020 Install WASM module and Event List]]
