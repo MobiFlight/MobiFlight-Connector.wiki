@@ -25,6 +25,7 @@
 * [[Example Analog Input Potentiometer]]
 * [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT)
 ## MSFS2020
+* [[MSFS2020 RPN Tips and Tricks]]
 * [[MSFS2020 Using the Custom Input Code Box]]
 * [[MSFS2020 Install WASM module and Event List]]
 * [[MSFS2020 How to Create and Use User Defined Lvars]]
