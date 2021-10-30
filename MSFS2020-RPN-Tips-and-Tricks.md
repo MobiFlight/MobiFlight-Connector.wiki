@@ -141,12 +141,12 @@ The code is almost the same as the one presented in the input config above.  The
 
 Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane.  The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press.  On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open. 
 
-### 9. Using analog input to map discrete values to a K: event
+### 9. Using analog input to map arbitrary discrete values to a K: event
 
-In this tip we configure a potentiometer (analog input) to send discrete values to the simulator, depending on the reading from the potentiometer.  I assume you already know how to connect a potentiometer to the arduino and how to create an analog input configuration in the MFConnector app.  If not, check this wiki tutorial:
+In this tip we configure a potentiometer (analog input) to send arbitrary discrete values to the simulator, depending on the reading from the potentiometer.  I assume you already know how to connect a potentiometer to the arduino and how to create an analog input configuration in the MFConnector app.  If not, check this wiki tutorial:
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer)
 
- will use the RPN case statement to accomplish this task.
+For example, we can set the Flaps in an airplane that uses five positions, which are not spaced linearly, so that proportionally changing the potentiometer scale does not work as intended. by sending specific values  will use the RPN case statement to accomplish this task.
 
 
