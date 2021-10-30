@@ -105,7 +105,7 @@ We begin by defining an input config for a button that will initiate the short o
 
 For the ON PRESS event:
 
-`1 (L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
+`1 (>L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
 
 This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON (the button is pressed). Then we read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort.  The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event.  It is added to the current time to store the time limit for the short press.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests. A second variable named myTlong is also set with the same time value for use in the long press event.
 
