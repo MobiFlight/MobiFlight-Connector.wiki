@@ -158,10 +158,15 @@ The pot reading "@", which can have a value from 0 to 1023, is divided by 1023 a
 For arbitrary or non-linear values the following code is one possible solution.  We will use the RPN case statement to accomplish this task.  Let's assume that we want to send the following table of arbitrary values to the K: event.
 
   pot    K: event
+
    0         0
+
    1      8000
+
    2     10000
+
    3     14000
+
    4     16383
 
 `16383 12300 8200 4100 0 5 @ 1023 / 5 * case (>K:FLAPS_SET)`
