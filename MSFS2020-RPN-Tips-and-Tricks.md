@@ -147,6 +147,24 @@ In this tip we configure a potentiometer (analog input) to send arbitrary discre
 
 [https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer)
 
-For example, we can set the Flaps in an airplane that uses five positions, which are not spaced linearly, so that proportionally changing the potentiometer scale does not work as intended. by sending specific values  will use the RPN case statement to accomplish this task.
+For example, we can set the Flaps in an airplane that uses five positions, which are not necessarily spaced linearly, so that proportionally changing the potentiometer scale does not work as intended. The code presented is intended to be put into Custom Input of the analog input configuration wizard in Mobiflight.
 
+For comparison purposes, the "normal" way to do the pot value linear conversion would be something like the following code:
+
+`@ 1023 / 16383 * (>K:FLAPS_SET)`
+
+The pot reading "@", which can have a value from 0 to 1023, is divided by 1023 and multiplied by 16383 to return a value from 0 to 16383.  This is perfectly reasonable and works if the expected values are linear.
+
+For arbitrary or non-linear values the following code is one possible solution.  We will use the RPN case statement to accomplish this task.  Let's assume that we want to send the following table of arbitrary values to the K: event.
+
+pot    K: event
+ 0         0
+ 1      8000
+ 2     10000
+ 3     14000
+ 4     16383
+
+`16383 12300 8200 4100 0 5 @ 1023 / 5 * case (>K:FLAPS_SET)`
+
+In this case, we provide the list of arbitrary values that we want to send to the K: event.  Those are 
 
