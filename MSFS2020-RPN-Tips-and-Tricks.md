@@ -157,14 +157,16 @@ The pot reading "@", which can have a value from 0 to 1023, is divided by 1023 a
 
 For arbitrary or non-linear values the following code is one possible solution.  We will use the RPN case statement to accomplish this task.  Let's assume that we want to send the following table of arbitrary values to the K: event.
 
-*    pot    K:event
+*    `pot    K:event`
 *    `0         0`
 *    `1      8000`
 *    `2     10000`
 *    `3     14000`
 *    `4     16383`
 
-`16383 12300 8200 4100 0 5 @ 1023 / 5 * case (>K:FLAPS_SET)`
+Note that the values for the K: event are arbitrary and non-linear.  The following code will send the selected values to the K:FLAPS_SET event:
 
-In this case, we provide the list of arbitrary values that we want to send to the K: event.  Those are 
+`16383 14000 10000 8000 0 5 @ 1023 / 5 * case (>K:FLAPS_SET)`
+
+The first five values are the arbitrary values to be sent in reverse order, followed by the number of elements (5 in this case), followed by an expression that evaluates to a range of 0 to 4 ( `@ 1023 / 5 *` )
 
