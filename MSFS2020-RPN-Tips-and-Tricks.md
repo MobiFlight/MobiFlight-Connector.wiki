@@ -168,7 +168,7 @@ Note that the values for the K: event are arbitrary and non-linear.  The followi
 
 `16383 14000 10000 8000 0 5 @ 1023 / 5 * case (>K:FLAPS_SET)`
 
-The first five values are the arbitrary values to be sent in reverse order, followed by the number of elements (5 in this case), followed by an expression that evaluates to a range of 0 to 4 ( `@ 1023 / 5 *` ), followed by the "case" keyword and lastly, the setting for the K: event.  In the `case` statement the value of the expression determines which arbitrary value from the list is selected to be returned.  If the value of the expression is greater than 0 but less than 1, the first value is selected, if greater than 1 but less than 2, the second value is selected and so forth.  
+The first five values are the arbitrary values to be sent in reverse order, followed by the number of elements (5 in this case), followed by an expression that evaluates to a range of 0 to 5 ( `@ 1023 / 5 *` ), followed by the "case" keyword and lastly, the setting for the K: event.  In the `case` statement the value of the expression determines which arbitrary value from the list is selected to be returned.  If the value of the expression is greater than 0 but less than 1, the first value is selected, if greater than 1 but less than 2, the second value is selected and so forth.  
 
 Please note that the values that are selected can be any value and in any order, not necessarily in order of magnitude.  This allows for much flexibility in deciding what is returned to the simulator event.
 
