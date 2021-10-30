@@ -143,3 +143,10 @@ Long and short presses could be used also to simulate the push and pull function
 
 ### 9. Using analog input to map discrete values to a K: event
 
+In this tip we configure a potentiometer (analog input) to send discrete values to the simulator, depending on the reading from the potentiometer.  I assume you already know how to connect a potentiometer to the arduino and how to create an analog input configuration in the MFConnector app.  If not, check this wiki tutorial:
+
+[https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Example-Analog-Input-Potentiometer)
+
+ will use the RPN case statement to accomplish this task.
+
+
