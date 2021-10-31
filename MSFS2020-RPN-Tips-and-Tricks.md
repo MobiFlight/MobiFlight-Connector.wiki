@@ -45,11 +45,15 @@ The code presented above only remaps the 18 to 1020 minimum and maximum range of
    Of course, you will need to determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited say from 203 to 850.
 
 ### 4. Adjusting the Potentiometer Readings to a Different Range.
-After calibrating to the standard range, as explained above, the value may require further processing to actually get to the expected range for the input event in MSFS2020.  For example, the set throttle K: event (>K:THROTTLE_SET) requires input in the range 0 to 16383.  For this second case, the easiest would be to substitute the 1023 by 16383.  Please note we continue using as example the same potentiometer used in the previous example with a minimum reading of 18 and a maximum of 1020.
+Many events in MSFS require an input range different from what a potentiometer normally reads in arduino.  For example flaps spoilers require an input in the range of 0 to 16383.  Since the normal range of readings in a potentiometer is 0 to 1023, we need to adjust these readings before sending them to the appropriate simulator event.  The simplest way is direct multiplication or division by an appropriate factor.  In the spoilers example I mentioned, the appropriate factor would be the maximum value of the input range divided by the maximum value of the potentiometer reading, i.e. 16383/1023 = 16.0147.  Accordingly, the simplest code to do this, assuming no additional range corrections are needed is as follows:
+
+`@ 16.0147 * 0 max 16383 min (>K:SPOILERS_SET)`
+
+In case your potentiometer requires additional range adjustment to achieve the standard range, as explained above, the value may require further processing to actually get to the expected range for the input event in MSFS2020.  For example, the set throttle K: event (>K:THROTTLE_SET) requires input in the range 0 to 16383.  For this second case, the easiest would be to substitute the 1023 by 16383.  Please note we continue using as example the same potentiometer used in the previous example with a minimum reading of 18 and a maximum of 1020.
 
 `@ 18 - 16383 1020 18 - / * 0 max 16383 min (>K:THROTTLE_SET) `
 
-Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, where negative values are for reverse thrust, so the code will need to be adjusted
+Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the range -16383 to +16383, depending how the throttle calibration is done, where negative values are for reverse thrust, so the code will need to be adjusted
 
 `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
