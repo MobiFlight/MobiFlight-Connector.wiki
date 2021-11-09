@@ -33,6 +33,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
 * [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT)
+* [Using an LCD display with Mobiflight (Helimech youtube tutorial)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)
 ### MSFS2020
 * [[MSFS2020 RPN Tips and Tricks]]
 * [[MSFS2020 Using the Custom Input Code Box]]
