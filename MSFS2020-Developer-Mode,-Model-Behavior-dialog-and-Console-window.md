@@ -4,9 +4,11 @@ This section is a very brief discussion of the Developer Mode of MSFS2020 and th
 
 First, the **Console** screen displays all the errors, warnings and messages generated internally by the simulator.  This window allows you to monitor what is being executed by MSFS.  The code sent by the Mobiflight wasm module to the simulator will appear as part of the error messages in the Console.  This can be very helpful in confirming that the instructions are well received by MSFS.  Also, the console will display any error messages related to problems encountered with the code received.
 
+**UPDATE.** As of SU5 the console error messages do not show the mobiflight code to be executed, only actual errors encountered like invalid variables or events.
+
 ![image](https://user-images.githubusercontent.com/2587818/125200781-ff2aa280-e274-11eb-950a-87cdd8994252.png)
 
-**Model Behavior dialog** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
+**Behaviors Debug dialog tab** is probably the most used tool in our search for simulator events and their respective code.  It is a window that allows the user to deconstruct the inner structure of all the models being run by the simulator.  Once a particular component of an airplane is selected, this tool can display all the details and the code being executed for every component of the airplane simulation, allowing us to extract these instructions for use in our panels connected to Mobiflight.  
 
 The first level of the simulator structure deals with the various models used.  This information is stored in several xml files.  You need to search and select the appropriate xml file for your chosen airplane operation from the many options presented. The file name will usually contain the name of the airplane and the word "interior" or "cockpit". In the image below we show the xml selection for the Citation CJ4 Cockpit.
 
@@ -20,7 +22,7 @@ The **Mouserect** section displays all the mouse interactions that the simulator
 
 Within the Mouserect section there is another subsection called Logger.  The Logger can display the status of any variables and events involved in the component selected.  It is very useful when tracking how variables behave in the simulator.  One mouse click on the in-sim control will immediately show in the Logger, confirming that you have selected the desired configuration.
 
-The Model Behavior dialog has another tab called _“Local Variables”_.  There you can find a long list of all the local variables (L-vars) currently being used by MSFS with their respective value.  This can be also useful in tracking how a certain L-var changes in value when doing a particular action in the simulator.  It has a filter that allows us to search for variables containing certain text in their name.  For example, this feature is useful to monitor your own L-vars from the simulator side.
+The Behaviors dialog has another tab called _“Local Variables”_.  There you can find a long list of all the local variables (L-vars) currently being used by MSFS with their respective value.  This can be also useful in tracking how a certain L-var changes in value when doing a particular action in the simulator.  It has a filter that allows us to search for variables containing certain text in their name.  For example, this feature is useful to monitor your own L-vars from the simulator side.
 
 **NEW B: Events**
 With SU5, a new class of events was created, the B: type events. These new events are now used to simplify some of the RPN code previously used in MSFS2020.  Unfortunately, we do not yet have access to them for use in Mobiflight, even though the SDK documentation appears to indicate that these B events should be available. 
@@ -29,4 +31,7 @@ With SU5, a new class of events was created, the B: type events. These new event
 Also with SU5, the Model Behaviors window was modified to include a new tab called "Input Events".  This new section shows the code for the new B: events.  There is a control panel within this page that allows the user to put an event there for monitoring its behavior and also trigger events from here.  One of the nicer features of this control panel is that the code can now be selected and copy/pasted.  This is something that is still missing in the main Model Behaviors tab.
 
 Important: in order to see the code, you need to deselect the "Minimize data load" box and press the "Reload User Container" button.  This will cause MSFS to reload the airplane files.  After this, the code will be visible in the control panel section.
+
+**Local Variables Tab**
+
 
