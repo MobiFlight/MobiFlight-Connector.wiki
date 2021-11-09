@@ -35,5 +35,5 @@ Also with SU5, the Model Behaviors window was modified to include a new tab call
 **Important:** in order to see the code, you need to deselect the "Minimize data load" checkbox and press the "Reload User Container" button.  This will cause MSFS to reload the airplane files.  After this, the code will be visible in the control panel section by pressing the "Monitor in Control Panel" button.  In most cases, the interesting code is contained in the Set tab.
 
 **Local Variables Tab**
-All the local variables or Lvars currently used by MSFS2020 are listed in this tab.  Airplane, airport, land equipment, as well as user defined local variables are shown along with their current value. It is a helpful tool to check what the simulator is doing with the Lvars, as well as checking if Mobiflight controls are changing the corresponding variables in the simulator.
+All the local variables or Lvars currently used by MSFS2020 are listed in this tab.  Airplane, airport, land equipment, as well as user defined local variables are shown along with their current value. It is a helpful tool to check what the simulator is doing with the Lvars, what their value ranges are, as well as checking if Mobiflight controls are changing the corresponding variables in the simulator as expected.
 
