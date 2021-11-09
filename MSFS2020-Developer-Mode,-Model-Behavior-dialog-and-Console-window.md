@@ -24,8 +24,10 @@ Within the Mouserect section there is another subsection called Logger.  The Log
 
 The Behaviors dialog has another tab called _“Local Variables”_.  There you can find a long list of all the local variables (L-vars) currently being used by MSFS with their respective value.  This can be also useful in tracking how a certain L-var changes in value when doing a particular action in the simulator.  It has a filter that allows us to search for variables containing certain text in their name.  For example, this feature is useful to monitor your own L-vars from the simulator side.
 
+A great new feature introduced in SU6 allows us to display a control in the Behavior Debug window by hovering the mouse over the control in the virtual cockpit.  When the control turns blue, press Ctrl-G in your keyboard.  The selected control will be shown in the Behavior Debug window immediately.
+
 **NEW B: Events**
-With SU5, a new class of events was created, the B: type events. These new events are now used to simplify some of the RPN code previously used in MSFS2020.  Unfortunately, we do not yet have access to them for use in Mobiflight, even though the SDK documentation appears to indicate that these B events should be available. 
+With SU5, a new class of events was created, the B: type events. These new events are now used to simplify some of the RPN code previously used in MSFS2020.  Unfortunately, we do not yet have access to them for use in Mobiflight, even though the SDK documentation appears to indicate that these B events should be available. The underlying code
 
 **New Input Events Tab**
 Also with SU5, the Model Behaviors window was modified to include a new tab called "Input Events".  This new section shows the code for the new B: events.  There is a control panel within this page that allows the user to put an event there for monitoring its behavior and also trigger events from here.  One of the nicer features of this control panel is that the code can now be selected and copy/pasted.  This is something that is still missing in the main Model Behaviors tab.
