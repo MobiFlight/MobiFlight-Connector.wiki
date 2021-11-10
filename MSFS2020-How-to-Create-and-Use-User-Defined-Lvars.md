@@ -1,4 +1,4 @@
-# NOTE: The beta version of MobiFlight now supports internal variables.
+# NOTE: MobiFlight now supports internal variables.
 
 You very likely want to use the internal MobiFlight user variables intead of user-defined L-vars for most cases. These user-defined L-vars can however be useful in case you want to pass information between MobiFlight and other software that uses SimConnect.
 
