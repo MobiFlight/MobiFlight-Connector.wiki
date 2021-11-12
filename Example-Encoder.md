@@ -7,9 +7,9 @@ A digital rotary encoder or simply "encoder" is used quite often in building sim
 
 Photo of commonly used EC11 encoders
 
-
 ### Connecting an encoder to your arduino board
 
+An encoder typically has three pins marked in the picture below as A, B and G for the encoding function, plus two more pins, marked P1 and P2, for the push button function.
 ![rotary encoder connections](https://user-images.githubusercontent.com/86563553/141525081-4feb1577-23b7-4a26-9912-cca7a67e5a39.png)
 
 
