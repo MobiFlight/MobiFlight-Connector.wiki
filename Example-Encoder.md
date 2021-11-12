@@ -13,9 +13,14 @@ An encoder typically has three pins marked in the picture below as A, B and G fo
 
 ![image](https://user-images.githubusercontent.com/86563553/141525612-61c9361e-930b-43fd-9423-aaa308d99632.png)
 
-Pins A and B are connected to any two digital pins in your arduino, while pin G is connected to the common ground.  For the encoder push button function, one of the pins either P1 or P2 is connected to one arduino digital pin, while the other is connected to common ground, the same as pin G.   
+Pins A and B are connected to any two digital pins in your arduino, while pin G is connected to the common ground.  For the encoder push button function, one of the pins either P1 or P2 is connected to one arduino digital pin, while the other is connected to common ground, the same as pin G. Make note of which arduino pins you have used, you will need this information later.
 
 ![image](https://user-images.githubusercontent.com/86563553/141526892-29c4f681-1d4d-4d87-a22e-e9809e510510.png)
 
+### Create the encoder device configuration
 
+We assume you already uploaded the Mobiflight firmware to your arduino board.  Open Mobiflight Connector and go to Mobiflight Modules
 
+![image](https://user-images.githubusercontent.com/86563553/141527783-e7fc7c53-4e40-4943-a143-f52f5ee6af0a.png)
+
+ 
