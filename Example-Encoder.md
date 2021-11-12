@@ -3,3 +3,7 @@ WORK IN PROGRESS --- COME BACK LATER
 
 A digital rotary encoder or simply "encoder" is used quite often in building simulator panels.  For example, encoders are very often used in autopilot panels for the knobs to control the settings for altitude, heading, speed and vertical speed.  They can be used in substitution of potentiometers in controlling the cabin and panel light dimmers and also in radio panels to tune the COM and NAV frequencies.
 
+### Connecting your encoder to your arduino board
+
+
+
