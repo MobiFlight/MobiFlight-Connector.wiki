@@ -65,7 +65,9 @@ Create a new input config for the encoder pushbutton and let's name it "COM Mhz 
 
 This will alternate the value between 0 and 1 with each button press.  Press OK.  You now have a button that assigns an alternating value to the variable.
 
-![image](https://user-images.githubusercontent.com/86563553/141539707-04613dc6-14ee-4d6c-9cb4-270a5bc67a61.png)
+![image](https://user-images.githubusercontent.com/86563553/141540032-16fbb20f-2edc-42a3-8c56-bae8c37974a2.png)
+
+### Setting up preconditions for the encoder configurations
 
 
 
