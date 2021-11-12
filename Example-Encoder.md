@@ -9,11 +9,13 @@ Photo of commonly used EC11 encoders
 
 ### Connecting an encoder to your arduino board
 
-An encoder typically has three pins marked in the picture below as A, B and G for the encoding function, plus two more pins, marked P1 and P2, for the push button function.
+An encoder typically has three pins marked in the picture below as A, B and G for the encoding function, plus two more pins, marked P1 and P2, for the push button function.  
 
 ![image](https://user-images.githubusercontent.com/86563553/141525612-61c9361e-930b-43fd-9423-aaa308d99632.png)
 
+Pins A and B are connected to any two digital pins in your arduino, while pin G is connected to the common ground.  For the encoder push button function, one of the pins either P1 or P2 is connected to one arduino digital pin, while the other is connected to common ground, the same as pin G.   
 
+![image](https://user-images.githubusercontent.com/86563553/141526892-29c4f681-1d4d-4d87-a22e-e9809e510510.png)
 
 
 
