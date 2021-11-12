@@ -31,9 +31,24 @@ You should now see a new device on the list of devices for your board with the n
 
 ![image](https://user-images.githubusercontent.com/86563553/141530506-885f8126-496b-4abd-8d41-cef08130e067.png)
 
-Enter the pin numbers where you connected the encoder to your arduino board.  Pin A for the Left Pin and Pin B for the Right Pin.  Don't worry too much about this assignment.  If your Mobiflight later reports that your encoder is rotating to the reverse direction that you actually turn it, you just need to reverse the pin assignments in this configuration.
+Enter the pin numbers where you connected the encoder to your arduino board.  Pin A for the Left Pin and Pin B for the Right Pin.  Don't worry too much about this assignment.  For the EC11 encoders, the setting "1 detent (00)" has worked best for me.  You may need to select a different setting depending on the encoder you have.  If your Mobiflight later reports that your encoder is rotating to the reverse direction that you actually turn it, you just need to reverse the pin assignments in this configuration.
 
-Save your configuration in the board mfmc file and also upload the new configuration to your board by pressing the upload config button.
+Save your configuration in the board mfmc file and also upload the new configuration to your board by pressing the upload config button.  Mobiflight will report when your board has received the new configuration successfully.  
+
+Congratulations, you now have a new encoder connected and configured in your Mobiflight board.  Next, we will bind this new device to a simulator function using a SimConnect event and the Mobiflight WASM module.
+
+### Setting up the encoder to control a simulator function
+
+We will use as example how to setup the COM Standby frequency with your encoder, using the pushbutton function of the encoder to switch the encoder configuration from controlling the whole megahertz part of the frequency to controlling the fractional part of the frequency (Khz).  For this we need to setup two input configurations for the same encoder, one for the whole Mhz and one for the fractional part.  We will use preconditions to activate only one of them at any given time.
+
+First, create an input config (Inputs tab) and name it "COM frequency MHZ" for the whole megahertz part of the frequency. Select the Input tab of the config wizard.  In this dialog, you select the module where you installed the encoder, select the device "Encoder" or the name you gave it.  Once the encoder is selected, the encoder input settings will appear.
+
+In the "On Left" tab, Select for Action Type, "MSFS2020 - Events".  Select the group of presets you wish to use.  In this case, "Microsoft/Generic/Radio" and for the Event, select "COM_RADIO_WHOLE_DEC".  The DEC indicates the event decreases the frequency by one Mhz.
+
+![image](https://user-images.githubusercontent.com/86563553/141535416-29238e58-5dc1-404c-8559-bfd2137bc992.png)
+
+Now press the "On Right" tab. Select the same Action Type "MSFS2020 - Events", the same group "Microsoft/Generic/Radio" and now select from the dropdown list the companion event to the one used above: "COM_RADIO_WHOLE_INC".  The INC indicates the event increases the frequency by one Mhz.
+
 
 
 
