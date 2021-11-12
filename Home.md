@@ -27,7 +27,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
 * [[Example 7 segment display]]
-* [[Example Encoder]]
+* [[Example Encoder with SimConnect events]]
 * [[Example Servo motor]]
 * [[Controlling LEDs with a shift register]]
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
