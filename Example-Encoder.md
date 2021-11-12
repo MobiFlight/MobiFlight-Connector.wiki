@@ -80,3 +80,9 @@ Now let's go back to the encoder input configurations.  First, open the whole Mh
 We repeat the same proceure for the fractional frequency configuration, but setting the precondition for the value of "1".  Press "Apply" and OK to exit.
 
 ![image](https://user-images.githubusercontent.com/86563553/141567332-aae33c3a-6645-4989-b8b4-e2961dc0060e.png)
+
+To check that everything works, create an output configuration for the COM standby frequency and put this variable in it:
+
+`(A:COM_STANDBY_FREQUENCY, Khz)`
+
+Mobiflight should read the frequency and change simulator value as you rotate your encoder.  Cheers!
