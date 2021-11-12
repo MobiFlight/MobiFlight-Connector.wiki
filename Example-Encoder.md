@@ -23,10 +23,10 @@ We assume you already uploaded the Mobiflight firmware to your arduino board.  O
 
 ![image](https://user-images.githubusercontent.com/86563553/141527783-e7fc7c53-4e40-4943-a143-f52f5ee6af0a.png)
 
-Your Mobiflight module should appear in the list of boards detected.  If not, you need to verify your steps and confirm your board is recognized by Mobiflight before continuing.  If your board appears on the list, select this board and press the "Add Device" button at the bottom of the dialog 
+Your Mobiflight module should appear in the list of boards detected.  If not, you need to verify your steps and confirm your board is recognized by Mobiflight before continuing.  If your board appears on the list, select this board and press the "Add Device" button at the bottom of the dialog and select "Encoder" from the dropdown list. 
 
-![image](https://user-images.githubusercontent.com/86563553/141529252-34b06d75-9606-4c1f-b037-edb55e9b99ba.png)
+![image](https://user-images.githubusercontent.com/86563553/141530026-03f8f616-e366-40fb-b341-a621b221bf62.png)
 
-![image](https://user-images.githubusercontent.com/86563553/141528380-f153fde6-a9ef-4833-aa9a-db49db7b9196.png)
+
 
  
