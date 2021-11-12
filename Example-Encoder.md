@@ -55,4 +55,17 @@ We now need to setup the fractional part by creating another config in a similar
 
 ![image](https://user-images.githubusercontent.com/86563553/141537633-bf0d598c-39e3-4ec0-9dce-a1d73d94c6fa.png)
 
+### Setting up a Mobiflight Variable to decide which encoder config is active
+
 You now have two input configurations that use the same device connected to your arduino, but are bound to two different functions in the simulator.  They cannot work both at the same time, so we will control which one is active with the encoder pushbutton.  This is done by setting up a Mobiflight Variable that changes value from 0 to 1 and back with each button press.  We will use this variable in preconditions to activate only one encoder config at a time. 
+
+Create a new input config for the encoder pushbutton and let's name it "COM Mhz Khz Swap".  In the Input tab, select the device you created for the encoder button.  In the On Press tab, select Action Type "Mobiflight - Variable".  Name the variable "Mhz Khz Swap". In the value field, put the code 
+
+`($+1)%2`
+
+This will alternate the value between 0 and 1 with each button press.  Press OK.  You now have a button that assigns an alternating value to the variable.
+
+![image](https://user-images.githubusercontent.com/86563553/141539707-04613dc6-14ee-4d6c-9cb4-270a5bc67a61.png)
+
+
+
