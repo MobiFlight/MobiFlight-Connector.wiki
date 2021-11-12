@@ -27,6 +27,12 @@ Your Mobiflight module should appear in the list of boards detected.  If not, yo
 
 ![image](https://user-images.githubusercontent.com/86563553/141530026-03f8f616-e366-40fb-b341-a621b221bf62.png)
 
+You should now see a new device on the list of devices for your board with the name "Encoder" with this configuration window
+
+![image](https://user-images.githubusercontent.com/86563553/141530506-885f8126-496b-4abd-8d41-cef08130e067.png)
+
+
+
 
 
  
