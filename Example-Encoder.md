@@ -10,5 +10,7 @@ Photo of commonly used EC11 encoders
 
 ### Connecting an encoder to your arduino board
 
+![rotary encoder connections](https://user-images.githubusercontent.com/86563553/141525081-4feb1577-23b7-4a26-9912-cca7a67e5a39.png)
+
 
 
