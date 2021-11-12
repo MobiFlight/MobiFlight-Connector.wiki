@@ -33,6 +33,8 @@ You should now see a new device on the list of devices for your board with the n
 
 Enter the pin numbers where you connected the encoder to your arduino board.  Pin A for the Left Pin and Pin B for the Right Pin.  Don't worry too much about this assignment.  For the EC11 encoders, the setting "1 detent (00)" has worked best for me.  You may need to select a different setting depending on the encoder you have.  If your Mobiflight later reports that your encoder is rotating to the reverse direction that you actually turn it, you just need to reverse the pin assignments in this configuration.
 
+Create another device configuration for the encoder pushbutton.  This is just a regular button and you can follow the tutorial for setting up buttons.  Make sure to assign the same pin number, where you connected the P1 encoder pin, to your board.
+
 Save your configuration in the board mfmc file and also upload the new configuration to your board by pressing the upload config button.  Mobiflight will report when your board has received the new configuration successfully.  
 
 Congratulations, you now have a new encoder connected and configured in your Mobiflight board.  Next, we will bind this new device to a simulator function using a SimConnect event and the Mobiflight WASM module.
@@ -47,17 +49,10 @@ In the "On Left" tab, Select for Action Type, "MSFS2020 - Events".  Select the g
 
 ![image](https://user-images.githubusercontent.com/86563553/141535416-29238e58-5dc1-404c-8559-bfd2137bc992.png)
 
-Now press the "On Right" tab. Select the same Action Type "MSFS2020 - Events", the same group "Microsoft/Generic/Radio" and now select from the dropdown list the companion event to the one used above: "COM_RADIO_WHOLE_INC".  The INC indicates the event increases the frequency by one Mhz.  Press OK and you are done with this step.
+Now press the "On Right" tab. Select the same Action Type "MSFS2020 - Events", the same group "Microsoft/Generic/Radio" and now select from the dropdown list the companion event to the one used above: "COM_RADIO_WHOLE_INC".  The INC indicates the event increases the frequency by one Mhz.  Press OK and you are done with this step.  Ok, you now have an encoder that can set the whole part of the frequency.  
 
-Ok, you now have an encoder that can set the whole part of the frequency.  We now need to setup the fractional part by creating another config in a similar way.  Name this new config "COM frequency Khz".  The procedure is the same, so I won't repeat it here.  The events to use are named also in a similar way: "COM_RADIO_FRACT_DEC" and "COM_RADIO_FRACT_INC".
+We now need to setup the fractional part by creating another config in a similar way.  Name this new config "COM frequency Khz".  The procedure is the same, so I won't repeat it here.  The events to use are named also in a similar way: "COM_RADIO_FRACT_DEC" and "COM_RADIO_FRACT_INC".
+
 ![image](https://user-images.githubusercontent.com/86563553/141537633-bf0d598c-39e3-4ec0-9dce-a1d73d94c6fa.png)
 
-
-
-
-
-
-
-
-
- 
+You now have two input configurations that use the same device connected to your arduino, but are bound to two different functions in the simulator.  They cannot work both at the same time, so we will control which one is active with the encoder pushbutton.  This is done by setting up a Mobiflight Variable that changes value from 0 to 1 and back with each button press.  We will use this variable in preconditions to activate only one encoder config at a time. 
