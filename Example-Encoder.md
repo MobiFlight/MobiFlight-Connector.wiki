@@ -47,9 +47,11 @@ In the "On Left" tab, Select for Action Type, "MSFS2020 - Events".  Select the g
 
 ![image](https://user-images.githubusercontent.com/86563553/141535416-29238e58-5dc1-404c-8559-bfd2137bc992.png)
 
-Now press the "On Right" tab. Select the same Action Type "MSFS2020 - Events", the same group "Microsoft/Generic/Radio" and now select from the dropdown list the companion event to the one used above: "COM_RADIO_WHOLE_INC".  The INC indicates the event increases the frequency by one Mhz.
+Now press the "On Right" tab. Select the same Action Type "MSFS2020 - Events", the same group "Microsoft/Generic/Radio" and now select from the dropdown list the companion event to the one used above: "COM_RADIO_WHOLE_INC".  The INC indicates the event increases the frequency by one Mhz.  Press OK and you are done with this step.
 
-Ok, you now have an encoder that can set the whole part of the frequency.  We now need to setup the fractional part by creating another config in a similar way.  The procedure is the same, so I won't repeat it here.  The
+Ok, you now have an encoder that can set the whole part of the frequency.  We now need to setup the fractional part by creating another config in a similar way.  Name this new config "COM frequency Khz".  The procedure is the same, so I won't repeat it here.  The events to use are named also in a similar way: "COM_RADIO_FRACT_DEC" and "COM_RADIO_FRACT_INC".
+![image](https://user-images.githubusercontent.com/86563553/141537633-bf0d598c-39e3-4ec0-9dce-a1d73d94c6fa.png)
+
 
 
 
