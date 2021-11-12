@@ -75,3 +75,5 @@ In order to use the Mobiflight Variable, we need to create an output configurati
 
 Now let's go back to the encoder input configurations.  First, open the whole Mhz config and press the "Precondition" tab. Put a checkmark on the first (only) item of the Precondition list and change the "Use type of" dropdown to "Config Item".  Now choose the precondition settings we want this configuration to be active on.  Select in Choose config "Mhz Khz Swap".  Note this dropdown contains all of the outputs currently defined.  Put in "If current value is" equal to "0".  Press the "Apply" button, and OK to exit.
 
+![image](https://user-images.githubusercontent.com/86563553/141562600-b1bf9804-e7be-4ebc-9c86-82e920c58901.png)
+
