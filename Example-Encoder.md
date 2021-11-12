@@ -31,6 +31,10 @@ You should now see a new device on the list of devices for your board with the n
 
 ![image](https://user-images.githubusercontent.com/86563553/141530506-885f8126-496b-4abd-8d41-cef08130e067.png)
 
+Enter the pin numbers where you connected the encoder to your arduino board.  Pin A for the Left Pin and Pin B for the Right Pin.  Don't worry too much about this assignment.  If your Mobiflight later reports that your encoder is rotating to the reverse direction that you actually turn it, you just need to reverse the pin assignments in this configuration.
+
+Save your configuration in the board mfmc file and also upload the new configuration to your board by pressing the upload config button.
+
 
 
 
