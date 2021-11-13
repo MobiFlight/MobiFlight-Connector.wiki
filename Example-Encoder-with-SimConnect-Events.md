@@ -66,7 +66,7 @@ This will alternate the value between 0 and 1 with each button press.  Press OK.
 
 ![image](https://user-images.githubusercontent.com/86563553/141540032-16fbb20f-2edc-42a3-8c56-bae8c37974a2.png)
 
-In order to use the Mobiflight Variable, we need to create an output configuration that reads this variable.  Let's name it "Mhz Khz Swap" the same as the variable used. Make sure to select the Variable Type as "Mobiflight Variable".
+In order to use the Mobiflight Variable, we need to create an output configuration that reads this variable.  Let's name it "Mhz Khz Swap" the same as the variable used. Make sure to select the Variable Type as "Mobiflight Variable". The name of the variable has to match the name used in the input config, i.e. "Mhz KHz Swap". Press OK to exit. 
 
 ![image](https://user-images.githubusercontent.com/86563553/141540466-c5f4bf2a-607d-42dd-99ea-c60909d8ae2d.png)
 
