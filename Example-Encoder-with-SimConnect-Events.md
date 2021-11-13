@@ -76,7 +76,7 @@ Now let's go back to the encoder input configurations.  First, open the whole Mh
 
 ![image](https://user-images.githubusercontent.com/86563553/141562600-b1bf9804-e7be-4ebc-9c86-82e920c58901.png)
 
-We repeat the same proceure for the fractional frequency configuration, but setting the precondition for the value of "1".  Press "Apply" and OK to exit.
+We repeat the same procedure for the fractional frequency configuration, but setting the precondition for the value of "1".  Press "Apply" and OK to exit.
 
 ![image](https://user-images.githubusercontent.com/86563553/141567332-aae33c3a-6645-4989-b8b4-e2961dc0060e.png)
 
