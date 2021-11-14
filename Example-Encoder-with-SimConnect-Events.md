@@ -80,8 +80,12 @@ We repeat the same procedure for the fractional frequency configuration, but set
 
 ![image](https://user-images.githubusercontent.com/86563553/141567332-aae33c3a-6645-4989-b8b4-e2961dc0060e.png)
 
-To check that everything works, create an output configuration for the COM standby frequency and put this variable in it:
+### Setting up an output variable to read the COM frequency
+
+The last step we need to complete is to configure an output so that we can see the frequency in our panel.  This output configuration can be used in an LCD display or 7 segment LED display.  Create an output configuration for the COM standby frequency and put this variable in it:
 
 `(A:COM_STANDBY_FREQUENCY, Khz)`
+
+![image](https://user-images.githubusercontent.com/86563553/141663434-b040558b-623f-45c2-94fc-935e0485c923.png)
 
 Mobiflight should read the frequency and change simulator value as you rotate your encoder.  Cheers!
