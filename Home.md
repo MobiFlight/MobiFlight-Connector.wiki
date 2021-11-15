@@ -24,8 +24,9 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Input Actions]]
 * [[Merging configuration files]]
 ### Examples and tutorials
-* [[Examples Output LEDs]]
-* [[Examples Input Switch]]
+* [[Example Output LEDs]]
+* [[Example Input Switch]]
+* [[Example Parking Brakes with SimConnect events]]
 * [[Example 7 segment display]]
 * [[Example Encoder with SimConnect Events]]
 * [[Example Servo motor]]
