@@ -22,11 +22,13 @@ In the Mobiflight Modules window, all the MF modules currently connected and rec
 
 ![image](https://user-images.githubusercontent.com/86563553/142106807-e1e73ea8-3272-48ea-b88c-2d669cd8e407.png)
 
-Once the device is selected, a device configuration window will open.  You can rename the device to something more meaningful.  Let's call it "Red LED 1".  In the Pin Settings box, select the pin number where you previously connected the first red LED.
+Once the device is selected, a device configuration window will open.  You can rename the device to something more meaningful.  Let's call it "Red LED 1".  In the Pin Settings box, select the pin number where you previously connected the first red LED.  You will also notice that the name "Output" in the device list has been replaced with "Red LED 1".  You are doing well!
 
 ![image](https://user-images.githubusercontent.com/86563553/142110239-5ea2d7fd-0b3e-4247-8689-3b629bc98f20.png)
 
+Now, please repeat the same device configuration procedure for the other five LEDs.  We won't go into that here.  Please name them: Red LED 2, Red LED 3, Green LED 1, Green LED 2, and Green LED3.  Once you have completed this, please proceed to the next section of this tutorial where we will bind the SimConnect events to these devices.
 
+ 
 
 
 
