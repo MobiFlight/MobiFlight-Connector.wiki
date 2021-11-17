@@ -26,9 +26,13 @@ Once the device is selected, a device configuration window will open.  You can r
 
 ![image](https://user-images.githubusercontent.com/86563553/142110239-5ea2d7fd-0b3e-4247-8689-3b629bc98f20.png)
 
-Now, please repeat the same device configuration procedure for the other five LEDs.  We won't go into that here.  Please name them: Red LED 2, Red LED 3, Green LED 1, Green LED 2, and Green LED3.  Once you have completed this, please proceed to the next section of this tutorial where we will bind the SimConnect events to these devices.
+Now, please repeat the same device configuration procedure for the other five LEDs.  We won't go into that here.  Please name them: Red LED 2, Red LED 3, Green LED 1, Green LED 2, and Green LED3.  Once you have completed this, please proceed to the next section of this tutorial where we will bind the SimConnect events to these devices.  
 
-### Binding the SimConnect Events to your LED devices
+### Create Output Configurations for your LED devices
+
+You now have six LEDs connected and configured in your Mobiflight module.  Mobiflight can connect with the MSFS2020 simulator through SimConnect and the Mobiflight WASM module.  Data and commands from the Mobiflight boards can be sent to the simulator and flight data can be received.  For this tutorial, we want to receive data from the simulator by reading three variables that contain the landing gear position of the airplane at any time. Output configurations are used to read the variables from the simulator.
+
+Go to the Outputs tab of MF Connector and at the bottom row select the "Add Output Config". Name this configuration "Nose Gear In Transit".  Open this configuration by clicking on the three dots at the right side of the row.  Now, select the SimConnect (MSFS2020) type.  This will give you access to the large number of simulator variables available from the preset menus.
 
 
 
