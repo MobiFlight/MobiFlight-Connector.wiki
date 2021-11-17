@@ -27,6 +27,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
 * [[Example 7 segment display]]
+* [[Example Landing Gear Lights with SimConnect Events]]
 * [[Example Encoder with SimConnect Events]]
 * [[Example Servo motor]]
 * [[Controlling LEDs with a shift register]]
