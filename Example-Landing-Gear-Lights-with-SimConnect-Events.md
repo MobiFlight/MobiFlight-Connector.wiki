@@ -12,3 +12,12 @@ For this tutorial, you will need to setup three red LEDs and three green LEDs co
 
 For this tutorial, we assume that you have already loaded the Mobiflight firmware to your Arduino board.  If not, please refer to the tutorial on how to install the firmware.
 
+### Create the LED devices in your Mobiflight module
+
+Let's proceed with creating the devices in your Mobiflight module configuration by pressing the Mobiflight Modules button in the main screen.
+
+![image](https://user-images.githubusercontent.com/86563553/142104396-87f29a30-780d-467e-bf52-3952678a6f90.png)
+
+
+
+
