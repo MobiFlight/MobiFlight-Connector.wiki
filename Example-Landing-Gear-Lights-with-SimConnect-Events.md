@@ -34,7 +34,7 @@ Go to the Outputs tab of MF Connector and at the bottom row select the "Add Outp
 
 The variable returns a number between 0 and 100 representing the percent extension of the nose (center) landing gear.  Zero is completely retracted and 100 is completely extended.  We want the nose gear in transit light to be on only when the gear position is between 1 and 99 percent.  To achieve this, we enter the following formula in the Transform field:
 
-`if($>0 && $<=99,1,0)`
+`if($>0 && $<100,1,0)`
 
 This formula results in a value of 1 or ON state for the LED if the gear is extended between 1 and 99. If the gear is either fully retracted (0) or fully extended (100) this "Red LED 1" will be OFF.  
 
