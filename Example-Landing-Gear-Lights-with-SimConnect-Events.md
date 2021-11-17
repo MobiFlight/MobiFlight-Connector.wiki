@@ -44,3 +44,13 @@ This formula results in a value of 1 or ON state for the LED if the gear is exte
 
 Please repeat this same output configuration procedure for the Red LED 2 and Red LED 3.  The SimConnect variables to look for are (as you would expect): **"GEAR LEFT POSITION"** and **"GEAR RIGHT POSITION"**.  Use the same Transform formula for all of the red LEDs.
 
+You have now completed the configuration of the gear in transit indicator red LEDs.  The next step is to configure the green LEDs. This is very similar to the first set of LEDs.  You read the same three variables for Nose, Left and Right gear positions.  The only difference is in the Transform formula given below: 
+
+`if($=100,1,0)`
+
+In this case, the fully extended gear indicator LEDs only turn ON when the gear position is equal to 100.  Repeat the same procedure, changing the Transform formula for all three green LEDs.
+
+![image](https://user-images.githubusercontent.com/86563553/142130129-f41f5360-cef8-4dd5-99b2-38982314b899.png)
+
+CONGRATULATIONS.  You have completed the configuration of your Landing Gear indicator lights.  Now, please test them in the simulator.  Lower and retract your gears and watch how the lights turn on and off in sync with the action of the simulator.
+
