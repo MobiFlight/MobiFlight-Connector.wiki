@@ -38,7 +38,9 @@ The variable returns a number between 0 and 100 representing the percent extensi
 
 `if($>0 && $<=99,1,0)`
 
+This formula results in a value of 1 or ON state for the LED if the gear is extended between 1 and 99. If the gear is either fully retracted (0) or fully extended (100) this "Red LED 1" will be OFF.  
+
 ![image](https://user-images.githubusercontent.com/86563553/142127515-3e684c5b-a6de-483e-90b8-8f1b727f9c2b.png)
 
-
+Please repeat this same output configuration procedure for the other two red LEDs.  The variables to look for are (as you would expect): "GEAR LEFT POSITION" and "GEAR RIGHT POSITION"
 
