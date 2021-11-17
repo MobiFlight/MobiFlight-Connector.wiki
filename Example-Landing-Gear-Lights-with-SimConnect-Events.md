@@ -28,7 +28,9 @@ Once the device is selected, a device configuration window will open.  You can r
 
 Now, please repeat the same device configuration procedure for the other five LEDs.  We won't go into that here.  Please name them: Red LED 2, Red LED 3, Green LED 1, Green LED 2, and Green LED3.  Once you have completed this, please proceed to the next section of this tutorial where we will bind the SimConnect events to these devices.
 
- 
+### Binding the SimConnect Events to your LED devices
+
+
 
 
 
