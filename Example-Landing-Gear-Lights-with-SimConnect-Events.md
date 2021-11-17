@@ -52,5 +52,5 @@ In this case, the fully extended gear indicator LEDs only turn ON when the gear 
 
 ![image](https://user-images.githubusercontent.com/86563553/142130129-f41f5360-cef8-4dd5-99b2-38982314b899.png)
 
-CONGRATULATIONS.  You have completed the configuration of your Landing Gear indicator lights.  Now, please test them in the simulator.  Lower and retract your gears and watch how the lights turn on and off in sync with the action of the simulator.
+**CONGRATULATIONS.**  You have completed the configuration of your Landing Gear indicator lights.  Now, please test them in the simulator.  Lower and retract your gears and watch how the lights turn on and off in sync with the action of the simulator.
 
