@@ -42,7 +42,7 @@ This formula results in a value of 1 or ON state for the LED if the gear is exte
 
 Please repeat this same output configuration procedure for the Red LED 2 and Red LED 3.  The SimConnect variables to look for are (as you would expect): **"GEAR LEFT POSITION"** and **"GEAR RIGHT POSITION"**.  Use the same Transform formula for all of the red LEDs.
 
-You have now completed the configuration of the gear in transit indicator red LEDs.  The next step is to configure the green LEDs. This is very similar to the first set of LEDs.  You read the same three variables for Nose, Left and Right gear positions.  The only difference is in the Transform formula given below: 
+You have now completed the configuration of the gear in transit indicator red LEDs.  The next step is to configure the green LEDs. This is very similar to the first set of LEDs.  You read the same three variables for Nose, Left and Right gear positions.  You can name these configurations "Nose Gear Extended", "Left Gear Extended" and "Right Gear Extended". The only difference is in the Transform formula given below: 
 
 `if($=100,1,0)`
 
