@@ -46,7 +46,7 @@ You have now completed the configuration of the gear in transit indicator red LE
 
 `if($=100,1,0)`
 
-In this case, the fully extended gear indicator LEDs only turn ON when the gear position is equal to 100.  Repeat the same procedure, changing the Transform formula for all three green LEDs.
+In this case, the fully extended gear indicator LEDs will only turn ON when the gear position is equal to 100.  Repeat the same procedure, changing the Transform formula for all three green LEDs.
 
 ![image](https://user-images.githubusercontent.com/86563553/142130129-f41f5360-cef8-4dd5-99b2-38982314b899.png)
 
