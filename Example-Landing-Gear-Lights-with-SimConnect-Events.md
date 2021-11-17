@@ -18,6 +18,14 @@ Let's proceed with creating the devices in your Mobiflight module configuration 
 
 ![image](https://user-images.githubusercontent.com/86563553/142104396-87f29a30-780d-467e-bf52-3952678a6f90.png)
 
+In the Mobiflight Modules window, all the MF modules currently connected and recognized will be listed.  Select the board where you have connected your LEDs.  Press the "Add Device" button at the bottom of the window.  A dropdown menu will open with all the different type of devices that can be configured.  Select "LED / Output"
+
+![image](https://user-images.githubusercontent.com/86563553/142106807-e1e73ea8-3272-48ea-b88c-2d669cd8e407.png)
+
+
+![image](https://user-images.githubusercontent.com/86563553/142110239-5ea2d7fd-0b3e-4247-8689-3b629bc98f20.png)
+
+
 
 
 
