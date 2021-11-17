@@ -42,5 +42,5 @@ This formula results in a value of 1 or ON state for the LED if the gear is exte
 
 ![image](https://user-images.githubusercontent.com/86563553/142127515-3e684c5b-a6de-483e-90b8-8f1b727f9c2b.png)
 
-Please repeat this same output configuration procedure for the other two red LEDs.  The variables to look for are (as you would expect): "GEAR LEFT POSITION" and "GEAR RIGHT POSITION"
+Please repeat this same output configuration procedure for the Red LED 2 and Red LED 3.  The SimConnect variables to look for are (as you would expect): **"GEAR LEFT POSITION"** and **"GEAR RIGHT POSITION"**.  Use the same Transform formula for all of the red LEDs.
 
