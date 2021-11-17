@@ -18,10 +18,11 @@ Let's proceed with creating the devices in your Mobiflight module configuration 
 
 ![image](https://user-images.githubusercontent.com/86563553/142104396-87f29a30-780d-467e-bf52-3952678a6f90.png)
 
-In the Mobiflight Modules window, all the MF modules currently connected and recognized will be listed.  Select the board where you have connected your LEDs.  Press the "Add Device" button at the bottom of the window.  A dropdown menu will open with all the different type of devices that can be configured.  Select "LED / Output"
+In the Mobiflight Modules window, all the MF modules currently connected and recognized will be listed.  Select the board where you have connected your LEDs.  Press the "Add Device" button at the bottom of the window.  A drop down menu will open with all the different type of devices that can be configured.  Select "LED / Output".  This will create an LED output device named "Output" in the list of devices of the selected module.  Now select this device.
 
 ![image](https://user-images.githubusercontent.com/86563553/142106807-e1e73ea8-3272-48ea-b88c-2d669cd8e407.png)
 
+Once the device is selected, a device configuration window will open.  You can rename the device to something more meaningful.  Let's call it "Red LED 1".  In the Pin Settings box, select the pin number where you previously connected the first red LED.
 
 ![image](https://user-images.githubusercontent.com/86563553/142110239-5ea2d7fd-0b3e-4247-8689-3b629bc98f20.png)
 
