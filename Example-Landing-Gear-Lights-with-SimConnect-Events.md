@@ -6,7 +6,9 @@ In this tutorial we will learn how to setup the landing gear indicator lights in
 
 Landing gear indicators usually have LEDs to display the status of how the landing gear position is.  One to three (usually red) LEDs indicate when the landing gear is moving up or down and is unsafe to land; and another set of one to three (usually green) LEDs that indicate when the landing gear is fully extended and it is in safe position to land.  When all leds are off, the landing gear is fully retracted.
 
-For this tutorial, you will need to setup three red LEDs and three green LEDs connected to your arduino board.  Be sure to connect a 220 to 500 ohm current limiting resistor in series to each LED.  Connect the positive lead of each LED to a digital pin in the arduino.  Make note of the pin number where each LED is connected.  Connect the negative lead of each LED to the common ground pin of the arduino.  See the simplified diagram.
+For this tutorial, you will need to setup three red LEDs and three green LEDs connected to your arduino board.  Be sure to connect a 220 to 500 ohm current limiting resistor in series to each LED.  Resistors can be connected to either lead of the LED.  We have shown them connected to the positive lead for this example.  It is a good practice when working with LEDs to check which is the positive lead by connecting a small 3v coin battery to each LED before doing any soldering. Connect the positive lead (usually the longer leg) of each LED to a digital pin in the Arduino board.  Make note of the pin number where each LED is connected.  Connect the negative lead of each LED to the common ground pin of the Arduino.  See the simplified diagram.
 
 ![image](https://user-images.githubusercontent.com/86563553/142096291-4e9bdf65-c155-4b5e-8eed-5c2dc1568b7b.png)
+
+For this tutorial, we assume that you have already loaded the Mobiflight firmware to your Arduino board.  If not, please refer to the tutorial on how to install the firmware.
 
