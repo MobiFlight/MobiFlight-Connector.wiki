@@ -32,9 +32,9 @@ Now, please repeat the same device configuration procedure for the other five LE
 
 You now have six LEDs connected and configured in your Mobiflight module.  Mobiflight can connect with the MSFS2020 simulator through SimConnect and the Mobiflight WASM module.  Data and commands from the Mobiflight boards can be sent to the simulator and flight data can be received.  For this tutorial, we want to receive data from the simulator by reading three variables that contain the landing gear position of the airplane at any time. Output configurations are used to read the variables from the simulator.
 
-Go to the Outputs tab of MF Connector and at the bottom row select the "Add Output Config". Name this configuration "Nose Gear In Transit".  Open this configuration by clicking on the three dots at the right side of the row.  Now, select the SimConnect (MSFS2020) type.  This will give you access to the large number of simulator variables available from the preset menus.
+Go to the Outputs tab of MF Connector and at the bottom row select the "Add Output Config". Name this configuration "Nose Gear In Transit".  Open this configuration by clicking on the three dots at the right side of the row.  Now, select the SimConnect (MSFS2020) type.  This will give you access to the large number of simulator variables available from the preset menus. From the Group drop down list select "Microsoft/Generic/Gear" and in the V
 
-
+![image](https://user-images.githubusercontent.com/86563553/142127515-3e684c5b-a6de-483e-90b8-8f1b727f9c2b.png)
 
 
 
