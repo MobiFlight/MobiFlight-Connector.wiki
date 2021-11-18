@@ -44,7 +44,7 @@ In this tutorial, we will use the 7-segment module to display the airplane headi
 
 ![image](https://user-images.githubusercontent.com/86563553/142499576-66af06a8-2a2e-4881-a0c8-96473dd5436e.png)
 
-**Setting the display position.**  Click on the Display tab and select the board where the module is connected and in Use Type of put "Display Module".  In Addr / Connector select the specific module "LedModule" we created earlier.  The module has 8 digits so we set Number to 8 and we put check marks on positions 6, 7 and 8, where the heading value will be displayed.  Because the heading is normally displayed with left "0" padding, we put a check mark in Use Left Padding and "0" as the padding character.
+**Setting the display position.**  Click on the Display tab and select the board where the module is connected and in Use Type of put "Display Module".  In Addr / Connector select the specific module "LedModule" we created earlier.  The module has 8 digits so we set Number to 8 and we put check marks on positions 6, 7 and 8, where the heading value will be displayed.  Because the heading is normally displayed with left "0" padding, we put a check mark in Use Left Padding and "0" as the padding character.  Press OK to finish this configuration.
 
 ![image](https://user-images.githubusercontent.com/86563553/142500650-a97eee20-cb8e-4741-9323-eaaecc5d389e.png)
 
@@ -52,9 +52,11 @@ In this tutorial, we will use the 7-segment module to display the airplane headi
 
 ![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
 
-**Setting the display position.**  The procedure to set the position of the speed value is the same as for the heading shown above.  The only difference is that the digit positions are 1, 2, and 3.  We will also set the "0" left padding option as we did for heading.
+**Setting the display position.**  The procedure to set the position of the speed value is the same as for the heading shown above.  The only difference is that the digit positions are 1, 2, and 3.  We will also set the "0" left padding option as we did for heading.  Press OK.
 
 ![image](https://user-images.githubusercontent.com/86563553/142502402-3b942956-0a51-43c2-8fb6-5abf5c1d3996.png)
+
+CONGRATULATIONS.  You now have setup your 8 digit display module to show the heading on the right side and the indicated air speed on the left side of the display.
 
 ### How to Turn the Display Off
 
