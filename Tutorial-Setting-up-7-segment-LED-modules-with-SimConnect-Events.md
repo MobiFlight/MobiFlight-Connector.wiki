@@ -49,3 +49,6 @@ For this tutorial, we will use the 7-segment module to display the airplane head
 
 Your display is working great and displays the airplane current heading and speed, but you noticed that when starting the airplane from cold and dark, your display is on, even though there is no power in the virtual cockpit.  Here is a way to make the display turn off if there is no power in the cockpit.  The trick is to change the display to show only spaces (so it seems to be off) through the use of a Transform formula and the Compare function.
 
+![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
+
+![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
