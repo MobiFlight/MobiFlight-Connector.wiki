@@ -1,7 +1,5 @@
 ### Setting up 7-Segment LED modules with Mobiflight and SimConnect Events
 
-**WORK IN PROGRESS - COME BACK LATER**
-
 The type of 7-segment LED modules supported in Mobiflight is the MAX7219 chip.  MAX7219 is an integrated serial input/output common-cathode display driver that is very popular for arduino projects with each chip capable of driving up to eight digits.  A commonly found package in all the online stores is the one using this chip with eight numeric display blocks.  These complete modules are used often to display numeric information in simulator panels such as speed, or heading settings in an autopilot or the barometric pressure setting for the altimeter.
 
 Here is a picture of these modules and a typical schematic diagram of how they are connected.
@@ -48,7 +46,7 @@ In this tutorial, we will use the 7-segment module to display the airplane headi
 
 ![image](https://user-images.githubusercontent.com/86563553/142500650-a97eee20-cb8e-4741-9323-eaaecc5d389e.png)
 
-**Second, the Speed configuration.**  Create the output config for the speed variable in the same way described for heading.  In this case the Group is the same: "Microsoft/Generic/Flight Instrumentation" and the preset for speed is "AIRSPEED INDICATED".  The variable field will show the selected variable.
+**Second, the Speed configuration.**  Create the output config for the speed variable in the same way described for heading.  Name this configuration "7-Segment Speed".  In this case the Group is the same: "Microsoft/Generic/Flight Instrumentation" and the preset for speed is "AIRSPEED INDICATED".  The variable field will show the selected variable.
 
 ![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
 
@@ -94,4 +92,10 @@ The work is not over yet. We have one more step to complete the Heading config. 
 
 ![image](https://user-images.githubusercontent.com/86563553/142512564-1544f4b2-857d-484b-84c7-3ce6c3d8669a.png)
 
+**Modified Airspeed display configuration.** If you followed the above procedure, this is a repeat of the same that needs to be done to the "7-Segment Speed" output configuration created earlier. Use the same config references, the same transform formula and the same compare settings.
+
 ![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
+
+The Compare window is identical to the heading configuration.
+
+You have completed the tutorial.  Your 8 digit LED display will show the heading and air speed, but it will be "OFF" when either there is no power on the main bus or if the avionics master switch is off.
