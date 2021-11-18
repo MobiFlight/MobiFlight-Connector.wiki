@@ -62,6 +62,12 @@ CONGRATULATIONS.  You now have setup your 8 digit display module to show the hea
 
 Your display is working great and displays the airplane current heading and speed, but you noticed that when starting the airplane from cold and dark, your display is on, even though there is no power in the virtual cockpit.  Here is a way to make the display turn off if there is no power in the cockpit.  The trick is to change the display to show only spaces (so it seems to be off) through the use of a Transform formula and the Compare function.
 
+In this example, we will need to create output configurations for two additional standard variables that indicate the state of the power in the cockpit.  These are **"AVIONICS MASTER SWITCH"** and **"ELECTRICAL MAIN BUS VOLTAGE"**.  We want to set our display such that it will be ON only when there is power in the main bus AND the avionics master switch is set to ON.  If any of these two conditions is not met, we want the display to be OFF.
+
+AVIONICS MASTER SWITCH.  Create a new output configuration in the same way as previously and name it AVIONICS MASTER SWITCH. Select SimConnect (MSFS2020), the Group is "Microsoft/Generic/Avionics" and the Preset is AVIONICS MASTER SWITCH. Note this is a boolean variable that only takes values of 0 or 1.
+
+![image](https://user-images.githubusercontent.com/86563553/142507425-3033b7c3-e655-43e4-aa10-aab86f95287c.png)
+
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
