@@ -16,7 +16,7 @@ The MAX7219 modules are connected to the Arduino Mega with only five wires as sh
 
 ![7 segment arduino connection](https://user-images.githubusercontent.com/86563553/142338402-97161ef8-6383-4cb7-b18c-0bc47d347fbc.JPG)
 
-### Create the LED module device in your board configuration
+### Create the LED module device configuration
 
 In the previous section, you completed the wiring of your 7-segment display to the Arduino Mega board. Now we will create the device configuration for the display in the board configuration.  We assume that you have already uploaded the Mobiflight firmware to your board.  If not, you need to complete this step before proceeding.  If you don't know how to do this, please refer to the tutorial on how to upload the firmware.
 
@@ -36,5 +36,12 @@ A new device named "LedModule" will be added to the list of devices connected to
 
 That's it for the device configuration.  You should now upload the configuration to your board by pressing the upload button. This will take a few seconds and Mobiflight will confirm when the action is complete.  It is a good idea to also save the configuration in a mfmc file by pressing the save button, in case something may happen to your Arduino board.
 
-### Setting up the 7-Segment Module to Display AP Heading and Altitude
+### Setting up the 7-Segment Module to Display Heading and Indicated Air Speed
 
+
+
+### How to Turn the Display Off
+
+Your display is working great and displays the airplane current heading and speed, but you noticed that when starting the airplane from cold and dark, your display is on, even though there is no power in the virtual cockpit.  Here is a way to make the display turn off if there is no power in the cockpit.  The trick is to change the display to show only spaces (so it seems to be off) through the use of preconditions.
+
+Create one new output configuration that uses the same display module
