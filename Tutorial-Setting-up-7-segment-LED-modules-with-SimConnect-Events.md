@@ -38,7 +38,9 @@ That's it for the device configuration.  You should now upload the configuration
 
 ### Setting up the 7-Segment Module to Display Heading and Indicated Air Speed
 
-For this tutorial, we will use the 7-segment module to display the airplane heading and speed.  For this, we need to create two output configurations, one for heading and one for speed.  First the heading configuration.  Open the new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Click on the Simvariable tab at the top of the window and select "SimConnect (MSFS2020)" as the Variable type.  Now select from the Group drop down list "Microsoft/Generic/Flight Instrumentation" and from the Preset drop down list the variable "HEADING INDICATOR".  The Variable field will be filled with your selection.
+In this tutorial, we will use the 7-segment module to display the airplane heading and speed.  For this, we need to create two output configurations, one for heading and one for speed.  
+
+**First the heading configuration.**  Open the new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Click on the Simvariable tab at the top of the window and select "SimConnect (MSFS2020)" as the Variable type.  Now select from the Group drop down list "Microsoft/Generic/Flight Instrumentation" and from the Preset drop down list the variable "HEADING INDICATOR".  The Variable field will be filled with your selection.
 
 ![image](https://user-images.githubusercontent.com/86563553/142499576-66af06a8-2a2e-4881-a0c8-96473dd5436e.png)
 
@@ -46,7 +48,7 @@ Setting the display position
 
 ![image](https://user-images.githubusercontent.com/86563553/142500650-a97eee20-cb8e-4741-9323-eaaecc5d389e.png)
 
-Create the output config for the speed variable
+**Second, the Speed configuration.**  Create the output config for the speed variable
 
 ![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
 
