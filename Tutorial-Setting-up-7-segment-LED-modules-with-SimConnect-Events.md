@@ -18,4 +18,10 @@ The MAX7219 modules are connected to the Arduino Mega with only five wires as sh
 
 ### Create the LED module device in your board configuration
 
-In the previous section, you completed the wiring of your 7-segment display to the Arduino Mega board.
+In the previous section, you completed the wiring of your 7-segment display to the Arduino Mega board. Now we will create the device configuration for the display in the board configuration.  We assume that you have already uploaded the Mobiflight firmware to your board.  If not, you need to complete this step before proceeding.  If you don't know how to do this, please refer to the tutorial on how to upload the firmware.
+
+Open Mobiflight Connector and go to the "Mobiflight Modules" window by pressing the button located in the main toolbar.
+
+![image](https://user-images.githubusercontent.com/86563553/142483870-9faca4f8-2033-4023-8329-f567aebf2ea6.png)
+
+
