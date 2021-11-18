@@ -68,6 +68,14 @@ AVIONICS MASTER SWITCH.  Create a new output configuration in the same way as pr
 
 ![image](https://user-images.githubusercontent.com/86563553/142507425-3033b7c3-e655-43e4-aa10-aab86f95287c.png)
 
+ELECTRICAL MAIN BUS.  Create a new output configuration following the same procedure as before.  In this case we want to select the Group "Microsoft/Generic/Miscellaneous and the Preset is "ELECTRICAL MAIN BUS VOLTAGE".  Here the setup is a little different as this variable is in Volts.  We put a check mark in Transform and put the formula
+
+`if($>5,1,0)`
+
+This expression will have a value of 1 if the voltage is higher than 5 volts, i.e. the main bus is powered.
+
+![image](https://user-images.githubusercontent.com/86563553/142508022-e6a1d4c2-fdd9-46a0-abaa-43e294cf3ba0.png)
+
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
