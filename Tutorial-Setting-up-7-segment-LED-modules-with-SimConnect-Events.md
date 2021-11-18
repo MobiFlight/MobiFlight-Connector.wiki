@@ -8,8 +8,8 @@ Here is a picture of these modules and a typical schematic diagram of how they a
 
 ![MAX7219 LED MODULE2](https://user-images.githubusercontent.com/86563553/142298779-75301a6a-f4d5-4061-b59b-8b59ffedb041.jpg)
 
-In addition to the power and ground wires, only three additional connections are needed to the Mobiflight module board digital pins. If needed, several modules data lines can be connected in daisy chain.  Because these modules contain a diode to protect the components from erroneously applying the power, the voltage drop introduced by these diodes makes daisy chaining the power connections beyond two or three boards difficult.  Individual 5v wiring to each module is the solution.  The data lines do not have this limitation.
+In addition to the power and ground wires, only three additional connections (DIN, CS and CLK) are needed to the Mobiflight board digital pins. If needed, several modules data lines can be connected in daisy chain.  Because these modules contain a diode to protect the components from erroneously applying the power, the voltage drop introduced by these diodes makes daisy chaining the power connections beyond two or three boards difficult.  Individual 5v wiring to each module is the recommended solution.  The data lines do not have this limitation.
 
-
+Mobiflight can handle up to 8 modules in a daisy chain and up to 4 individual chains for a total capacity of 256 digits per Mega board.  Electrically, each module may consume up to 120mA which means only up to about 4 modules can be powered from an Arduino Mega. Any number beyond will require an external 5v power supply.
 
 
