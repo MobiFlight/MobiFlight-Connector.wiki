@@ -64,11 +64,11 @@ Your display is working great and displays the airplane current heading and spee
 
 In this example, we will need to create output configurations for two additional standard variables that indicate the state of the power in the cockpit.  These are **"AVIONICS MASTER SWITCH"** and **"ELECTRICAL MAIN BUS VOLTAGE"**.  We want to set our display such that it will be ON only when there is power in the main bus AND the avionics master switch is set to ON.  If any of these two conditions is not met, we want the display to be OFF.
 
-AVIONICS MASTER SWITCH.  Create a new output configuration in the same way as previously and name it AVIONICS MASTER SWITCH. Select SimConnect (MSFS2020), the Group is "Microsoft/Generic/Avionics" and the Preset is AVIONICS MASTER SWITCH. Note this is a boolean variable that only takes values of 0 or 1.
+AVIONICS MASTER SWITCH.  Create a new output configuration in the same way as previously and name it "AVIONICS MASTER ON". Select SimConnect (MSFS2020), the Group is "Microsoft/Generic/Avionics" and the Preset is AVIONICS MASTER SWITCH. Note this is a boolean variable that only takes values of 0 or 1.
 
 ![image](https://user-images.githubusercontent.com/86563553/142507425-3033b7c3-e655-43e4-aa10-aab86f95287c.png)
 
-ELECTRICAL MAIN BUS.  Create a new output configuration following the same procedure as before.  In this case we want to select the Group "Microsoft/Generic/Miscellaneous and the Preset is "ELECTRICAL MAIN BUS VOLTAGE".  Here the setup is a little different as this variable is in Volts.  We put a check mark in Transform and put the formula
+ELECTRICAL MAIN BUS.  Create a new output configuration following the same procedure as before and name it "MAIN BUS ON".  In this case we want to select the Group "Microsoft/Generic/Miscellaneous and the Preset is "ELECTRICAL MAIN BUS VOLTAGE".  Here the setup is a little different as this variable is in Volts.  We put a check mark in Transform and put the formula
 
 `if($>5,1,0)`
 
@@ -76,10 +76,22 @@ This expression will have a value of 1 if the voltage is higher than 5 volts, i.
 
 ![image](https://user-images.githubusercontent.com/86563553/142508022-e6a1d4c2-fdd9-46a0-abaa-43e294cf3ba0.png)
 
-We now have two output configurations for the two variables we need to use.  We will go back to the heading and speed output configurations we created earlier to modify their behavior using a Transform formula that brings these two new configurations together.
+We now have two output configurations for the two variables we need to use.  We will go back to the heading and speed output configurations we created earlier to modify their behavior using a Transform formula and Compare that brings these two new configurations together.
 
+**Modified Heading display configuration.**  Please open the "7 Segment Heading" output configuration created previously. Go to the bottom section of the window "Config References", put a check mark on the first line and open the drop down menu next to the check box.  This is a list of all the defined outputs in Mobiflight. Select "AVIONICS MASTER ON" and put "#" in the box marked "As".  Next, go to the second check box and put a check mark there, select the output "MAIN BUS ON", and put "?" in the "As" box.  Please note that both config references only take values of True or False (1 or 0).
 
+You have now added the AVIONICS MASTER ON and the MAIN BUS ON variables as values that can be used in the Transform field.  The "#" and "?" are placeholders that are used in the formula to represent these two values.
+
+In the Transform field enter this formula.
+
+`if(#*?=0,999,$)`
+
+By multiplying both config references which, have values or 1 or 0, the result is 0 if either of the references have a value of 0 (False).  In other words, if MAIN BUS ON or AVIONICS MASTER ON is False, the display should be OFF.  To achieve the OFF condition, we set a special value of 999.  For the case when both references are true, the display is ON with the heading value ($).
 
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
+
+The work is not over yet. We have one more step to complete the Heading config.  In order to turn off the display when the special value of 999 is present we use the Compare tab.  Open the Compare tab of the heading display configuration.  Check the "Apply comparison" check box and set the condition to "if current value is =" the special value "999".  The "Set it to" field should be filled with three spaces without quotes.  Press OK. 
+
+![image](https://user-images.githubusercontent.com/86563553/142512564-1544f4b2-857d-484b-84c7-3ce6c3d8669a.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
