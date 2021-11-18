@@ -30,3 +30,7 @@ Select the correct board from the list by clicking on its icon.  Press the "Add 
 
 ![image](https://user-images.githubusercontent.com/86563553/142485728-e78b55ef-d55f-4c08-9932-5bc08f7c8bea.png)
 
+A new device named "LedModule" will be added to the list of devices connected to your board and the device configuration window for the 7-Segment display will be shown on the right side of the window.  Here you will enter the Arduino pin numbers where you connected the DIN, CS and CLK pins of your display module.
+
+![image](https://user-images.githubusercontent.com/86563553/142486264-662d6cce-7727-40b7-a72b-c46d6d2e47e3.png)
+
