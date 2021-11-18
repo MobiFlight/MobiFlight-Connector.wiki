@@ -12,7 +12,9 @@ In addition to the power and ground wires, only three additional connections (DI
 
 Mobiflight can handle up to 8 modules in a daisy chain and up to 4 individual chains for a total capacity of 256 digits per Mega board.  Electrically, each module may consume up to 120mA which means only up to about 4 modules can be powered from an Arduino Mega. Any number beyond will require an external 5v power supply.
 
-The MAX7219 modules are connected to the Arduino Mega with only five wires as shown in the diagram below.  The three digital pins in the board can be any.  There is no special requirement.
+The MAX7219 modules are connected to the Arduino Mega with only five wires as shown in the diagram below.  The three digital pins in the board can be any.  There is no special requirement for these pins.  Make a note of which pins are connected to DIN, CS, and CLK in your LED module, as you will need this information later.
 
 ![7 segment arduino connection](https://user-images.githubusercontent.com/86563553/142338402-97161ef8-6383-4cb7-b18c-0bc47d347fbc.JPG)
+
+### Create the LED module device in your board configuration
 
