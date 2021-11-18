@@ -52,7 +52,7 @@ Create the output config for the speed variable
 
 Setting the display position
 
-![image](https://user-images.githubusercontent.com/86563553/142502000-bf351b81-79a0-421f-ba5d-4e343163fca0.png)
+![image](https://user-images.githubusercontent.com/86563553/142502216-d70069f7-9035-44e6-86e6-6a93ea061133.png)
 
 ### How to Turn the Display Off
 
