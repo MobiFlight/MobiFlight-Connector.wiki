@@ -30,7 +30,11 @@ Select the correct board from the list by clicking on its icon.  Press the "Add 
 
 ![image](https://user-images.githubusercontent.com/86563553/142485728-e78b55ef-d55f-4c08-9932-5bc08f7c8bea.png)
 
-A new device named "LedModule" will be added to the list of devices connected to your board and the device configuration window for the 7-Segment display will be shown on the right side of the window.  Here you will enter the Arduino pin numbers where you connected the DIN, CS and CLK pins of your display module.
+A new device named "LedModule" will be added to the list of devices connected to your board and the device configuration window for the 7-Segment display will be shown on the right side of the window.  Here you will enter the Arduino pin numbers where you connected the DIN, CS and CLK pins of your display module. The "Num" parameter is the number of LED modules connected in daisy chain to these pins.  As mentioned earlier, you can daisy chain up to 8 modules and can have up to 8 separate chains.  You can also change the device name if desired.
 
 ![image](https://user-images.githubusercontent.com/86563553/142486264-662d6cce-7727-40b7-a72b-c46d6d2e47e3.png)
+
+That's it for the device configuration.  You should now upload the configuration to your board by pressing the upload button. This will take a few seconds and Mobiflight will confirm when the action is complete.  It is a good idea to also save the configuration in a mfmc file by pressing the save button, in case something may happen to your Arduino board.
+
+### Setting up the 7-Segment Module to Display AP Heading and Altitude
 
