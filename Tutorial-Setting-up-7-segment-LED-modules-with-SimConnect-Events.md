@@ -38,14 +38,14 @@ That's it for the device configuration.  You should now upload the configuration
 
 ### Setting up the 7-Segment Module to Display Heading and Indicated Air Speed
 
-For this tutorial, we will use the 7-segment module to display the airplane heading and speed.  For this, we need to create two output configurations, one for heading and one for speed.  First the heading configuration.  Open the new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Select "SimConnect (MSFS2020 
+For this tutorial, we will use the 7-segment module to display the airplane heading and speed.  For this, we need to create two output configurations, one for heading and one for speed.  First the heading configuration.  Open the new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Select "SimConnect (MSFS2020)
 
+![image](https://user-images.githubusercontent.com/86563553/142499576-66af06a8-2a2e-4881-a0c8-96473dd5436e.png)
+
+![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
 
 
 ### How to Turn the Display Off
 
 Your display is working great and displays the airplane current heading and speed, but you noticed that when starting the airplane from cold and dark, your display is on, even though there is no power in the virtual cockpit.  Here is a way to make the display turn off if there is no power in the cockpit.  The trick is to change the display to show only spaces (so it seems to be off) through the use of a Transform formula and the Compare function.
 
-![image](https://user-images.githubusercontent.com/86563553/142499576-66af06a8-2a2e-4881-a0c8-96473dd5436e.png)
-
-![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
