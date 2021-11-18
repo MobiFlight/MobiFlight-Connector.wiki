@@ -24,4 +24,9 @@ Open Mobiflight Connector and go to the "Mobiflight Modules" window by pressing 
 
 ![image](https://user-images.githubusercontent.com/86563553/142483870-9faca4f8-2033-4023-8329-f567aebf2ea6.png)
 
+Mobiflight will display all Arduino boards connected to your PC (if more than one). Your board should be recognized by the application and included in the list of available boards with the blue Mobiflight logo icon.  If the board is shown as unknown, you will probably need to upload the firmware and try again.
+
+Select the correct board from the list by clicking on its icon.  Press the "Add device" button at the bottom of the window.  A drop down list will appear with all the device types.  Select "LED 7-Segment".
+
+![image](https://user-images.githubusercontent.com/86563553/142485728-e78b55ef-d55f-4c08-9932-5bc08f7c8bea.png)
 
