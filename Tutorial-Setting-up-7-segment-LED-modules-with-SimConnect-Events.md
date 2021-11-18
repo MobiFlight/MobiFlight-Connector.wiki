@@ -40,19 +40,19 @@ That's it for the device configuration.  You should now upload the configuration
 
 In this tutorial, we will use the 7-segment module to display the airplane heading and speed.  For this, we need to create two output configurations, one for heading and one for speed.  
 
-**First the heading configuration.**  Open the new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Click on the Simvariable tab at the top of the window and select "SimConnect (MSFS2020)" as the Variable type.  Now select from the Group drop down list "Microsoft/Generic/Flight Instrumentation" and from the Preset drop down list the variable "HEADING INDICATOR".  The Variable field will be filled with your selection.
+**First the heading configuration.**  Open a new configuration and name it "7-Segment Heading" and press the three dots at the right side of the row to open the config wizard.  Click on the Simvariable tab at the top of the window and select "SimConnect (MSFS2020)" as the Variable type.  Now select from the Group drop down list "Microsoft/Generic/Flight Instrumentation" and from the Preset drop down list the variable "HEADING INDICATOR".  The Variable field will be filled with your selection.
 
 ![image](https://user-images.githubusercontent.com/86563553/142499576-66af06a8-2a2e-4881-a0c8-96473dd5436e.png)
 
-Setting the display position
+**Setting the display position.**  Click on the Display tab and select the board where the module is connected and in Use Type of put "Display Module".  In Addr / Connector select the specific module "LedModule" we created earlier.  The module has 8 digits so we set Number to 8 and we put check marks on positions 6, 7 and 8, where the heading value will be displayed.  Because the heading is normally displayed with left "0" padding, we put a check mark in Use Left Padding and "0" as the padding character.
 
 ![image](https://user-images.githubusercontent.com/86563553/142500650-a97eee20-cb8e-4741-9323-eaaecc5d389e.png)
 
-**Second, the Speed configuration.**  Create the output config for the speed variable
+**Second, the Speed configuration.**  Create the output config for the speed variable in the same way described for heading.  In this case the Group is the same: "Microsoft/Generic/Flight Instrumentation" and the preset for speed is "AIRSPEED INDICATED".  The variable field will show the selected variable.
 
 ![image](https://user-images.githubusercontent.com/86563553/142499191-2f4bc6aa-74e8-44c1-ad72-264daf094369.png)
 
-Setting the display position
+**Setting the display position.**  The procedure to set the position of the speed value is the same as for the heading shown above.  The only difference is that the digit positions are 1, 2, and 3.  We will also set the "0" left padding option as we did for heading.
 
 ![image](https://user-images.githubusercontent.com/86563553/142502402-3b942956-0a51-43c2-8fb6-5abf5c1d3996.png)
 
