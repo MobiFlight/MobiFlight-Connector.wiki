@@ -76,6 +76,10 @@ This expression will have a value of 1 if the voltage is higher than 5 volts, i.
 
 ![image](https://user-images.githubusercontent.com/86563553/142508022-e6a1d4c2-fdd9-46a0-abaa-43e294cf3ba0.png)
 
+We now have two output configurations for the two variables we need to use.  We will go back to the heading and speed output configurations we created earlier to modify their behavior using a Transform formula that brings these two new configurations together.
+
+
+
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/142500331-e52e4668-2de5-40f6-9242-24445551de27.png)
