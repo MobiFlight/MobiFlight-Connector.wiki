@@ -84,7 +84,7 @@ In the Transform field enter this formula.
 
 `if(#*?=0,999,$)`
 
-By multiplying both config references which, have values or 1 or 0, the result is 0 if either of the references have a value of 0 (False).  In other words, if MAIN BUS ON or AVIONICS MASTER ON is False, the display should be OFF.  To achieve the OFF condition, we set a special value of 999.  For the case when both references are true, the display is ON with the heading value ($).
+By multiplying both config references which only have values of 1 or 0, the result is 0 if either of the references have a value of 0 (False).  In other words, if MAIN BUS ON or AVIONICS MASTER ON is False, the display should be OFF.  To achieve the OFF condition, we set a special value of 999 that will be picked up by the Compare function.  For the case when both references are true, the display is ON with the heading value ($).
 
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
 
