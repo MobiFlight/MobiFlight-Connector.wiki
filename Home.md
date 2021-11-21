@@ -37,7 +37,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
 * [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT)
-* [[Baron G58 Using a real magneto switch]]
+* [[Baron G58 Using a Real Magneto Switch]]
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [[Mobiflight Connector BETA version installation]]
 ### MSFS2020
