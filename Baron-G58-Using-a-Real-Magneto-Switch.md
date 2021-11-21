@@ -13,13 +13,13 @@ This is the real wiring diagram of a magneto switch from the manufacturer:
 
 ![image](https://user-images.githubusercontent.com/86563553/142777217-9a51b84a-93c9-4832-8950-bc8e8fdfae1b.png)
 
-A magneto rotates with the plane engine and generates a high current and low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground. The switch terminals versus the switch positions present this connection scheme:
+A magneto rotates with the plane engine and generates a high current and low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground. The switch terminals versus the switch positions present this connection scheme shown below.  We note that the Start position connects the S terminal with the BAT terminal on a different pole.
 
 ![image](https://user-images.githubusercontent.com/86563553/142782432-b6f4f715-e83e-4bb5-bf1b-afab5e33235a.png)
 
 ### Wiring the Hardware side
 
-With this information, the wiring diagram to an arduino board is shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection.
+With this information, we have prepared the wiring diagram to an arduino board shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection.
 
 ![image](https://user-images.githubusercontent.com/86563553/142776651-9e7f8bb7-27c8-4e6b-ba8f-25dcd222ea51.png)
 
