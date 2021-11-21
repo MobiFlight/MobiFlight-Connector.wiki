@@ -15,7 +15,16 @@ This is the real wiring diagram of a magneto switch from the manufacturer:
 
 A magneto rotates with the plane engine and generates a high current and low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground. The switch terminals versus the switch positions present this connection scheme:
 
-![image](https://user-images.githubusercontent.com/86563553/142777390-3d60a353-11a2-47a7-b0f8-e11e80f1bb58.png)
+MAGNETO SWITCH TERMINALS VERSUS SWITCH POSITIONS
+--
+  | OFF | LEFT | RIGHT | BOTH | START
+GND | X | X | X |   | X
+L | X |   | X |   |  
+LR |   |   |   |   |  
+R | X | X |   |   | X
+S |   |   |   |   | X
+BO |   |   |   |   |  
+BAT |   |   |   |   | X
 
 ### Wiring the Hardware side
 
