@@ -2,7 +2,7 @@
 
 **WORK IN PROGRESS - COME BACK LATER**
 
-In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not easy because a magneto switch does not operate like a regular circuit switch.  To be clear, there is not a 1:1 relationship between the switch positions and the terminal connections.
+**General Information.** In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not easy because a magneto switch does not operate like a regular circuit switch.  To be clear, there is not a 1:1 relationship between the switch positions and the terminal connections.
 
 Here are some photos a how the real magneto switch looks like
 
@@ -17,7 +17,7 @@ The switch terminals versus the switch positions present this connection scheme:
 
 ![image](https://user-images.githubusercontent.com/86563553/142777390-3d60a353-11a2-47a7-b0f8-e11e80f1bb58.png)
 
-With this information, the wiring diagram to an arduino board is shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection.
+**Arduino wiring diagram.**  With this information, the wiring diagram to an arduino board is shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection.
 
 ![image](https://user-images.githubusercontent.com/86563553/142776651-9e7f8bb7-27c8-4e6b-ba8f-25dcd222ea51.png)
 
