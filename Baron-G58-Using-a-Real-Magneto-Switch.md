@@ -64,9 +64,7 @@ On release:  nothing
 
 ### Create and Output config for monitoring the action
 
-Code to be pasted
-
-`(L:MF_Mag1_action) if{ 0 (>L:MF_Mag1_action) 3 (L:MF_Mag1_L) (L:MF_Mag1_R) 2 * + - 0 max 3 min s0 (>K:MAGNETO1_SET) (A:GENERAL ENG STARTER:1, Bool) if{ 0 (>K:SET_STARTER1_HELD) } (L:MF_Mag1_S) if{ 0 (>L:MF_Mag1_S) 3 (>K:MAGNETO1_SET) (A:GENERAL ENG STARTER:1, Bool) ! if{ 1 (>K:SET_STARTER1_HELD) } } }`
+Code to be pasted in the Variable field of the output config wizard
 
 `(L:MF_Mag1_action) if{ 0 (>L:MF_Mag1_action) `
 
