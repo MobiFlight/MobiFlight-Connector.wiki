@@ -42,15 +42,21 @@ When you have completed creating the three devices, save the board configuration
 We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input"
 
 **Mag1 L pin**
-On press: 
-On release:
+
+On press:   `1 (>L:MF_Mag1_L) 1 (>L:MF_Mag1_action)`
+
+On release: `0 (>L:MF_Mag1_L) 1 (>L:MF_Mag1_action)`
 
 **Mag1 R pin**
+
 On press: 
+
 On release:
 
 **Mag1 S pin**
+
 On press: 
+
 On release:
 
 ![image](https://user-images.githubusercontent.com/86563553/142791635-12410662-158e-4c65-8c59-932cf33ca1e1.png)
