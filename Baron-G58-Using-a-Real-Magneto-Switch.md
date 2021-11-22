@@ -62,7 +62,9 @@ On release:  nothing
 ![image](https://user-images.githubusercontent.com/86563553/142791635-12410662-158e-4c65-8c59-932cf33ca1e1.png)
 ![image](https://user-images.githubusercontent.com/86563553/142791692-0ddb35c3-b96e-4e33-9ad7-b7af2117b9e8.png)
 
-### Create and Output config for monitoring the action
+### Create an Output config for monitoring the action
+
+An output config can be used to execute RPN code repeatedly in the simulator side. We will use this facility to monitor the switch for any changes in the state of the terminals and send the appropriate instructions to the simulator according to the switch position. 
 
 Code to be pasted in the Variable field of the output config wizard
 
