@@ -4,26 +4,28 @@
 
 ### General Information
 
-In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not easy because a magneto switch does not operate like a regular circuit switch.  To be clear, there is not a 1:1 relationship between the switch positions and the terminal connections.
+In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not so easy or straight forward because a magneto switch does not operate like a regular circuit switch.  Note that there is no direct relationship between a switch positions and a terminal connector such that we can singularly determine the switch state in the traditional way done in Mobiflight (one pin = one switch state).
 
-Here are some photos a how the real magneto switch looks like
+Here are some photos a how the magneto switch looks like for a real airplane.
 
 ![image](https://user-images.githubusercontent.com/86563553/142775223-9de4553f-5399-4cd6-bac2-b9b1c26b4aa3.png)
 ![bendix magneto switch back](https://user-images.githubusercontent.com/86563553/142776887-bc976895-29c7-46da-8ec1-8fd3275fe97c.jpg)
 
-This is the real wiring diagram of a magneto switch from the manufacturer:
+This is the wiring diagram of a Bendix magneto switch from the manufacturer:
 
 ![image](https://user-images.githubusercontent.com/86563553/142777217-9a51b84a-93c9-4832-8950-bc8e8fdfae1b.png)
 
-A magneto rotates with the airplane engine and generates a high current with low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground. The following table with terminals versus switch positions present this connection scheme shown below.  We note that the Start position connects the S terminal with the BAT terminal on a different pole.
+A magneto rotates with the airplane engine and generates a high current with low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground.  Each switch position has a different combination of terminal connections to ground or to the battery. The following table with terminals versus switch positions present this connection scheme shown below.  We note that the Start position connects the S terminal with the BAT terminal on a different pole.
 
 ![image](https://user-images.githubusercontent.com/86563553/142782432-b6f4f715-e83e-4bb5-bf1b-afab5e33235a.png)
 
 ### Wiring the Hardware side
 
-With this information, we have prepared the wiring diagram to an arduino board shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection.
+With this information, we have prepared the wiring diagram to an Arduino Mega board shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection. Please make a map of which switch terminal is connected to what pin number in the Arduino.
 
 ![image](https://user-images.githubusercontent.com/86563553/142776651-9e7f8bb7-27c8-4e6b-ba8f-25dcd222ea51.png)
 
+The general approach to solve this problem will be to connect the magneto switch three key terminals to the Arduino.  With each switch position, the board will be able to read the state of each of the three terminals and the software will calculate from this information the correct switch position and issue the appropriate instructions to the simulator.
 
+### Create the device configuration for your Mobiflight module
 
