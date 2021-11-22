@@ -29,6 +29,18 @@ The general approach to solve this problem will be to connect the magneto switch
 
 ### Create the device configuration for your Mobiflight module
 
-Go to Mobiflight Modules, select the correct module from this window.  We are assuming that you have already uploaded the Mobiflight firmware to the Arduino Mega board, and that this board has been recognized by Mobiflight Connector when it started.  If you have not done this, please do that before proceeding with this tutorial.  You will create three devices as Buttons with the pin numbers where the switch terminals were connected. You can name these three devices as "Mag1_L", "Mag1_R" and "Mag1_S".
+Go to Mobiflight Modules, select the correct module from this window.  We are assuming that you have already uploaded the Mobiflight firmware to the Arduino Mega board, and that this board has been recognized by Mobiflight Connector when it started.  If you have not done this, please do that before proceeding with this tutorial.  
+
+Let's now create three devices as Buttons with the pin numbers where the switch terminals were connected. You can name these three devices as "Mag1_L", "Mag1_R" and "Mag1_S".
 
 ![image](https://user-images.githubusercontent.com/86563553/142790613-71e83ac2-6bf0-40e5-b68f-6f387e494539.png)
+
+When you have completed creating the three devices, save the board configuration pressing the Save button.  Upload the configuration to the board by pressing the Upload Config button.  Mobiflight will store the new configuration in the board memory and notify you that the operation was successful.  Good job.  Your board is now configured with the three buttons.
+
+### Create three input configurations for these buttons
+
+We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input"
+
+![image](https://user-images.githubusercontent.com/86563553/142791635-12410662-158e-4c65-8c59-932cf33ca1e1.png)
+![image](https://user-images.githubusercontent.com/86563553/142791692-0ddb35c3-b96e-4e33-9ad7-b7af2117b9e8.png)
+
