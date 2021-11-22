@@ -49,15 +49,15 @@ On release: `0 (>L:MF_Mag1_L) 1 (>L:MF_Mag1_action)`
 
 **Mag1 R pin**
 
-On press: 
+On press:   `1 (>L:MF_Mag1_R) 1 (>L:MF_Mag1_action)`
 
-On release:
+On release:  `0 (>L:MF_Mag1_R) 1 (>L:MF_Mag1_action)`
 
 **Mag1 S pin**
 
-On press: 
+On press:   `1 (>L:MF_Mag1_S) 1 (>L:MF_Mag1_action)`
 
-On release:
+On release:  nothing
 
 ![image](https://user-images.githubusercontent.com/86563553/142791635-12410662-158e-4c65-8c59-932cf33ca1e1.png)
 ![image](https://user-images.githubusercontent.com/86563553/142791692-0ddb35c3-b96e-4e33-9ad7-b7af2117b9e8.png)
