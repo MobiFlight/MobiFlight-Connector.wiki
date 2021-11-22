@@ -39,7 +39,7 @@ When you have completed creating the three devices, save the board configuration
 
 ### Create three input configurations for these buttons
 
-We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input"
+We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input". Note from the code presented below that all three variables are set to 1 on press and back to 0 on release, i.e. we are only monitoring the state of each of the switch terminals (either on or off).  There is a "Mag1_action" variable that is set to 1 every time, and it is used as a flag to indicate that a change of state has occurred.  Its use will become clearer later on.
 
 **Mag1 L pin**
 
