@@ -21,7 +21,7 @@ A magneto rotates with the airplane engine and generates a high current with low
 
 ### Wiring the Hardware side
 
-With this information, we have prepared the wiring diagram to an Arduino Mega board shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  It can be any digital pin available.  The last two terminals are jumpered together and connected to the Arduino common ground connection. Please make a map of which switch terminal is connected to what pin number in the Arduino.
+With this information, we have prepared the wiring diagram to an Arduino Mega board shown below.  Please note we will make five connections to switch terminals: L (left magneto), R (right magneto), S (start engine), BAT (battery) and GND (ground).  The first three terminals will be connected each to one Arduino digital pin.  We are showing pins 27, 29 and 31, but it really can be any three digital pins available.  The last two terminals are jumpered together and connected to the Arduino common ground connection. Please make a map of which switch terminal is connected to what pin number in the Arduino.
 
 ![image](https://user-images.githubusercontent.com/86563553/142776651-9e7f8bb7-27c8-4e6b-ba8f-25dcd222ea51.png)
 
