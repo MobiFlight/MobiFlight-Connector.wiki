@@ -62,3 +62,9 @@ On release:  nothing
 ![image](https://user-images.githubusercontent.com/86563553/142791635-12410662-158e-4c65-8c59-932cf33ca1e1.png)
 ![image](https://user-images.githubusercontent.com/86563553/142791692-0ddb35c3-b96e-4e33-9ad7-b7af2117b9e8.png)
 
+### Create and Output config for monitoring the action
+
+Code to be pasted
+`(L:MF_Mag1_action) if{ 0 (>L:MF_Mag1_action) 3 (L:MF_Mag1_L) (L:MF_Mag1_R) 2 * + - 0 max 3 min s0 (>K:MAGNETO1_SET) (A:GENERAL ENG STARTER:1, Bool) if{ 0 (>K:SET_STARTER1_HELD) } (L:MF_Mag1_S) if{ 0 (>L:MF_Mag1_S) 3 (>K:MAGNETO1_SET) (A:GENERAL ENG STARTER:1, Bool) ! if{ 1 (>K:SET_STARTER1_HELD) } } }`
+
+
