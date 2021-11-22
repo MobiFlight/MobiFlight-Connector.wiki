@@ -1,6 +1,6 @@
 ### How to Interface a Real Bendix Magneto Switch for the Baron G58
 
-**WORK IN PROGRESS - COME BACK LATER**
+#**WORK IN PROGRESS - COME BACK LATER**
 
 **General Information.** In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not easy because a magneto switch does not operate like a regular circuit switch.  To be clear, there is not a 1:1 relationship between the switch positions and the terminal connections.
 
