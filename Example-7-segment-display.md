@@ -36,7 +36,7 @@
 <li>A connection to GND</li>
 <li>Three control lines<br>
 <ul>
-<li>DATA IN (DIN) - Orange, an arbitrary digital pin on your Arduino</li>
+<li>DATA IN (DIN) - Orange, an arbitrary digital pin on your Arduino. <b>DO NOT USE PIN D13</B> as it is known to cause issues with MAX2719s.</li>
 <li>CHIP SELECT (CS) - Green, an arbitrary digital pin on your Arduino</li>
 <li>CLOCK (CLK) - Grey, an arbitrary digital pin on your Arduino</li>
 </ul>
