@@ -6,7 +6,7 @@
 
 In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not so easy or straight forward because a magneto switch does not operate like a regular circuit switch.  Note that there is no direct relationship between a switch positions and a terminal connector such that we can singularly determine the switch state in the traditional way done in Mobiflight (one pin = one switch state).
 
-Here are some photos a how the magneto switch looks like for a real airplane.
+Here are some photos of how the magneto switch looks like for a real airplane.
 
 ![image](https://user-images.githubusercontent.com/86563553/142775223-9de4553f-5399-4cd6-bac2-b9b1c26b4aa3.png)
 ![bendix magneto switch back](https://user-images.githubusercontent.com/86563553/142776887-bc976895-29c7-46da-8ec1-8fd3275fe97c.jpg)
