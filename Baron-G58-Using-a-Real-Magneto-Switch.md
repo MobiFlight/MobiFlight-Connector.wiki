@@ -25,7 +25,7 @@ With this information, we have prepared the wiring diagram to an Arduino Mega bo
 
 ![image](https://user-images.githubusercontent.com/86563553/142776651-9e7f8bb7-27c8-4e6b-ba8f-25dcd222ea51.png)
 
-The general approach to solve this problem will be to connect the magneto switch three key terminals (L, R, and S) to the Arduino.  With each switch position, the board will be able to read the state of each of the three terminals and the software will calculate from this information the correct switch position and issue the appropriate instructions to the simulator.
+The general approach to solve this problem is to connect the magneto switch three key terminals (L, R, and S) to the Arduino.  With each switch position, the board will be able to read the state of each of the three terminals and the software will calculate from this information the correct switch position and issue the appropriate instructions to the simulator.
 
 ### Create the device configuration for your Mobiflight module
 
