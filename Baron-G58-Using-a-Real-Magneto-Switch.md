@@ -86,4 +86,4 @@ Second action is to calculate the switch position based on the state of the _L a
 
 Third action. The calculated number is used as a parameter to set the simulator ignition switch with the K event MAGNETO1_SET.  The engine starter variable is checked and if on, the starter is turned off.
 
-Special case. If the third _S variable is set to 1, i.e. the switch was moved to the Start position, then the instruction to activate the engine starter is sent by setting the K:SET_STARTER1_HELD to 1.
+Special case. If the third _S variable is set to 1, i.e. the switch was moved to the Start position, then the state of L and R is ignored and the instruction to activate the engine starter is sent by setting the K:SET_STARTER1_HELD to 1 and the switch is placed in the Both position.
