@@ -36,12 +36,13 @@
 <li>A connection to GND</li>
 <li>Three control lines<br>
 <ul>
-<li>DATA IN (DIN) - Orange, an arbitrary digital pin on your Arduino. <b>DO NOT USE PIN D13</B> as it is known to cause issues with MAX2719s.</li>
+<li>DATA IN (DIN) - Orange, an arbitrary digital pin on your Arduino.</li>
 <li>CHIP SELECT (CS) - Green, an arbitrary digital pin on your Arduino</li>
 <li>CLOCK (CLK) - Grey, an arbitrary digital pin on your Arduino</li>
 </ul>
 </li>
 </ul>
+<p> <b>DO NOT USE PIN D13</B> for any of the lines as it is known to cause issues with MAX2719s.</p>
 <p>The labels<strong> DIN</strong>, <strong>CS</strong> and <strong>CLK</strong> will show up later in the configuration dialog of the MobiFlight Connector. The correct assignment of each of these is fundamental for getting things working as expected.</p>
 <p></p>
 </div>
