@@ -1,7 +1,5 @@
 ## How to Interface a Real Bendix Magneto Switch for the Baron G58
 
-## **WORK IN PROGRESS - COME BACK LATER**
-
 ### General Information
 
 In this tutorial we will use a real airplane Bendix magneto switch to operate the ignition of the Beechcraft Baron G58 in MSFS2020 using Mobiflight.  This task is not so easy or straight forward because a magneto switch does not operate like a regular circuit switch.  Note that there is no direct relationship between a switch positions and a terminal connector such that we can singularly determine the switch state in the traditional way done in Mobiflight (one pin = one switch state).
@@ -39,21 +37,21 @@ When you have completed creating the three devices, save the board configuration
 
 ### Create three input configurations for these buttons
 
-We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input". Note from the code presented below that all three variables are set to 1 on press and back to 0 on release, i.e. we are only monitoring the state of each of the switch terminals (either on or off).  There is a "Mag1_action" variable that is set to 1 every time, and it is used as a flag to indicate that a change of state has occurred.  Its use will become clearer later on.
+We will now create three input configurations, one for each of the buttons we created in the previous section.  You can call these configurations: "Mag1 L pin", "Mag1 R pin" and "Mag1 S pin".  Please select the Action type as "MSFS2020-Custom Input". Note from the code presented below that all three variables are set to 1 on press and back to 0 on release, i.e. we are only setting the state of each of the switch terminals (either on or off).  There is also a "Mag1_action" variable that is set to 1 on every action either press or release, and it is used as a flag to indicate that a change of state has occurred.  Its use will become clearer later on.
 
-**Mag1 L pin**
+**Mag1 L pin input configuration**
 
 On press:   `1 (>L:MF_Mag1_L) 1 (>L:MF_Mag1_action)`
 
 On release: `0 (>L:MF_Mag1_L) 1 (>L:MF_Mag1_action)`
 
-**Mag1 R pin**
+**Mag1 R pin input configuration**
 
 On press:   `1 (>L:MF_Mag1_R) 1 (>L:MF_Mag1_action)`
 
 On release:  `0 (>L:MF_Mag1_R) 1 (>L:MF_Mag1_action)`
 
-**Mag1 S pin**
+**Mag1 S pin input configuration**
 
 On press:   `1 (>L:MF_Mag1_S) 1 (>L:MF_Mag1_action)`
 
@@ -82,8 +80,10 @@ Code to be pasted in the Variable field of the output config wizard
 
 The _action variable is used as a flag to indicate that a change of state in the switch terminals has occurred (the switch has moved) and therefore action needs to be taken.  If there is no change of state, all the code is skipped without anything done.  If there is a change of state, the first action is to reset the _action flag back to 0.  
 
-Second action is to calculate the switch position based on the state of the _L and _R variables.  Four possible states numbered from 0 to 3 are calculated, representing the switch positions: "OFF", "L", "R", and "BOTH".  Because the logic of the switch states is inverse to what we normally consider, the scale must be reversed to have zero equal to "off" and so on.  To achieve this, we substract the calculated number from 3.
+Second action is to calculate the switch position based on the state of the _L and _R variables.  Four possible states numbered from 0 to 3 are calculated, representing the switch positions: "OFF", "L", "R", and "BOTH".  Because the logic of the switch states is the inverse to what we would normally consider (remember the switch is connecting to ground the magneto that is to remain off), the scale must be reversed to have zero equal to "off" and so on.  To achieve this, we substract the calculated number from 3.
 
 Third action. The calculated number is used as a parameter to set the simulator ignition switch with the K event MAGNETO1_SET.  The engine starter variable is checked and if on, the starter is turned off.
 
-Special case. If the third _S variable is set to 1, i.e. the switch was moved to the Start position, then the state of L and R is ignored and the instruction to activate the engine starter is sent by setting the K:SET_STARTER1_HELD to 1 and the switch is placed in the Both position.
+Special case for the starter operation. If the third _S variable is set to 1, i.e. the switch was moved to the Start position, then the state of L and R is ignored and the instruction to activate the engine starter is sent by setting the K:SET_STARTER1_HELD to 1 and the switch is placed in the BOTH position.
+
+GOOD LUCK!
