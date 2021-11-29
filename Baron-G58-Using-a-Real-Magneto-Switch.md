@@ -13,7 +13,7 @@ This is the wiring diagram of a Bendix magneto switch from the manufacturer:
 
 ![image](https://user-images.githubusercontent.com/86563553/142777217-9a51b84a-93c9-4832-8950-bc8e8fdfae1b.png)
 
-A magneto rotates with the airplane engine and generates a high current with low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground.  Each switch position has a different combination of terminal connections to ground or to the battery. The following table with terminals versus switch positions present this connection scheme shown below.  We note that the Start position connects the S terminal with the BAT terminal on a different pole.
+A magneto rotates with the airplane engine and generates a high current with low voltage in its primary coil.  This is transferred to the secondary coil where a low current with high voltage is induced and used to provide the required power to the engine spark plugs.  The magneto switch disables the magneto coils by connecting them to ground. The magneto switch has five switch positions: **OFF, LEFT, RIGHT, BOTH, and START**. Each switch position has a different combination of terminal connections to ground or to the battery. The following table with terminals versus switch positions present this connection scheme shown below.  We note that the Start position connects the S terminal with the BAT terminal on a different pole.
 
 ![image](https://user-images.githubusercontent.com/86563553/142782432-b6f4f715-e83e-4bb5-bf1b-afab5e33235a.png)
 
