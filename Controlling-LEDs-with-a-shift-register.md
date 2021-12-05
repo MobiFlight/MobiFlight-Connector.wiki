@@ -30,7 +30,7 @@ Note that you are only mapping the three pins to load data into the 74HC595. The
 
 # Device configuration - brightness
 
-Configure a new device for your Arduino as follows:
+Configure a new device (LED / Output) for your Arduino as follows:
 
 <img width="384" alt="MobiFlight device configuration - brightness" src="https://user-images.githubusercontent.com/9524118/129448864-0c14e663-8bdd-48af-9bb2-85a79ffd8000.png">
 
