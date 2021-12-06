@@ -17,7 +17,9 @@ The MobiFlight project consists of
 * [[MobiFlight Connector]] - a .NET Windows application written in C#, and
 * [[MobiFlight Firmware]] - a sketch - Arduino code - that is uploaded to supported Arduino boards
 
-All sources are available in the MobiFlight Github-Repository. 
+All sources are available in the respective MobiFlight Github-Repositories:
+* https://github.com/MobiFlight/MobiFlight-Connector
+* https://github.com/MobiFlight/MobiFlight-FirmwareSource
 
 ## Let's get started with development
 
@@ -28,59 +30,26 @@ Alright, please take the time and check the following tools and set up your Mobi
 This is what you need to download and install:
 
 * .NET Framework 4.5+
-* Visual Studio Community 2019
-* Visual Studio Code
-* Arduino IDE
-* Git Client
+* Visual Studio Community 2022 - to edit and build the code for the Connector (UI)
+* Visual Studio Code & Platform.io Extension for Visual Studio Code - to edit and build the Firmware (Arduino Sketch)
+* Git Client for Windows - Both Visual Studio and Code come with extensions but it good to have a plain command line client.
 
-### Clone the MobiFlight Connector Repository
+### Fork the MobiFlight Connector Repository
+If you would like to review the UI source code and maybe contribute, go to https://github.com/MobiFlight/MobiFlight-Connector.git and fork the repository so that you can also later provide your Pull Requests (PR)
 
-
-### Configure Arduino IDE
-You need to download the current Arduino IDE at:
-[https://www.arduino.cc/en/Main/Software](https://www.arduino.cc/en/Main/Software)
-
-We have to make sure that your Arduino IDEs finds the libraries that are in the MobiFlight repository.
-Therefore we create a sym link (actually a junction) of the "libraries" folder into your sketchbook folder.
-Also the Build script for the firmware needs to find your arduino compiler.
-
-Find more information on how to create junctions on Windows 7 or Windows 10 [using the LinkShell Extension](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension.html)
-
-* Create a junction from the External Libraries inside the users sketchbook-folder (see settings) and name it "libraries" - Now all libraries should be found when compiling.
-* Create a junction "arduino" from the Arduion IDE folder (e.g. arduino-1.8.0) inside "FirmwareSource" folder
+### Fork the MobiFlight Firmware Source Repository
+If you would like to review the firmware source code and maybe contribute, go to `https://github.com/MobiFlight/MobiFlight-FirmwareSource.git`and fork the repository so that you can also later provide your Pull Requests (PR)
 
 ### External Libraries
-MobiFlight relies on a couple of publicly available libraries. As long as we don't use submodules or subtree the libraries are fully included in the repository.
+MobiFlight relies on a couple of publicly available libraries. We started to fork them because of the cool performance improvements by @elral
 
 **FirmwareSource/libraries**
+* CmdMessenger - The main communication library between PC and Arduino (https://github.com/MobiFlight/Arduino-CmdMessenger)
+* AccelStepper - The library for the steppers with acceleration (https://github.com/waspinator/AccelStepper)
+* LedControl - The library for controlling the LED modules (https://github.com/MobiFlight/LedControl)
+* LiquidCrystal_i2c - The library to control the LCD displays (https://github.com/MobiFlight/LiquidCrystal_I2C)
+* Servo - The library for the servos (Platform.io Library - arduino-libraries/Servo)
 
-* AccelStepper - The library for the steppers with acceleration
-* Button - A library for software debounced buttons
-* CmdMessenger - The main communication library between PC and Arduino (bi-directional)
-* EEPROMEx - The library for writing and reading the configuration to and from the EEPROM section
-* LedControl - The library for controlling the LED modules
-* MF_Modules - Mainly wrapper classes around the original libraries
-* RotaryEncoderAcelleration - The rotary encoder library
-* TicksPerSecond - To measure time, needed for the energy saving mode
-
-### MobiFlight Libraries
-
-**FirmwareSource/libraries/MFModules**
-
-### MobiFlight Main Sketch
-
-* FirmwareSource/mobiflight.ino - for the MEGA2560
-
-### Building the firmware
-Use the build script at /Build/build-firmware.bat and pass in three parameters
-
-1. The solution directory, the base folder where the Mobiflight project resides in, e.g. D:\MobiFlight
-2. The version, a string in format X_Y_Z, e.g. 1_7_1 for version 1.7.1 
-
-```
-D:\MobiFlight\Build > build-firmware.bat D:\MobiFlight 1_7_1
-```
-
-This will build the MobiFlight firmware for all supported platforms.
+Check the https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/main/platformio.ini for the latest list of dependencies.
 
 See [[How to develop a new output device]]
