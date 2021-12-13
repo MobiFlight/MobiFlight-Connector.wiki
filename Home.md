@@ -49,7 +49,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
 * [MSFS2020 Hubhop online events and variables database](https://hubhop.mobiflight.com/#/)
-* [MSFS2020 Hubhop Tools - Potentiometer RPN generator](https://hubhop.mobiflight.com/#/tools)
+* [MSFS2020 Hubhop Tools - Potentiometer RPN code generator](https://hubhop.mobiflight.com/#/tools)
 
 ### X-Plane
 * [[X-Plane How To]]
