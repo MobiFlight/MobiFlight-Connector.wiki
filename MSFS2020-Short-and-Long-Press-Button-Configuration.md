@@ -26,8 +26,6 @@ This code is executed when the button is released, indicating the end of the sho
 
 ### More Complex Setup for Event Repetition - One Input and One Output config
 
-**WORK IN PROGRESS - COME BACK LATER**
-
 This section expands the simpler form to be able to call an event repeatedly, as long as the button is held pressed.  To achieve this, we will need to use an output configuration in addition to the input configuration used before.  
 
 **Input Config**
