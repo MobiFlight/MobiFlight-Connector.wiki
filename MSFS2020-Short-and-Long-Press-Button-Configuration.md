@@ -24,9 +24,19 @@ For the button ON RELEASE event:
 
 This code is executed when the button is released, indicating the end of the short or long press event. We first check the time elapsed to see if it is less than the time limit stored in "L:myTshort". The short press code is executed only if the button has been pressed for less than 0.25 seconds. Since myTshort has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press. So, the code executes the short press command.  Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
 
-### More Complex setup for Event Repetition - One Input and One Output config
+### More Complex Setup for Event Repetition - One Input and One Output config
 
 **WORK IN PROGRESS**
+
+This section expands the simpler form to be able to call an event repeatedly, as long as the button is held pressed.  To achieve this, we will need to use an output configuration in addition to the input configuration used before.  
+
+**Input Config**
+
+The On Press event is virtually identical to the above example, except we will include one additional control variable to flag to the output config that the event has started, so that proper actions are taken in the output config.
+
+For the On Press:
+
+`1 (>L:myBtn) (E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
 
 Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
 
