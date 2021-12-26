@@ -60,16 +60,4 @@ The first part of this code checks that myBtn is 1 (button is pressed) and the c
 
 The second part of this code is the actual long press event. First the myTlong is increased by 0.5 seconds and stored in myTlong. This is the time limit for the next repetition long press event. In this example we use 0.5 seconds as the repetition time. You can adjust it to whatever suits your application. Do not use values lower than 0.2 seconds (5 repetitions per second) so that the repetition time is comfortably larger than the simulator cycle time. To keep this example simple, the long press event is just increasing a variable by 1, as many times as the event is repeated, while the button is held down. The event shown only increases a variable, but any event can also be executed: setting Lvars, H: or K: events.
 
-In case that the long press event is meant to be run only once (no repetitions while button is pressed) then the output config is not necessary. You can simply add an "els{" clause to the code in the ON RELEASE event.
-
-Example of the input config ON RELEASE code for a once through short and long press:
-
-(E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }
-
-els{ (L:myLongPress) ++ (>L:myLongPress) }
-
-0 (>L:myBtn) 0 (>L:myTshort) 0 (>L:myTlong) 0 (>L:myLongPress)
-
-The code is almost the same as the one presented in the input config above. The only difference is the addition of the els clause that only runs if the time limit for the short press is exceeded. To check that the code works, set up output config to read all the variables used: myBtn, myTshort, myTlong, myShortPress and myLongPress.
-
 Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane. The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press. On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open.
