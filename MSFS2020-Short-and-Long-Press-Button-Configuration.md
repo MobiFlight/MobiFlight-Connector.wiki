@@ -10,9 +10,9 @@ We will define code for both the On Press and the On Release events of a button 
 
 For the button ON PRESS event:
 
-`1 (>L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
+`(E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
 
-This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press has started (the button is pressed). Then we read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort. The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event. It is added to the current time to store the time limit for the short press. You can adjust this to your own preference, but 0.25 seems to work fairly well.
+This short code sets a timer when the button is pressed). We read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort. The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event. It is added to the current time to store the time limit for the short press. You can adjust this to your own preference, but 0.25 seems to work fairly well.
 
 For the button ON RELEASE event:
 
@@ -20,7 +20,7 @@ For the button ON RELEASE event:
 
 `els{ 0 (>L:myShortPress) }`
 
-`0 (>L:myBtn) 0 (>L:myTshort)`
+`0 (>L:myTshort)`
 
 This code is executed when the button is released, indicating the end of the short or long press event. We first check the time elapsed to see if it is less than the time limit stored in "L:myTshort". The short press code is executed only if the button has been pressed for less than 0.25 seconds. Since myTshort has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press. So, the code executes the short press command.  Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
 
