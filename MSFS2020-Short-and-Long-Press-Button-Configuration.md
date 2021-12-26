@@ -48,6 +48,4 @@ els{ (L:myLongPress) ++ (>L:myLongPress) }
 
 The code is almost the same as the one presented in the input config above. The only difference is the addition of the els clause that only runs if the time limit for the short press is exceeded. To check that the code works, set up output config to read all the variables used: myBtn, myTshort, myTlong, myShortPress and myLongPress.
 
-Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane. The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press. On a simple button, short press could be used to select from a menu, and the long press to
-
-return. The possibilities are wide open.
+Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane. The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press. On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open.
