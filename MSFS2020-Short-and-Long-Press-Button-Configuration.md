@@ -50,9 +50,9 @@ Note that in comparison to the first example, the On Release is a bit simpler, b
 
 The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the entire time of the long press myBtn will have a value of 1. Create an output config and name it "Long Press". We will put some code in the Variable field.
 
-(L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{
+`(L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{`
 
-(L:myTlong) 0.5 + (>L:myTlong) (L:myLongPress) ++ (>L:myLongPress) } (L:myLongPress)
+`(L:myTlong) 0.5 + (>L:myTlong) (L:myLongPress) ++ (>L:myLongPress) } (L:myLongPress)`
 
 The first part of this code checks that myBtn is 1 (button is pressed) and the current time is greater than myTlong. Remember myTlong contains the time limit of the long press, so any time greater means the button has been held for more than the time limit for the long press. So we have a long press. If true, then we execute the long press code. If false, the button is not pressed, so we do nothing and just skip to the end.
 
