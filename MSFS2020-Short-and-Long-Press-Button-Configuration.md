@@ -32,13 +32,23 @@ This section expands the simpler form to be able to call an event repeatedly, as
 
 **Input Config**
 
-The On Press event is virtually identical to the above example, except we will include one additional control variable to flag to the output config that the event has started, so that proper actions are taken in the output config.
+The On Press event is virtually identical to the above example, except we will include one additional control variable to flag to the output config that the event has started, so that proper actions are taken in the output config.  We also introduce another time variable Lvar used to control the repetition time of the event in the output config.
 
 For the On Press:
 
-`1 (>L:myBtn) (E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
+`1 (>L:myBtn) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
 
-Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
+The Lvar to indicate that the button is pressed is set to 1.  The short press time limit is set in the same manner as before and we initialize one additional Lvar to keep track of the repetition times during the long press.
+
+For the On Release event:
+
+`(E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ++ (>L:myShortPress) }`
+
+`0 (>L:myBtn) 0 (>L:myTshort)`
+
+Note that in comparison to the first example, the On Release is a bit simpler, because all of the long press actions will happen in the output config. Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
+
+**Output Config**
 
 The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the entire time of the long press myBtn will have a value of 1. Create an output config and name it "Long Press". We will put some code in the Variable field.
 
