@@ -19,3 +19,5 @@ We will need to have a
 * Nine buttons for the keypad
 * Working installation of MSFS2020 and Mobiflight
 
+We assume that you know how to wire the 7-segment display module and buttons to your Arduino board.  If not, please pause this tutorial and refer to more basic tutorials already available on how to wire and configure devices with Arduino and Mobiflight.
+
