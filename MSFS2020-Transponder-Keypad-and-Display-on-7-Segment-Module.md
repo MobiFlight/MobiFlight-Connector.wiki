@@ -26,13 +26,14 @@ Next, you need to create nine input configurations for the nine buttons and one 
 
 Let's start with the button for "1".  Name this configuration "ATC Btn 1".  In the input tab select the board and corresponding button, which you have already created.  In the On Press tab, select "MSFS2020-Custom Input" and enter the following code:
 
+KEY 1
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
 
 ![image](https://user-images.githubusercontent.com/86563553/148312824-657b9a11-9023-4a81-842a-dbcff08178b5.png)
 
 Notes on the code: XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. 
 
-All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key. 
+All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key and the corresponding H: event to maintain the sim display in sync with ours. 
 
 Following is the list of code to be entered in the Custom Input box for each subsequent button configuration.  Please proceed to create  the additional button configuration in the same way as the configuration for the "1" Key.
 
@@ -59,12 +60,27 @@ KEY 0
 
 ### The CLR Key
 
+The CLR Key is very important in this setup.  Remember, the keypad remains inactive until the CLR is pressed.  The first press of the CLR key is to delete and reenter the last key pressed.  To enter a new transponder code, the CLR key needs to be pressed twice.  This requires some special treatment in the code in order to detect this second key press.
+
+Create the button configuration in the same way we did for the number buttons.  The code for the CLR key is a bit more complicated
+
 KEY CLR
 `(L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)`
 `l1 0 == if{ (A:TRANSPONDER CODE:1,number) } els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } `
 `els{ 0 (>L:XPNDR_temp) 0 (>L:XPNDR_pos) } `
 `(>H:A320_Neo_ATC_BTN_CLR) `
 `(E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)`
+
+![image](https://user-images.githubusercontent.com/86563553/148314634-8e22dc8a-160d-43c4-94cf-88e3e9a40539.png)
+
+Notes on the CLR key code:
+The first thing we need to check is to see if this is the first or second press of this key. XPNDR_clr is zero when there is no action pending.  Therefore if the value of XPNDR_clear is equal to 0, we have the first press.  To backspace one digit in the code we take either the current Transponder code (if no partial code has been entered yet) or the partial code being entered in XPNDR_temp and do integer division by 10. In effect, this shifts the code one position to the right.  In the first press, the variable XPNDR_pos is decreased by one (to edit the last entered number) and XPNDR_clr is set to 2.  
+
+If the CLR key is pressed again, it will have a value of 2 and the code will set for entering the entire Transponder code.  To that effect, the variables XPNDR_temp and XPNDR_pos are both set to 0
+
+We now call the H: event for the CLR key to maintain the in sim display in sync.
+
+Lastly, we take care of the key timeout.  The simulator has this variable "SIMULATION TIME" which keeps count of the time elapsed since the sim started to run.  The timeout works by reading this variable (now time), adding 7 seconds and storing this in XPNDR_timeout.  This adding of 7 seconds is done each time any key is pressed.  We will see later how the timeout check code uses this information.
 
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDITING (SPACE NO PAD)
 `(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_clr) 0 > if{ (L:XPNDR_temp) } els{ (A:TRANSPONDER CODE:1,enum) }`
