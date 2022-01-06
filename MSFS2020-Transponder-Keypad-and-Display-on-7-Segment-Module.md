@@ -31,7 +31,9 @@ KEY 1
 
 ![image](https://user-images.githubusercontent.com/86563553/148312824-657b9a11-9023-4a81-842a-dbcff08178b5.png)
 
-Notes on the code: XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. 
+Notes on the code: 
+
+XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. 
 
 All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key and the corresponding H: event to maintain the sim display in sync with ours. 
 
@@ -74,6 +76,7 @@ KEY CLR
 ![image](https://user-images.githubusercontent.com/86563553/148314634-8e22dc8a-160d-43c4-94cf-88e3e9a40539.png)
 
 Notes on the CLR key code:
+
 The first thing we need to check is to see if this is the first or second press of this key. XPNDR_clr is zero when there is no action pending.  Therefore if the value of XPNDR_clear is equal to 0, we have the first press.  To backspace one digit in the code we take either the current Transponder code (if no partial code has been entered yet) or the partial code being entered in XPNDR_temp and do integer division by 10. In effect, this shifts the code one position to the right.  In the first press, the variable XPNDR_pos is decreased by one (to edit the last entered number) and XPNDR_clr is set to 2.  
 
 If the CLR key is pressed again, it will have a value of 2 and the code will set for entering the entire Transponder code.  To that effect, the variables XPNDR_temp and XPNDR_pos are both set to 0
