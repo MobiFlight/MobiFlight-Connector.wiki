@@ -24,9 +24,17 @@ Next, you need to create nine input configurations for the nine buttons and one 
 
 ### Button Configuration
 
+Let's start with the button for "1".  Name this configuration "ATC Btn 1".  In the input tab select the board and corresponding button, which you have already created.  In the On Press tab, select "MSFS2020-Custom Input" and enter the following code:
 
-KEY 1
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
+
+![image](https://user-images.githubusercontent.com/86563553/148312824-657b9a11-9023-4a81-842a-dbcff08178b5.png)
+
+Notes on the code: XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. 
+
+All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key. 
+
+Following is the list of code to be entered in the Custom Input box for each subsequent button configuration.  Please proceed to create  the additional button configuration in the same way as the configuration for the "1" Key.
 
 KEY 2
 `(L:XPNDR_clr) 0 > if{ 2 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_2) }`
@@ -48,6 +56,8 @@ KEY 7
 
 KEY 0
 `(L:XPNDR_clr) 0 > if{ 0 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_0) }`
+
+### The CLR Key
 
 KEY CLR
 `(L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)`
