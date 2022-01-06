@@ -77,13 +77,15 @@ KEY CLR
 
 Notes on the CLR key code:
 
-The first thing we need to check is to see if this is the first or second press of this key. XPNDR_clr is zero when there is no action pending.  Therefore if the value of XPNDR_clear is equal to 0, we have the first press.  To backspace one digit in the code we take either the current Transponder code (if no partial code has been entered yet) or the partial code being entered in XPNDR_temp and do integer division by 10. In effect, this shifts the code one position to the right.  In the first press, the variable XPNDR_pos is decreased by one (to edit the last entered number) and XPNDR_clr is set to 2.  
+The first thing we need to check is to see if this is the first or second press of this key. XPNDR_clr is zero when there is no action pending.  Therefore if the value of XPNDR_clear is equal to 0 or 1, we have the first press.  To backspace one digit in the code we take either the current Transponder code (if no partial code has been entered yet) or the partial code being entered in XPNDR_temp and do integer division by 10. In effect, this shifts the code one position to the right.  In the first press, the variable XPNDR_pos is decreased by one (to edit the last entered number) and XPNDR_clr is set to 2.  
 
 If the CLR key is pressed again, it will have a value of 2 and the code will set for entering the entire Transponder code.  To that effect, the variables XPNDR_temp and XPNDR_pos are both set to 0
 
 We now call the H: event for the CLR key to maintain the in sim display in sync.
 
 Lastly, we take care of the key timeout.  The simulator has this variable "SIMULATION TIME" which keeps count of the time elapsed since the sim started to run.  The timeout works by reading this variable (now time), adding 7 seconds and storing this in XPNDR_timeout.  This adding of 7 seconds is done each time any key is pressed.  We will see later how the timeout check code uses this information.
+
+### Output Config - Numeric Key Press Handler
 
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDITING (SPACE NO PAD)
 `(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_clr) 0 > if{ (L:XPNDR_temp) } els{ (A:TRANSPONDER CODE:1,enum) }`
