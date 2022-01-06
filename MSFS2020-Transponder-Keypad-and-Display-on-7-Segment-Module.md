@@ -2,24 +2,28 @@
 
 ## **WORK IN PROGRESS - PLEASE COME BACK LATER**
 
-In this tutorial we will configure Mobiflight to mimic the operation of the ATC (Transponder) panel keypad of the FlyByWire A320 mod airplane.  Our focus will be only on mimicking the behavior of the keypad and display, using RPN in both input and output configurations.
+In this tutorial we will configure Mobiflight to mimic the operation of the ATC (Transponder) panel keypad of the FlyByWire A320 mod airplane.  Our focus will be only on mimicking the behavior of the keypad and display, using RPN code in both input and output configurations.  We will not cover the other knobs and buttons in the ATC panel.
 
 ### The A320 ATC Panel
 
-The keypad has 9 keys, 8 numeric (numbers 0 to 7) plus a CLR key.  The display shows the four octal digits transponder code.  In normal operation, the numeric keys are disabled and the CLR key is pressed once or twice, depending on the action needed.  Press CLR once to delete and reenter the last number, or press twice to delete the four digits and reenter the entire code.  The led display will show the transponder code in normal operation or each new digit from left to right, when entering a new transponder code.  The CLR key can be pressed at any time during entering a new code to delete the last number entered, or press twice to restart the code entry. This is the behavior we intend to reproduce in our external ATC panel keypad and display.
+The keypad has 9 keys, 8 numeric (numbers 0 to 7) plus a CLR key.  The display shows the four octal digits transponder code.  In normal operation, the numeric keys are disabled and the CLR key is pressed once or twice, depending on the action needed.  Press CLR once to delete and reenter the last number, or press twice to delete the four digits and reenter the entire code.  The led display will show the transponder code in normal operation or each new digit from left to right, when entering a new transponder code.  The CLR key can be pressed at any time during entering a new code to delete the last number entered, or press twice to restart the code entry. If there is a delay of 7 seconds or more at any time during the entry of the code prior to completing the four digits, the unit resets the display back to the previously used code.  This is the behavior we intend to reproduce in our external ATC panel keypad and display.
 
 ![A320 ATC panel](https://user-images.githubusercontent.com/86563553/147895553-b9ab3ab0-b258-4aa1-919e-576ebf875770.jpg)
 
 ### Preparations
 
 We will need to have a 
-
 * Any supported Arduino board (Mega, Pro Micro, Uno, Nano)
-* One MAX7219 eight digit 7-Segment LED display module,  and 
+* One MAX7219 eight digit 7-Segment LED display module (we will only use four digits), 
 * Nine buttons for the keypad
 * Working installation of MSFS2020 and Mobiflight
 
-We assume that you know how to wire the 7-segment display module and buttons to your Arduino board.  If not, please pause this tutorial and refer to more basic tutorials already available on how to wire and configure devices with Arduino and Mobiflight.
+We assume that you know how to wire the 7-segment display module and buttons to your Arduino board.  If not, please pause this tutorial and refer to more basic tutorials already available on how to wire and configure devices with Arduino and Mobiflight.  Please take note of the pin numbers used by the LED module display and the nine buttons.  Once the hardware is wired to the arduino, please create the corresponding devices in your Mobiflight board configuration. Again, we assume that adding device configurations to your Mobiflight board is known by you.  Be sure to upload the board configuration once you have completed the device configurations.  Also save this configuration to a mfmc file.
+
+Next, you need to create nine input configurations for the nine buttons and one output configuration for the LED display module.
+
+### Button Configuration
+
 
 KEY 1
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
