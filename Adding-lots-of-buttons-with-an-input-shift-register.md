@@ -19,7 +19,7 @@ For a more detailed tutorial on how to make the connections see this blog post f
 
 Configure a new device for your Arduino in MobiFlight as follows:
 
-<img width="868" alt="Input shifter wiring diagram" src="https://user-images.githubusercontent.com/9524118/148668061-d9fcbfcc-ac15-42c2-93da-bf9a595c4e00.png">
+<img width="428" alt="Input shifter device configuration" src="https://user-images.githubusercontent.com/9524118/148668076-76a88b6c-abe1-47b8-9db6-7d7cdbc5907b.png">
 
 If you choose to use pins other than 2, 3 and 4 here is how you should map the dropdowns in MobiFlight to the pins on the 74HC165:
 
