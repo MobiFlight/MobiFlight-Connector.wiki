@@ -1,15 +1,15 @@
-As you continue to build panels you may encounter situations where you have more buttons for input than there are pins available on your Arduino. The solution is to use an input shift register like the [74HCT165](https://www.ti.com/product/SN74HC165). These allow you to read input from eight buttons while only using three pins on the Arduino. By daisy chaining 74HCT165s you can add up to 32 buttons while still only using three Arduino pins.
+As you continue to build panels you may encounter situations where you have more buttons for input than there are pins available on your Arduino. The solution is to use an input shift register like the [74HC165](https://www.ti.com/product/SN74HC165). These allow you to read input from eight buttons while only using three pins on the Arduino. By daisy chaining 74HC165s you can add up to 32 buttons while still only using three Arduino pins.
 
 # What you'll need
 
-1. A 74HCT165 chip
+1. A 74HC165 chip
 2. Eight buttons
 3. Eight 10kΩ resistors
 4. A 0.1uF capacitor
 
 # Making the connections
 
-Connect the 74HCT165 to your Arduino and the buttons as follows:
+Connect the 74HC165 to your Arduino and the buttons as follows:
 
 <img width="956" alt="Wiring diagram" src="https://user-images.githubusercontent.com/9524118/148669275-4060eda1-6189-468c-9f5b-0d1842f1880f.png">
 
@@ -19,9 +19,9 @@ Configure a new device for your Arduino in MobiFlight as follows:
 
 <img width="428" alt="Input shifter device configuration" src="https://user-images.githubusercontent.com/9524118/148668076-76a88b6c-abe1-47b8-9db6-7d7cdbc5907b.png">
 
-If you choose to use pins other than 2, 3 and 4 here is how you should map the dropdowns in MobiFlight to the pins on the 74HCT165:
+If you choose to use pins other than 2, 3 and 4 here is how you should map the dropdowns in MobiFlight to the pins on the 74HC165:
 
-MobiFlight Setting | 74HCT165 input | 74HCT165 pin
+MobiFlight Setting | 74HC165 input | 74HC165 pin
 ---- | ---- | ----
 Latch | SH/~LD | 1 
 Clock | CLK | 2
@@ -33,9 +33,9 @@ For each input you want to connect to a button configure the input as follows:
 
 <img width="406" alt="Input shifter pin selection" src="https://user-images.githubusercontent.com/9524118/148667914-fdb4e856-796a-4e49-b2e8-fed6544bd4a4.png">
 
-The dropdown next to the device name selects which pin on the 74HCT165 is mapped to the input configuration. The mapping is as follows, assuming the chip is wired as illustrated earlier in this tutorial:
+The dropdown next to the device name selects which pin on the 74HC165 is mapped to the input configuration. The mapping is as follows, assuming the chip is wired as illustrated earlier in this tutorial:
 
-MobiFlight Pin | 74HCT165 input | 74HCT165 pin
+MobiFlight Pin | 74HC165 input | 74HC165 pin
 --- | --- | ---
 0 | A | 11
 1 | B | 12
@@ -48,7 +48,7 @@ MobiFlight Pin | 74HCT165 input | 74HCT165 pin
 
 # Connecting multiple chips in series
 
-MobiFlight supports up to four 74HCT165 chips connected in parallel. When wiring the chips, it is important to wire them so the right most chip in the series is the one connected to the Arduino's data input line. The clock and latch pins are shared across all chips.
+MobiFlight supports up to four 74HC165 chips connected in parallel. When wiring the chips, it is important to wire them so the right most chip in the series is the one connected to the Arduino's data input line. The clock and latch pins are shared across all chips.
 
 <img width="954" alt="Chained input shifters" src="https://user-images.githubusercontent.com/9524118/148668026-f78060b7-bad8-4dd8-b655-0b5956b1d041.png">
 
