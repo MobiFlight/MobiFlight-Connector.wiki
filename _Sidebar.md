@@ -19,7 +19,7 @@
 * [[Examples Input Switch]]
 * [[Example 7 segment display]]
 * [[Example Servo motor]]
-* [[Controlling LEDs with a shift register]]
+* [[Controlling LEDs with an output shift register]]
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
