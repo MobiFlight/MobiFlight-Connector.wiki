@@ -55,3 +55,5 @@ MobiFlight supports up to four 74HC165 chips connected in parallel. When wiring 
 <img width="954" alt="Chained input shifters" src="https://user-images.githubusercontent.com/9524118/148668026-f78060b7-bad8-4dd8-b655-0b5956b1d041.png">
 
 (Buttons and pull-down resistors omitted for clarity)
+
+After wiring the chips in series change the module configuration for the input to specify the number of chips connected in series. The resulting pin numbers in the input configuration dialog are 0-7 for the rightmost chip, 8-15 for the second from the right chip, etc.
