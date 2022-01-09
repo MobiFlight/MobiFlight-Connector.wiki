@@ -15,6 +15,8 @@ Connect the 74HC165 to your Arduino and the buttons as follows:
 
 <img width="956" alt="Wiring diagram" src="https://user-images.githubusercontent.com/9524118/148669275-4060eda1-6189-468c-9f5b-0d1842f1880f.png">
 
+While the wiring diagram shows an 8-position DIP switch you can use 8 individual tactile buttons instead.
+
 # Device configuration - input shift register
 
 Configure a new device for your Arduino in MobiFlight as follows:
