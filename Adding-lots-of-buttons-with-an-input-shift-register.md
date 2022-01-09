@@ -1,3 +1,5 @@
+# *** THIS IS A DRAFT AND HAS NOT BEEN VERIFIED ***
+
 As you continue to build panels you may encounter situations where you have more buttons for input than there are pins available on your Arduino. The solution is to use an input shift register like the [74HC165](https://www.ti.com/product/SN74HC165). These allow you to read input from eight buttons while only using three pins on the Arduino. By daisy chaining 74HC165s you can add up to 32 buttons while still only using three Arduino pins.
 
 # What you'll need
