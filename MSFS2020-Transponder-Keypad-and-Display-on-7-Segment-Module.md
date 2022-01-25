@@ -27,6 +27,7 @@ Next, you need to create nine input configurations for the nine buttons and one 
 Let's start with the button for "1".  Name this configuration "ATC Btn 1".  In the input tab select the board and corresponding button, which you have already created.  In the On Press tab, select "MSFS2020-Custom Input" and enter the following code:
 
 KEY 1
+
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
 
 ![image](https://user-images.githubusercontent.com/86563553/148312824-657b9a11-9023-4a81-842a-dbcff08178b5.png)
@@ -74,6 +75,7 @@ The CLR Key is very important in this setup.  Remember, the keypad remains inact
 Create the button configuration in the same way we did for the number buttons.  The code for the CLR key is a bit more complicated
 
 KEY CLR
+
 `(L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)`
 `l1 0 == if{ (A:TRANSPONDER CODE:1,number) } els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } `
 `els{ 0 (>L:XPNDR_temp) 0 (>L:XPNDR_pos) } `
@@ -95,6 +97,7 @@ Lastly, we take care of the key timeout.  The simulator has this variable "SIMUL
 ### Output Config - Numeric Key Press Handler
 
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDITING (SPACE NO PAD)
+
 `(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_clr) 0 > if{ (L:XPNDR_temp) } els{ (A:TRANSPONDER CODE:1,enum) }`
 
 OUTPUT CONFIG 2 - 7 SEGMENT DISPLAYS THE TRANSPONDER CODE (ZERO LEFT PAD)
