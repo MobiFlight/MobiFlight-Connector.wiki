@@ -40,7 +40,7 @@ The variable returns a number between 0 and 100 representing the percent extensi
 
 `if($>0 && $<100,1,0)`
 
-This formula results in a value of 1 or ON state for the LED if the gear is extended between 1 and 99. If the gear is either fully retracted (0) or fully extended (100) this "Red LED 1" will be OFF.  
+This formula results in a value of 1 or ON state for the LED if the gear is extended between 1 and 99. If the gear is either fully retracted (0) or fully extended (100) this "Red LED 1" will be OFF.  The approach used in the video tutorial is a little different, taking advantage (in the video) that any value higher than 0 causes the LED to turn on.  I decided not to use this approach because it works only if you don't use the LED dimming PWM function.  In the configuration presented here, the PWM logic can be added later with minimum modifications.
 
 ![image](https://user-images.githubusercontent.com/86563553/142127515-3e684c5b-a6de-483e-90b8-8f1b727f9c2b.png)
 
@@ -56,5 +56,5 @@ In this case, the fully extended gear indicator LEDs will only turn ON when the 
 
 Press OK to close and be sure to save your Mobiflight configuration by pressing the Save button. 
 
-**CONGRATULATIONS.**  You have completed the configuration of your Landing Gear indicator lights.  Now, please test them in the simulator.  Lower and retract your gears and watch how the lights turn on and off in sync with the action of the simulator.
+**CONGRATULATIONS.**  You have completed the configuration of your Landing Gear indicator lights.  Now, please test them in the simulator.  Extend and retract your gears and watch how the lights turn on and off in sync with the action of the simulator. Enjoy!
 
