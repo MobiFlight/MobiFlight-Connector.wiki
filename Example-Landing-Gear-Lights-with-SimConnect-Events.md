@@ -4,7 +4,7 @@ In this tutorial we will learn how to setup the landing gear indicator lights in
 
 There is a great video tutorial in the Mobiflight Youtube Channel on this topic:  
 
-[Landing Gear Switch and Lights](https://www.youtube.com/watch?v=98sx64YF4h0&ab_channel=MobiFlight)&nbsp;<a href="https://www.youtube.com/watch?v=62EG17zYyzs"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+[Landing Gear Switch and Lights](https://www.youtube.com/watch?v=98sx64YF4h0&ab_channel=MobiFlight)&nbsp;<a href="https://www.youtube.com/watch?v=98sx64YF4h0&ab"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
 Landing gear indicators usually have LEDs to display the status of how the landing gear position is.  One to three (usually red) LEDs indicate when the landing gear is moving up or down and is unsafe to land; and another set of one to three (usually green) LEDs that indicate when the landing gear is fully extended and it is in safe position to land.  When all leds are off, the landing gear is fully retracted.
 
