@@ -4,7 +4,7 @@ In this tutorial we will learn how to setup the landing gear indicator lights in
 
 There is a great video tutorial in Mobiflight Youtube Channel on this same topic:  
 
-[[Landing Gear Switch and Indicator]] &nbsp; <a href="https://www.youtube.com/watch?v=98sx64YF4h0&ab_channel=MobiFlight><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+[Landing Gear Switch and Indicator] &nbsp; <a href="https://www.youtube.com/watch?v=98sx64YF4h0&ab_channel=MobiFlight><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
 <a href="https://www.youtube.com/watch?v=98sx64YF4h0&ab_channel=MobiFlight><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
