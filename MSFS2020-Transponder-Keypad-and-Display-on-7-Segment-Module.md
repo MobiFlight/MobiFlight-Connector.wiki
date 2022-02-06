@@ -100,12 +100,21 @@ OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDIT
 
 `(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_clr) 0 > if{ (L:XPNDR_temp) } els{ (A:TRANSPONDER CODE:1,enum) }`
 
+Notes on the Keypress handler code:
+
+This code will build up the Transponder code four digits as they are entered left to right.  The Lvar XPNDR_act is the flag that indicates whether a key has been pressed or not.  If zero, we do nothing.  If equal to 1, we process the key press.  They value of the key pressed is stored in XPNDR_key.  The Lvar XPNDR_clear is the status of the CLR key, as pressing the CLR key twice is required to initiate any new code entry.
+
+The new transponder code is stored in XPNDR_temp.  The current transponder code position is stored in XPNDR_pos and is incremented as each number is entered.  When the fourth position is entered, the transponder code is first converted to BCO16 format, before calling the K:XPNDR_SET event, which finally sets the code in the simulator.
+
 OUTPUT CONFIG 2 - 7 SEGMENT DISPLAYS THE TRANSPONDER CODE (ZERO LEFT PAD)
 
 OUTPUT CONFIG 2 - 7 SEC TIMEOUT HANDLER
 
 `(L:XPNDR_timeout) 0 != if{ (E:SIMULATION TIME,second) (L:XPNDR_timeout) > if{ 0 s0 (>L:XPNDR_timeout) l0 (>L:XPNDR_temp) l0 (>L:XPNDR_pos) l0 (>L:XPNDR_clr) } }`
 
+Notes on the timeout handler code:
+
+I just check if XPNDR_timeout is zero or not.  If it is equal to zero, no keypress has been done and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero.  This aborts the operation and resets the transponder display.
 
 
 
