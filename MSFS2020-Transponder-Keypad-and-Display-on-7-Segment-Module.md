@@ -96,23 +96,23 @@ Lastly, we take care of the key timeout.  The simulator has the variable "SIMULA
 
 ### Output Config - Numeric Key Press Handler
 
-OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDITING (SPACE NO PAD)
+OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER
 
-`(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_temp)`
+`(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } (L:XPNDR_temp)`
 
 Notes on the Keypress Handler code:
 
+Although this is an output config, we will not display it anywhere.  It will be used as config ref in the actual display config.
+
 This code builds up the Transponder code four digits as they are entered left to right.  The Lvar XPNDR_act is the flag that indicates whether a key has been pressed or not.  If zero, we do nothing.  If equal to 1, we process the key press.  They value of the key pressed is stored in XPNDR_key.  
 
-The Lvar XPNDR_clear is the status of the CLR key, as pressing the CLR key once or twice (value 1 or 2) is required to initiate editing of the last digit or new code entry respectively.  A status value of 2 is immediately set to 1 (normal editing of transponder code) as CLR can be pressed again while editing the code to backspace.  See the CLR key notes for a better explanation of the meaning of the XPNDR_clr values.
+A key was pressed, so the timeout is reset by setting the timeout variable to seven seconds ahead of current time.  If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
 
-The new transponder code is stored in XPNDR_temp.  The code is entered left to right by multiplying the stored code times 10 and adding the newly entered digit.  The current transponder code position is stored in XPNDR_pos and is incremented as each number is entered.  When the fourth position is entered, the XPNDR_temp variable is converted to BCO16 format before calling the K:XPNDR_SET event, which finally sets the code in the simulator.
+The Lvar XPNDR_clear is the status of the CLR key, as pressing the CLR key once or twice (value 1 or 2) is required to initiate editing of the last digit or new code entry, respectively.  A status value of 2 is immediately set to 1 (normal editing of transponder code) as CLR can be pressed again while editing the code to backspace.  See the CLR key notes for a better explanation of the meaning of the XPNDR_clr values.
 
-Lastly, a key was pressed, so the timeout is reset by setting the timeout variable to seven seconds ahead of current time.  If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
+The new transponder code is stored in XPNDR_temp.  The code is entered left to right by multiplying the stored code times 10 and adding the newly entered digit.  The current transponder code position is stored in XPNDR_pos and is incremented as each number is entered.  When the fourth position is entered, the XPNDR_temp variable is converted to BCO16 format before calling the K:XPNDR_SET event, which finally sets the code in the simulator.  All variables are set back to 0 to end the edit mode.
 
-The code returns to MF the current value of the XPNDR_temp Lvar
-
-OUTPUT CONFIG 2 - 7 SEGMENT DISPLAYS THE TRANSPONDER CODE (ZERO LEFT PAD)
+The code returns to Mobiflight the current value of the XPNDR_temp Lvar
 
 OUTPUT CONFIG 2 - 7 SEC TIMEOUT HANDLER
 
@@ -123,3 +123,11 @@ Notes on the timeout handler code:
 It just checks if XPNDR_timeout is zero or not.  If it is equal to zero, no key has been pressed and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero.  This aborts the operation and resets the transponder display to the previous code (which has not been changed).  
 
 If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
+
+OUTPUT CONFIG 3 - 7 SEGMENT DISPLAYS THE SIM TRANSPONDER CODE (ZERO LEFT PAD)
+
+This output config displays in the 7 segment display module the current value transponder code in the simulator.  It is configured with a four digit field with left padding activated with "0" (zero).  This output has a precondition of being active when the XPNDR_clr Lvar is equal to zero, i.e. the unit is not in code editing mode.
+
+![image](https://user-images.githubusercontent.com/86563553/152853039-00b56fc9-1d3d-4e92-8b8f-38735cc55fdc.png)
+
+
