@@ -34,11 +34,11 @@ KEY 1
 
 Notes on the code: 
 
-XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. 
+XPNDR_clr is a user-defined control variable used to flag when the CLR key has been pressed.  The CLR key should be pressed in order to activate entering numbers on the keypad, therefore we first check if this variable is not zero. If false, we do nothing.  If true, we enter a "1" in variable XPNDR_key.  This variable holds the value of the last key pressed to be used later.  We then set the XPNDR_act variable to 1, signalling that a keypad key has been pressed.  To maintain the sim in sync with our key press, we call the A320 H: event for the same key press. If you are not using the FBW A320, then you can delete this H: event from your code and replace with the appropriate event for your airplane.
 
-All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key and the corresponding H: event to maintain the sim display in sync with ours. 
+All 8 keys from 0 to 7 will be treated in the same way.  The only difference in the code for each key press will be the value entered in XPNDR_key and the corresponding H: event to maintain the sim display in sync with ours. Again, if not using the FBW A320, you can delete this H: event from your code and replace with the appropriate event for your airplane. 
 
-Following is the list of code to be entered in the Custom Input box for each subsequent button configuration.  Please proceed to create  the additional button configuration in the same way as the configuration for the "1" Key.
+Following is the list of code to be entered in the Custom Input box for each subsequent button configuration.  Please proceed to create  the additional button configuration in the same way as the configuration for the "1" Key.  
 
 KEY 2 
 
@@ -98,17 +98,19 @@ Lastly, we take care of the key timeout.  The simulator has the variable "SIMULA
 
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER - 7 SEGMENT DISPLAYS THE CODE WHILE EDITING (SPACE NO PAD)
 
-`(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_clr) 0 > if{ (L:XPNDR_temp) } els{ (A:TRANSPONDER CODE:1,enum) }`
+`(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) } (L:XPNDR_temp)`
 
-Notes on the Keypress handler code:
+Notes on the Keypress Handler code:
 
 This code builds up the Transponder code four digits as they are entered left to right.  The Lvar XPNDR_act is the flag that indicates whether a key has been pressed or not.  If zero, we do nothing.  If equal to 1, we process the key press.  They value of the key pressed is stored in XPNDR_key.  
 
-The Lvar XPNDR_clear is the status of the CLR key, as pressing the CLR key twice is required to initiate any new code entry.
+The Lvar XPNDR_clear is the status of the CLR key, as pressing the CLR key once or twice (value 1 or 2) is required to initiate editing of the last digit or new code entry respectively.  A status value of 2 is immediately set to 1 (normal editing of transponder code) as CLR can be pressed again while editing the code to backspace.  See the CLR key notes for a better explanation of the meaning of the XPNDR_clr values.
 
-The new transponder code is stored in XPNDR_temp.  The code is entered left to right by multiplying the stored code times 10 and adding the newly entered digit.  The current transponder code position is stored in XPNDR_pos and is incremented as each number is entered.  When the fourth position is entered, the transponder code is converted to BCO16 format, before calling the K:XPNDR_SET event, which finally sets the code in the simulator.
+The new transponder code is stored in XPNDR_temp.  The code is entered left to right by multiplying the stored code times 10 and adding the newly entered digit.  The current transponder code position is stored in XPNDR_pos and is incremented as each number is entered.  When the fourth position is entered, the XPNDR_temp variable is converted to BCO16 format before calling the K:XPNDR_SET event, which finally sets the code in the simulator.
 
-Lastly, the timeout is reset by setting the timeout variable to seven seconds from current time.  If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
+Lastly, a key was pressed, so the timeout is reset by setting the timeout variable to seven seconds ahead of current time.  If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
+
+The code returns to MF the current value of the XPNDR_temp Lvar
 
 OUTPUT CONFIG 2 - 7 SEGMENT DISPLAYS THE TRANSPONDER CODE (ZERO LEFT PAD)
 
@@ -118,4 +120,6 @@ OUTPUT CONFIG 2 - 7 SEC TIMEOUT HANDLER
 
 Notes on the timeout handler code:
 
-It just checks if XPNDR_timeout is zero or not.  If it is equal to zero, no keypress has been done and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero.  This aborts the operation and resets the transponder display to the previous code (which has not been changed).
+It just checks if XPNDR_timeout is zero or not.  If it is equal to zero, no key has been pressed and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero.  This aborts the operation and resets the transponder display to the previous code (which has not been changed).  
+
+If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
