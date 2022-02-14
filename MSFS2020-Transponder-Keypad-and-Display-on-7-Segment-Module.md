@@ -94,7 +94,9 @@ We now call the H: event for the CLR key to maintain the in sim display in sync 
 
 Lastly, we take care of the key timeout.  The simulator has the variable "SIMULATION TIME" which keeps count of the time elapsed since the sim started to run.  The timeout works by reading this variable (now time), adding 7 seconds and storing this in XPNDR_timeout.  This adding of 7 seconds is done each time any key is pressed.  We will see later how the timeout check code uses this information.
 
-### Output Config - Numeric Key Press Handler
+### OUTPUT CONFIGURATIONS
+
+Most of the action takes place in several output configurations as detailed below.  To avoid code repetition for the key presses there is a Key Press Handler config that builds up the transponder code as it is entered.  There is also a Timeout Handler output config and two code display configurations.
 
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER
 
@@ -130,8 +132,8 @@ This output config displays in the 7 segment display module the current value tr
 
 ![image](https://user-images.githubusercontent.com/86563553/152853039-00b56fc9-1d3d-4e92-8b8f-38735cc55fdc.png)
 
-OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED
+OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED 
 
-This output config displays the transponder code as it is being entered from left to right, with leading zeroes if appropriate.  It has a precondition of XPNDR_clr Lvar is not equal to zero, i.e. the unit is in code editing mode.
+This output config displays the transponder code as it is being entered from left to right, with leading zeroes if appropriate.  It has a precondition of XPNDR_clr Lvar is not equal to zero, i.e. the unit is in code editing mode.  The display field is also four characters long with zero padding.
 
 
