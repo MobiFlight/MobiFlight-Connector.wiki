@@ -35,7 +35,7 @@ The implications can be significant for users that may want to test new events o
 
 ### Custom Input Code Examples
 
-![](https://hubhop.mobiflight.com/img/logo-big.fd572e09.png | width=400)
+<img src="https://hubhop.mobiflight.com/img/logo-big.fd572e09.png" alt="HubHop Logo" width="400" />
 
 An extensive library of Custom Input code examples contributed by the MobiFlight community can be found at the HubHop website here:
 https://hubhop.mobiflight.com/#/
