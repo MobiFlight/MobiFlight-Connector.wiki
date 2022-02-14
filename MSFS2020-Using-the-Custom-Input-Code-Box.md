@@ -32,3 +32,8 @@ The implications can be significant for users that may want to test new events o
 * The code in Custom Input is managed by Mobiflight and sent for execution in MSFS2020, whenever the input device is used.  
 * Neither the simulator, nor the MF WASM module need to have prior knowledge of this code, in order for it to be executed.  
 * This feature can be a time saver, as testing of new code with the Custom Input box DOES NOT require you to restart the simulator, nor use the "touch" command anymore.
+
+### Custom Input Code Examples
+
+An extensive library of Custom Input code examples contributed by the MobiFlight community can be found at the HubHop website here:
+https://hubhop.mobiflight.com/#/
