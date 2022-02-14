@@ -20,9 +20,11 @@ In this input config example, an analog potentiometer is used as input device.  
 ### Limitations
 You cannot use expression syntax in the code field.
 This won't work
+
 `$+1 (>K:HEADING_BUG_SET)`
 
 But you can use RPN to get around this
+
 `$ 1 + (>K:HEADING_BUG_SET)`
 
 ### Benefits of using the Custom Input Code Box
