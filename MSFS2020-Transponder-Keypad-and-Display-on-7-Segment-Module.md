@@ -122,9 +122,9 @@ OUTPUT CONFIG 2 - 7 SEC TIMEOUT HANDLER
 
 Notes on the timeout handler code:
 
-It just checks if XPNDR_timeout is zero or not.  If it is equal to zero, no key has been pressed and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero.  This aborts the operation and resets the transponder display to the previous code (which has not been changed).  
+It just checks if XPNDR_timeout is zero or not.  If it is equal to zero, no key has been pressed and we do nothing.  If not equal to zero, then we check if the current time has exceeded the time stored in XPNDR_timeout.  If the timeout is not exceeded we do nothing.  If the timeout has been exceeded, we reset all the XPNDR variables back to zero. 
 
-If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
+If there is any delay of 7 seconds or more in entering the code, the timeout handler will abort the operation and reset the display to the previous transponder code, which is only changed when the fourth digit is entered.  The 7-second timeout is consistent with the A320 ATC unit in the simulator.
 
 OUTPUT CONFIG 3 - 7 SEGMENT DISPLAYS THE SIM TRANSPONDER CODE (ZERO LEFT PAD)
 
