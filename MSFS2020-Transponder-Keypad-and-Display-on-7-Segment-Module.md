@@ -128,15 +128,19 @@ If there is any delay of 7 seconds or more in entering the code, the timeout han
 
 OUTPUT CONFIG 3 - 7 SEGMENT DISPLAYS THE SIM TRANSPONDER CODE (ZERO LEFT PAD)
 
-This output config displays in the 7 segment display module the current value transponder code in the simulator.  It is configured with a four digit field with left padding activated with "0" (zero).  This output has a precondition of being active when the XPNDR_clr Lvar is equal to zero, i.e. the unit is not in code editing mode.
+This output config displays in the 7 segment display module the current value transponder code in the simulator when in normal operation.  This output has a precondition of being active when the XPNDR_clr Lvar is equal to zero, i.e. the unit is not in code editing mode.
 
 ![image](https://user-images.githubusercontent.com/86563553/152853039-00b56fc9-1d3d-4e92-8b8f-38735cc55fdc.png)
 
-The transponder code is read from the simulator with (A:TRANSPONDER CODE, number).  Additional considerations have been taken to turn off the display when the avionics master switch is off or when there is no power in the main bus.  When these conditions are present, the Transform assigns the special value of 8000 to the output config, which is then detected by the Compare function.
+The transponder code is read from the simulator with (A:TRANSPONDER CODE:1, number).  Additional considerations have been taken to turn off the display when the avionics master switch is off or when there is no power in the main bus.  When these conditions are present, the Transform assigns the special value of 8000 to the output config, which is then detected by the Compare function.  In this configurations, when the IDENT button is pressed, the transponder code display will blink for 18 seconds
 
 ![image](https://user-images.githubusercontent.com/86563553/156903894-d5ea001c-b131-45f0-bb83-8e2423f9035c.png)
 
+The Compare function takes care of blanking the display whenever the special value of 8000 is detected by setting the value to four spaces in single quotes.
+
 ![image](https://user-images.githubusercontent.com/86563553/156903898-4813ec30-636d-4814-96b9-b18e4d4300ca.png)
+
+The display device is set with a four character field with left padding activated with "0" character.
 
 ![image](https://user-images.githubusercontent.com/86563553/156903902-963eccc1-cc5c-4733-bb6c-2703023210e7.png)
 
