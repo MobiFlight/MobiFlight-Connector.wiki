@@ -30,7 +30,7 @@ KEY 1
 
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
 
-![image](https://user-images.githubusercontent.com/86563553/148312824-657b9a11-9023-4a81-842a-dbcff08178b5.png)
+![image](https://user-images.githubusercontent.com/86563553/156930776-c5601a07-3b26-4ff8-b0f7-3138d192d667.png)
 
 Notes on the code: 
 
@@ -82,7 +82,7 @@ KEY CLR
 `(>H:A320_Neo_ATC_BTN_CLR) `
 `(E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)`
 
-![image](https://user-images.githubusercontent.com/86563553/148314634-8e22dc8a-160d-43c4-94cf-88e3e9a40539.png)
+![image](https://user-images.githubusercontent.com/86563553/156930831-9f8de331-f68e-420b-ae3c-33ab2a09f406.png)
 
 Notes on the CLR key code:
 
