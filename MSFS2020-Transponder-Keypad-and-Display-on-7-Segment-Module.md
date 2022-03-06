@@ -134,11 +134,9 @@ OUTPUT CONFIG 3 - 7 SEGMENT DISPLAYS THE SIM TRANSPONDER CODE (ZERO LEFT PAD)
 
 This output config displays in the 7 segment display module the current value transponder code in the simulator when in normal operation.  This output has a precondition of being active when the XPNDR_clr Lvar is equal to zero, i.e. the unit is not in code editing mode.
 
-![image](https://user-images.githubusercontent.com/86563553/156931961-024dc22e-d0ba-441a-b2e4-408f17f992eb.png)
-
 The transponder code is read from the simulator with (A:TRANSPONDER CODE:1, number).  Additional considerations have been taken to turn off the display when the avionics master switch is off or when there is no power in the main bus.  When these conditions are present, the Transform assigns the special value of 8000 to the output config, which is then detected by the Compare function.  In this configurations, when the IDENT button is pressed, the transponder code display will blink for 18 seconds
 
-![image](https://user-images.githubusercontent.com/86563553/156903894-d5ea001c-b131-45f0-bb83-8e2423f9035c.png)
+![image](https://user-images.githubusercontent.com/86563553/156931961-024dc22e-d0ba-441a-b2e4-408f17f992eb.png)
 
 The Compare function takes care of blanking the display whenever the special value of 8000 is detected by setting the value to four spaces in single quotes.
 
