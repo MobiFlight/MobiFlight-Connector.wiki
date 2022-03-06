@@ -4,7 +4,9 @@ In this tutorial we will configure Mobiflight to mimic the operation of the ATC 
 
 ### The A320 ATC Panel
 
-The keypad has 9 keys, 8 numeric (numbers 0 to 7) plus a CLR key.  The display shows the four octal digits transponder code.  In normal operation, the numeric keys are disabled and the CLR key is pressed once or twice, depending on the action needed.  Press CLR once to delete and reenter the last number, or press twice to delete the four digits and reenter the entire code.  The led display will show the transponder code in normal operation or each new digit from left to right, when entering a new transponder code.  The CLR key can be pressed at any time during entering a new code to delete the last number entered, or press twice to restart the code entry. If there is a delay of 7 seconds or more at any time during the entry of the code prior to completing the four digits, the unit resets the display back to the previously used code.  This is the behavior we intend to reproduce in our external ATC panel keypad and display.
+The keypad has 9 keys, 8 numeric (numbers 0 to 7) plus a CLR key.  The display shows the four octal digits transponder code.  In normal operation, the numeric keys are disabled and the CLR key is pressed once or twice, depending on the action needed.  Press CLR once to delete and reenter the last number, or press twice to delete the four digits and reenter the entire code.  The led display will show the transponder code in normal operation or each new digit from left to right, when entering a new transponder code.  The CLR key can be pressed at any time during entering a new code to delete the last number entered, or press twice to restart the code entry. If there is a delay of 7 seconds or more at any time during the entry of the code prior to completing the four digits, the unit resets the display back to the previously used code. When the fourth digit is entered the new code is automatically accepted.
+
+This is the behavior we intend to reproduce in our external ATC panel keypad and display.
 
 ![A320 ATC panel](https://user-images.githubusercontent.com/86563553/147895553-b9ab3ab0-b258-4aa1-919e-576ebf875770.jpg)
 
