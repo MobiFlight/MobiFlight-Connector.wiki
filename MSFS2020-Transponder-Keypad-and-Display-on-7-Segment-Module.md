@@ -132,13 +132,13 @@ This output config displays in the 7 segment display module the current value tr
 
 ![image](https://user-images.githubusercontent.com/86563553/152853039-00b56fc9-1d3d-4e92-8b8f-38735cc55fdc.png)
 
+The transponder code is read from the simulator with (A:TRANSPONDER CODE, number).  Additional considerations have been taken to turn off the display when the avionics master switch is off or when there is no power in the main bus.  When these conditions are present, the Transform assigns the special value of 8000 to the output config, which is then detected by the Compare function.
+
 ![image](https://user-images.githubusercontent.com/86563553/156903894-d5ea001c-b131-45f0-bb83-8e2423f9035c.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/156903898-4813ec30-636d-4814-96b9-b18e4d4300ca.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/156903902-963eccc1-cc5c-4733-bb6c-2703023210e7.png)
-
-![image](https://user-images.githubusercontent.com/86563553/156903905-b1bb9e25-aeaa-49db-834c-2ecc304b0c4f.png)
 
 OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED 
 
