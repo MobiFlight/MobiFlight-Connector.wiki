@@ -30,7 +30,7 @@ KEY 1
 
 `(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
 
-![image](https://user-images.githubusercontent.com/86563553/156930776-c5601a07-3b26-4ff8-b0f7-3138d192d667.png)
+![image](https://user-images.githubusercontent.com/86563553/156931490-681b646d-efc5-4c4b-b26d-2f06516ef46f.png)
 
 Notes on the code: 
 
@@ -82,7 +82,7 @@ KEY CLR
 `(>H:A320_Neo_ATC_BTN_CLR) `
 `(E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)`
 
-![image](https://user-images.githubusercontent.com/86563553/156930831-9f8de331-f68e-420b-ae3c-33ab2a09f406.png)
+![image](https://user-images.githubusercontent.com/86563553/156931643-6cab4a19-2a8d-4039-aa57-a50b750c0be0.png)
 
 Notes on the CLR key code:
 
@@ -102,6 +102,8 @@ OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER
 
 `(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } (L:XPNDR_temp)`
 
+![image](https://user-images.githubusercontent.com/86563553/156931727-9271e748-9666-400b-83e0-01b851e7c844.png)
+
 Notes on the Keypress Handler code:
 
 Although this is an output config, we will not display it anywhere.  It will be used as config ref in the actual display config.
@@ -119,6 +121,8 @@ The code returns to Mobiflight the current value of the XPNDR_temp Lvar
 OUTPUT CONFIG 2 - 7 SEC TIMEOUT HANDLER
 
 `(L:XPNDR_timeout) 0 != if{ (E:SIMULATION TIME,second) (L:XPNDR_timeout) > if{ 0 s0 (>L:XPNDR_timeout) l0 (>L:XPNDR_temp) l0 (>L:XPNDR_pos) l0 (>L:XPNDR_clr) } }`
+
+![image](https://user-images.githubusercontent.com/86563553/156931838-26c13dd8-c3ca-43b8-804e-81a24d2a87d8.png)
 
 Notes on the timeout handler code:
 
