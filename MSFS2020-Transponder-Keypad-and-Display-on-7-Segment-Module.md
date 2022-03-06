@@ -132,6 +132,10 @@ This output config displays in the 7 segment display module the current value tr
 
 ![image](https://user-images.githubusercontent.com/86563553/152853039-00b56fc9-1d3d-4e92-8b8f-38735cc55fdc.png)
 
+OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED 
+
+This output config displays the transponder code as it is being entered from left to right, with leading zeroes if appropriate.  It has a precondition of XPNDR_clr Lvar is not equal to zero, i.e. the unit is in code editing mode.  The display field is also four characters long with zero padding.
+
 ![image](https://user-images.githubusercontent.com/86563553/156903832-a49331a6-17df-4474-b773-bb33182490d3.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/156903837-f30ab44b-7a8c-4342-94f3-97dd0268a9f3.png)
@@ -139,10 +143,5 @@ This output config displays in the 7 segment display module the current value tr
 ![image](https://user-images.githubusercontent.com/86563553/156903839-e8996358-a64d-4333-b27d-7ea789fdda86.png)
 
 ![image](https://user-images.githubusercontent.com/86563553/156903842-3ff4dc9f-f9e6-4cae-b1a8-496711f5775f.png)
-
-
-OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED 
-
-This output config displays the transponder code as it is being entered from left to right, with leading zeroes if appropriate.  It has a precondition of XPNDR_clr Lvar is not equal to zero, i.e. the unit is in code editing mode.  The display field is also four characters long with zero padding.
 
 
