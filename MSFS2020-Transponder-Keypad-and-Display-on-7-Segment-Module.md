@@ -20,7 +20,7 @@ We will need to have a
 
 We assume that you know how to wire the 7-segment display module and buttons to your Arduino board.  If not, please pause this tutorial and refer to more basic tutorials already available on how to wire and configure devices with Arduino and Mobiflight.  Please take note of the pin numbers used by the LED module display and the nine buttons.  Once the hardware is wired to the arduino, please create the corresponding devices in your Mobiflight board configuration. Again, we assume that adding device configurations to your Mobiflight board is known by you.  Be sure to upload the board configuration once you have completed the device configurations.  Also save this configuration to a mfmc file.
 
-Next, you need to create nine input configurations for the nine buttons and one output configuration for the LED display module.  For your convenience, all the code events, both inputs and outputs, shown in this tutorial are available as presets in Mobiflight and Hubhop.  Please search for "ATC Custom" to locate all of them.
+Next, you need to create nine input configurations for the nine buttons and one output configuration for the LED display module.  For your convenience, all of the code events, both inputs and outputs, shown in this tutorial are available as presets in Mobiflight and Hubhop.  Please search for "ATC Custom" to locate all of them.
 
 ![image](https://user-images.githubusercontent.com/86563553/156931089-8f9722df-590a-4e01-95a4-3a8caa89b406.png)
 
