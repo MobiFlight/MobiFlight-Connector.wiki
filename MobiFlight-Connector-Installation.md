@@ -1,8 +1,8 @@
 The installation of MobiFlight is really easy, simply follow the steps outlined here:
 
-## Download Mobiflight
+## Download MobiFlight
 
-You can download Mobiflight for free on the official [MobiFlight Website](https://mobiflight.com/download.html).
+You can download MobiFlightfor free on the official [MobiFlight Website](https://mobiflight.com/download.html).
 The downloaded file is the MobiFlight Installer.
 
 ***
@@ -10,16 +10,16 @@ The downloaded file is the MobiFlight Installer.
 Don't start the Installer in your "Downloads" folder because it might lead to problems later, e.g. Anti-Virus doesn't allow creating files, etc.
 ***
 
-
 ## Installation
+Now that you have downloaded MobiFlight Installer - continue with the following steps for the actual installation
 
 ### Video Tutorial
-Whatch this short [Video Tutorial on](https://www.youtube.com/watch?v=QClMNh4FV58)<a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+Watch this short [Video Tutorial on](https://www.youtube.com/watch?v=QClMNh4FV58)<a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="100px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
 ### Step by Step
-* First, you need to create a folder where you want to install Mobiflight. 
+* First, you need to create a folder where you want to install MobiFlight. 
 * Copy "Mobiflight-Installer.exe" to this folder and start the installer by double-clicking on the icon. MobiFlight does not require admin permissions.
-* Now you have Mobiflight installed like the screenshot below.
+* Now you have MobiFlight installed like the screenshot below.
 
 ![](https://github.com/Mobiflight/MobiFlight-Connector/blob/main/wiki/images/mf-install-1.png?raw=true)
 * Double-Click on "MobiFlight-Connector.exe" and start building your home cockpit.
