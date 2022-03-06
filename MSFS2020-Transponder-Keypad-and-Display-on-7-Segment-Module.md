@@ -1,7 +1,5 @@
 ### How to Mimic the FBW A320 ATC Keypad and Display
 
-## **WORK IN PROGRESS - PLEASE COME BACK LATER**
-
 In this tutorial we will configure Mobiflight to mimic the operation of the ATC (Transponder) panel keypad of the FlyByWire A320 mod airplane.  Our focus will be only on mimicking the behavior of the keypad and display, using RPN code in both input and output configurations.  We will not cover the other knobs and buttons in the ATC panel.
 
 ### The A320 ATC Panel
@@ -148,11 +146,19 @@ OUTPUT CONFIG 4 - 7 SEGMENT DISPLAYS THE CODE BEING EDITED
 
 This output config displays the transponder code as it is being entered from left to right, with leading zeroes if appropriate.  It has a precondition of XPNDR_clr Lvar is not equal to zero, i.e. the unit is in code editing mode.  The display field is also four characters long with zero padding.
 
+No variable is directly read by this output configuration.  The required information is brought in as config references.  The code position being edited is placed in the Transform field, so that the Compare function can use it.  The XPNDR KEY PRESS HANDLER output config is also read.  This configuration, in addition to handling the keypresses, it also returns the value of the code being edited.
+
 ![image](https://user-images.githubusercontent.com/86563553/156903832-a49331a6-17df-4474-b773-bb33182490d3.png)
+
+The Compare function is used to add one, two, or three spaces at the end of the code being entered, depending on the position of the code.  In this way, when the code is less than four characters long, the necessary number of spaces is added to make the width of the string exactly four characters.  The spaces fill the remaining space to the right of the code being entered.  This setup makes the code numbers be entered from left to right.
 
 ![image](https://user-images.githubusercontent.com/86563553/156903837-f30ab44b-7a8c-4342-94f3-97dd0268a9f3.png)
 
+The display device is setup in the same way as the output configuration for normal operation.  That is, a field with four characters width and padded with zeroes on the left.  This left padding with zeroes is what allows leading zeroes in the code to be properly displayed.
+
 ![image](https://user-images.githubusercontent.com/86563553/156903839-e8996358-a64d-4333-b27d-7ea789fdda86.png)
+
+The precondition for this output configuration is set for the XPNDR_clr status variable is not equal to 0, which is the case whenever the code is being entered or edited.
 
 ![image](https://user-images.githubusercontent.com/86563553/156903842-3ff4dc9f-f9e6-4cae-b1a8-496711f5775f.png)
 
