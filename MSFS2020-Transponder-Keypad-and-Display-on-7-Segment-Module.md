@@ -164,4 +164,10 @@ The precondition for this output configuration is set for the XPNDR_clr status v
 
 ![image](https://user-images.githubusercontent.com/86563553/156903842-3ff4dc9f-f9e6-4cae-b1a8-496711f5775f.png)
 
+### CONCLUSION
 
+That's it, you should now have a working display that behaves just like the one in the simulator.  For your convenience, all the code events, both inputs and outputs, shown in this tutorial are available as presets in Mobiflight and Hubhop.  Please search for "ATC Custom" to locate all of them.
+
+![image](https://user-images.githubusercontent.com/86563553/156931089-8f9722df-590a-4e01-95a4-3a8caa89b406.png)
+
+Enjoy!
