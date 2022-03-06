@@ -1,6 +1,15 @@
+The installation of MobiFlight is really easy, simply follow the steps outlined here:
+
 ## Download Mobiflight
 
 You can download Mobiflight for free on the official [MobiFlight Website](https://mobiflight.com/download.html).
+The downloaded file is the MobiFlight Installer.
+
+***
+
+Don't start the Installer in your "Downloads" folder because it might lead to problems later, e.g. Anti-Virus doesn't allow creating files, etc.
+***
+
 
 ## Installation
 
