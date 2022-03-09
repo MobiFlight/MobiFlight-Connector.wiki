@@ -22,7 +22,7 @@ We assume that you know how to wire the 7-segment display module and buttons to 
 
 Next, you need to create nine input configurations for the nine buttons and one output configuration for the LED display module.  For your convenience, all of the code events, both inputs and outputs, shown in this tutorial are available as presets in Mobiflight and Hubhop.  Please search for "ATC Custom" to locate all of them.
 
-![image](https://user-images.githubusercontent.com/86563553/156931089-8f9722df-590a-4e01-95a4-3a8caa89b406.png)
+![image](https://user-images.githubusercontent.com/86563553/157357001-368f1fef-2142-4e56-bc4f-fe2b1c8afa2d.png)
 
 ### Button Configuration
 
