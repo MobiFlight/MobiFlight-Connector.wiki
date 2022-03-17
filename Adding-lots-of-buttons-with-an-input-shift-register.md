@@ -13,7 +13,7 @@ The chip is available anywhere you buy electronics, including [Amazon](https://w
 
 Connect the 74HC165 to your Arduino and the buttons as follows:
 
-<img width="956" alt="Wiring diagram" src="https://user-images.githubusercontent.com/9524118/148669275-4060eda1-6189-468c-9f5b-0d1842f1880f.png">
+<img width="956" alt="Untitled" src="https://user-images.githubusercontent.com/9524118/158711557-d9f76041-65cb-4fae-bbd5-60cbef7a9224.png">
 
 While the wiring diagram shows an 8-position DIP switch you can use 8 individual tactile buttons instead.
 
