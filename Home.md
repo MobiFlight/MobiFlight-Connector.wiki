@@ -23,6 +23,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Sim Variables (for Output)]]
 * [[Input Actions]]
 * [[Merging configuration files]]
+* [[Connecting Mobiflight from a remote PC]]
 ### Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
