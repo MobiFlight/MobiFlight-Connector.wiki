@@ -32,6 +32,10 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 
 3. Because Mobiflight expects to find the simulator running with a process called `FlightSimulator.exe` in the same PC, we need to fool Mobiflight by having such named process running.  To do this, locate the file `hwinfo.exe` copy it and rename the copy `FlightSimulator.exe`
 
+4. Run this FlightSimulator.exe file
+
+5. Start Mobiflight.  You should be able to see the Simconnect indicator with green checkmark.
+
 The Windows Firewall may need to be disabled in both PCs.
 
 For more information see the following links:
