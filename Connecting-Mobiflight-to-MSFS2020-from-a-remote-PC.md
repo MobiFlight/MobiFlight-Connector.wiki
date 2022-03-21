@@ -20,10 +20,13 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 
 2. inside the file add this
 
-   ``[SimConnect]`
+   `[SimConnect]`
+
    `Protocol=Ipv4`
+
    `Port=500`
-   `Address=192.168.1.10``
+
+   `Address=192.168.1.10`
 
    Note the Address is the IP address of the PC running the simulator.  The port number should be open in the Windows Firewall config.
 
