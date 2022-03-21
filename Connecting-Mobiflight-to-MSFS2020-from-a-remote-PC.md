@@ -8,11 +8,11 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 
 1. Edit the file named `Simconnect.xml`.  This file is located in the folder `C:\Users<user_name>\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalCache` if you are running the MS Store version of MSFS2020.  If you are running the Steam version, the file will be located in `C:\Users<user_name>\AppData\Roaming\Microsoft Flight Simulator`
 
-2. In the Simconnect.Comm section, change the `<Scope>` from `local` to `global`
+2. There are three Simconnect.Comm sections in this file. Select the one that says `<Protocol>IPv4</Protocol>` and now change the `<Scope>` from `local` to `global`
 
 ![image](https://user-images.githubusercontent.com/86563553/159312837-3226ba5f-68bb-4329-8e42-c8353cda51d2.png)
 
-3.  Save and restart MSFS2020.
+3.  Save this file and restart MSFS2020.
 
 ### In the PC Running Mobiflight Remotely
 
@@ -20,13 +20,13 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 
 2. inside the file add this
 
-   ``[SimConnect]``
+   ``[SimConnect]`
 
-   ``Protocol=Ipv4``
+   `Protocol=Ipv4`
 
-   ``Port=500``
+   `Port=500`
 
-   ``Address=192.168.1.10``
+   `Address=192.168.1.10``
 
    Note the Address is the IP address of the PC running the simulator.  The port number should be open in the Windows Firewall config.
 
