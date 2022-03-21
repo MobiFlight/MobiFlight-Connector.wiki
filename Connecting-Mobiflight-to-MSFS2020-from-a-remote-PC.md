@@ -10,6 +10,9 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 ### PC Running Mobiflight Remotely
 
 `[SimConnect]`
+
 `Protocol=Ipv4`
+
 `Port=500`
+
 `Address=192.168.1.10`
