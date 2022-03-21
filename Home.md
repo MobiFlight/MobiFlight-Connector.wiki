@@ -14,6 +14,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MobiFlight Connector Files Structure]]
 * [[MobiFlight Connector Uninstall]]&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [[Modules Reset to factory default]]
+* [[Connecting Mobiflight from a remote PC]]
 ### MobiFlight Connector - User Interface
 * [[MobiFlight Connector How does it work]]
 * [[Mobiflight Connector Main Window]]
@@ -23,7 +24,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Sim Variables (for Output)]]
 * [[Input Actions]]
 * [[Merging configuration files]]
-* [[Connecting Mobiflight from a remote PC]]
 ### Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
