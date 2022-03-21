@@ -8,11 +8,14 @@ It is possible to run Mobiflight in a different PC than the one running the MSFS
 
 
 ### PC Running Mobiflight Remotely
+1. Create a file in the mobiflight installation folder and call it `SimConnect.cfg` 
+2. inside the file add this
 
-`[SimConnect]`
+   `[SimConnect]`
 
-`Protocol=Ipv4`
+   `Protocol=Ipv4`
 
-`Port=500`
+   `Port=500`
 
-`Address=192.168.1.10`
+   `Address=192.168.1.10`
+
