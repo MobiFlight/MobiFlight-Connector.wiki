@@ -16,7 +16,8 @@ So here are the detailed instructions for these steps:
    * if you are running the MS Store version of MSFS2020: This file is located in the folder `C:\Users<user_name>\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalCache`. 
    * if you are running the Steam version, the file will be located in `C:\Users<user_name>\AppData\Roaming\Microsoft Flight Simulator`
 1. Edit the file named `Simconnect.xml`
-1. There are three Simconnect.Comm sections in this file. Select the one that says `<Protocol>IPv4</Protocol>` and now change the `<Scope>` from `local` to `global`
+   
+   There are three Simconnect.Comm sections in this file. Select the one that says `<Protocol>IPv4</Protocol>` and now change the `<Scope>` from `local` to `global`
 
    ![image](https://user-images.githubusercontent.com/86563553/159312837-3226ba5f-68bb-4329-8e42-c8353cda51d2.png)
 1.  Save this file and restart MSFS2020.
