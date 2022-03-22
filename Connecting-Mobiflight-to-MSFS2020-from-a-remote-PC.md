@@ -8,7 +8,7 @@ The following steps have to be performed:
 
 So here are the detailed instructions for these steps:
 
-## On the PC Running MSFS2020 
+## On the PC running MSFS2020 
 1. Download MobiFlight and copy the installer to a directory of your choice
 1. Run the installer, MobiFlight will start
 1. Make sure to install the WASM Module when you get prompted, or use the "Extras" menu to do so
@@ -22,7 +22,7 @@ So here are the detailed instructions for these steps:
    ![image](https://user-images.githubusercontent.com/86563553/159312837-3226ba5f-68bb-4329-8e42-c8353cda51d2.png)
 1.  Save this file and restart MSFS2020.
 
-## On the PC Running Mobiflight Remotely
+## On the PC running Mobiflight remotely
 
 1. Create a file in the Mobiflight installation folder and call it `SimConnect.cfg` 
 1. inside the file add this
