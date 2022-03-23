@@ -14,8 +14,13 @@ So here are the detailed instructions for these steps:
 1. Make sure to install the WASM Module when you get prompted, or use the "Extras" menu to do so
 1. Navigate to the folder where `Simconnect.xml` is installed
    * if you are running the MS Store version of MSFS2020: This file is located in the folder 
+
       `C:\Users<user_name>\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalCache`. 
-   * if you are running the Steam version, the file will be located in `C:\Users<user_name>\AppData\Roaming\Microsoft Flight Simulator`
+
+   * if you are running the Steam version, the file will be located in 
+
+      `C:\Users<user_name>\AppData\Roaming\Microsoft Flight Simulator`
+
 1. Edit the file named `Simconnect.xml`
    
    There are three Simconnect.Comm sections in this file. Select the one that says `<Protocol>IPv4</Protocol>` and now change the `<Scope>` from `local` to `global`
