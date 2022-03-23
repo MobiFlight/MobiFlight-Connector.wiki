@@ -10,7 +10,9 @@ We will define code for both the On Press and the On Release events of a button 
 
 For the button ON PRESS event:
 
-`(E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
+```
+(E:SIMULATION TIME,second) 0.25 + (>L:myTshort)`
+```
 
 This short code sets a timer when the button is pressed). We read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort. The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event. It is added to the current time to store the time limit for the short press. You can adjust this to your own preference, but 0.25 seems to work fairly well.
 
@@ -19,7 +21,7 @@ For the button ON RELEASE event:
 ```
 (E:SIMULATION TIME,second) (L:myTshort) < if{ 
    (### Here goes your short press event ###) }
-   els{ 
+els{ 
    (### Here goes your long press event###) }
 0 (>L:myTshort)
 ```
@@ -47,7 +49,8 @@ The Lvar to indicate that the button is pressed is set to 1.  The short press ti
 For the On Release event:
 
 ```
-(E:SIMULATION TIME,second) (L:myTshort) < if{ (### Here goes your short press event ###) } 
+(E:SIMULATION TIME,second) (L:myTshort) < if{ 
+   (### Here goes your short press event ###) } 
 0 (>L:myBtn) 0 (>L:myTshort)
 ```
 
@@ -58,8 +61,9 @@ Note that in comparison to the first example, the On Release is a bit simpler, b
 The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the entire time of the long press myBtn will have a value of 1. Create an output config and name it "Long Press". We will put some code in the Variable field.
 
 ```
-   (L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{ 
-   (L:myTlong) 0.5 + (>L:myTlong) (### Here goes your repeating long press event ###) } 
+(L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{ 
+   (L:myTlong) 0.5 + (>L:myTlong) 
+   (### Here goes your repeating long press event ###) } 
 ```
 
 The first part of this code checks that myBtn is 1 (button is pressed) and the current time is greater than myTlong. Remember myTlong contains the time limit of the long press, so any time greater means the button has been held for more than the time limit for the long press. So we have a long press. If true, then we execute the long press code. If false, the button is not pressed, so we do nothing and just skip to the end.
