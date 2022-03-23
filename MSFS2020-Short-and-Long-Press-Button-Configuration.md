@@ -41,9 +41,9 @@ This section expands the simpler form to be able to call an event repeatedly, as
 The On Press event is virtually identical to the above example, except we will include one additional control variable to flag to the output config that the event has started, so that proper actions are taken in the output config.  We also introduce another time variable Lvar used to control the repetition time of the event in the output config.
 
 For the On Press:
-
-`1 (>L:myBtn) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
-
+```
+1 (>L:myBtn) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)
+```
 The Lvar to indicate that the button is pressed is set to 1.  The short press time limit is set in the same manner as before and we initialize one additional Lvar to keep track of the repetition times during the long press.
 
 For the On Release event:
