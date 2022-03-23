@@ -57,11 +57,11 @@ The long press is handled in an output config because we need to repeatedly chec
 
 ```
    (L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{ 
-   (L:myTlong) 0.5 + (>L:myTlong) (L:myLongPress) ++ (>L:myLongPress) } (L:myLongPress)
+   (L:myTlong) 0.5 + (>L:myTlong) (### Here goes your repeating long press event ###) } 
 ```
 
 The first part of this code checks that myBtn is 1 (button is pressed) and the current time is greater than myTlong. Remember myTlong contains the time limit of the long press, so any time greater means the button has been held for more than the time limit for the long press. So we have a long press. If true, then we execute the long press code. If false, the button is not pressed, so we do nothing and just skip to the end.
 
-The second part of this code is the actual long press event. First the myTlong is increased by 0.5 seconds and stored in myTlong. This is the time limit for the next repetition long press event. In this example we use 0.5 seconds as the repetition time. You can adjust it to whatever suits your application. Do not use values lower than 0.2 seconds (5 repetitions per second) so that the repetition time is comfortably larger than the simulator cycle time. To keep this example simple, the long press event is just increasing a variable by 1, as many times as the event is repeated, while the button is held down. The event shown only increases a variable, but any event can also be executed: setting Lvars, H: or K: events.
+The second part of this code is the actual long press event. First the myTlong is increased by 0.5 seconds and stored in myTlong. This is the time limit for the next repetition long press event. In this example we use 0.5 seconds as the repetition time. You can adjust it to whatever suits your application. Using values lower than 0.2 seconds (5 repetitions per second) is not recommended, so that the repetition time is comfortably larger than the simulator cycle time. The long press event is repeated for as long as the button is held down. The event shown only increases a variable, but any event can also be executed: setting Lvars, H: or K: events.
 
 Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane. The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press. On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open.
