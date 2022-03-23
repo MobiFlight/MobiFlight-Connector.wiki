@@ -1,4 +1,4 @@
-It is possible to run Mobiflight on a different PC than the one running the MSFS2020 simulator.  This can be achieved by establishing a remote IPv4 communication channel between both PCs using Simconnect.
+It is possible to run MobiFlight on a different PC than the one running the MSFS2020 simulator.  This can be achieved by establishing a remote IPv4 communication channel between both PCs using Simconnect.
 
 The following steps have to be performed:
 * Install the WASM module on the PC running MSFS2020
@@ -13,7 +13,8 @@ So here are the detailed instructions for these steps:
 1. Run the installer, MobiFlight will start
 1. Make sure to install the WASM Module when you get prompted, or use the "Extras" menu to do so
 1. Navigate to the folder where `Simconnect.xml` is installed
-   * if you are running the MS Store version of MSFS2020: This file is located in the folder `C:\Users<user_name>\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalCache`. 
+   * if you are running the MS Store version of MSFS2020: This file is located in the folder 
+      `C:\Users<user_name>\AppData\Local\Packages\Microsoft.FlightSimulator_8wekyb3d8bbwe\LocalCache`. 
    * if you are running the Steam version, the file will be located in `C:\Users<user_name>\AppData\Roaming\Microsoft Flight Simulator`
 1. Edit the file named `Simconnect.xml`
    
