@@ -15,6 +15,7 @@ For the button ON PRESS event:
 This short code sets a timer when the button is pressed). We read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort. The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event. It is added to the current time to store the time limit for the short press. You can adjust this to your own preference, but 0.25 seems to work fairly well.
 
 For the button ON RELEASE event:
+
 ` ` `
 (E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ++ (>L:myShortPress) }
 els{ 0 (>L:myShortPress) }
