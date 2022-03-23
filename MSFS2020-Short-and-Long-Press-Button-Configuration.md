@@ -45,7 +45,8 @@ The Lvar to indicate that the button is pressed is set to 1.  The short press ti
 For the On Release event:
 
 ```(E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ++ (>L:myShortPress) }
-0 (>L:myBtn) 0 (>L:myTshort)```
+0 (>L:myBtn) 0 (>L:myTshort)
+```
 
 Note that in comparison to the first example, the On Release is a bit simpler, because all of the long press actions will happen in the output config. Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
 
