@@ -39,11 +39,9 @@ So here are the detailed instructions for these steps:
    Address=192.168.1.10
    ```
    Note the Address is the IP address of the PC running the simulator.  The port number should be open in the Windows Firewall config.
-1. Because Mobiflight detects the simulator by a running process called `flightsimulator.exe` on the same PC, we need to trick MobiFlight by having such named process running.
-   You can rename any .exe-file, in this example we used `hwinfo.exe` (https://www.hwinfo.com/download/), download it, install it and rename `hwinfo.exe` to `flightsimulator.exe`
+1. Because MobiFlight detects the simulator by checking to see if there is a running process called `flightsimulator.exe` on the same PC, we need to trick MobiFlight by having such named process running.  You can rename any .exe-file for this, for this example we used a file called  `hwinfo.exe` (https://www.hwinfo.com/download/), which is a hardware inspector, download it, install it and rename `hwinfo.exe` to `flightsimulator.exe`
 1. Run this flightsimulator.exe file, it will minimize to the tray.
-1. Start Mobiflight.
-   You should be able to see the Simconnect indicator with green checkmark.
+1. Start Mobiflight. You should be able to see the Simconnect indicator with green checkmark.
 
 ## Troubleshooting
 * MobiFlight is not responsive - this indicates that it cannot establish a connection to the MSFS2020 PC. Make sure you used the correct IP and port in the `SimConnect.cfg` and that your PCs can talk to each other on the network (check your firewall settings)
