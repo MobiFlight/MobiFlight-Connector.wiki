@@ -4,7 +4,7 @@ This RPN trick is also included in the RPN Tips and Tricks document. It has been
 
 ### Simple Technique - One Input Config
 
-The simple form can be used whenever you wish to execute two different events just one time.  One will execute if you do a short press, the other will execute if you do a long press.  For this example we will setup the short press to be a button press shorter than 0.25 seconds.  The long press will be 0.25 seconds or longer. To keep things simple, we will have a short press event that just increments a L: variable by one with each short press and a long press event that sets the same variable back to zero.
+The simple form can be used whenever you wish to execute two different events just one time.  One will execute if you do a short press, the other will execute if you do a long press.  For this example we will setup the short press to be a button press shorter than 0.25 seconds.  The long press will be 0.25 seconds or longer. To keep things simple, the code structure is presented with a clear marker for where you should put your event code.
 
 We will define code for both the On Press and the On Release events of a button input config.  Begin by creating a new input config in MF Connector.  Any name can be used, for this example let's name it "Short Long Press". The simple form of this technique uses only this input config.
 
