@@ -1,5 +1,7 @@
 # NOTE: MobiFlight now supports internal variables.
 
+# NOTE2: The file events.user.txt no longer works since MobiFlight 9.3, it has been superceded by the "MSFS 2020 Custom event" functionality that does not require restart of the simulator after events are edited. Just use the RPN code part after the pound character (#) in the custom code field.
+
 You very likely want to use the internal MobiFlight user variables intead of user-defined L-vars for most cases. These user-defined L-vars can however be useful in case you want to pass information between MobiFlight and other software that uses SimConnect.
 
 ### USER DEFINED L VARIABLES
