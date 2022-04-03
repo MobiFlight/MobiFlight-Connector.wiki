@@ -43,7 +43,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Mobiflight Connector BETA version installation]]
 ### MSFS2020
 * [[MSFS2020 Transponder Keypad and Display on 7-Segment Module]]
-* [[MSFS2020 Short and Long Press Button Configuration]]
+* [[MSFS2020 Short, Long and Double Press Button Configuration]]
 * [[MSFS2020 RPN Tips and Tricks]]
 * [[MSFS2020 Using the Custom Input Code Box]]
 * [[MSFS2020 Install WASM module and Event List]]
