@@ -78,5 +78,16 @@ Long and short presses could be used also to simulate the push and pull function
 
 ### Short, Long and Double Press
 
-Still a third type of press is possible with the double press.  Here we will cover how to add this function.  It requires one input (On Press and On Release) configuration, and one output configuration.
+Still a third type of press is possible with the double press: i.e. two quick presses of a button.  Here we will cover how to add this function with RPN.  It requires one input (On Press and On Release) configuration, and one output configuration.
 
+**Input Configuration**
+Create a new input configuration and in the input tab select the button you wish to configure.  
+
+ON PRESS
+Select MSFS2020 Custom Input and enter the following:
+```
+1 (>L:myBtn)
+(L:myClick) 0 == if{ 
+(E:SIMULATION TIME, second) s0 0.4 + (>L:myTshort) 
+1 (>L:myClick) } els{ 2 (>L:myClick) }
+```
