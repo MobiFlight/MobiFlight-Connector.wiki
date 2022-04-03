@@ -94,14 +94,12 @@ Select MSFS2020 Custom Input and enter the following:
 1 (>L:myClick) } els{ 2 (>L:myClick) }
 ```
 
-![image](https://user-images.githubusercontent.com/86563553/161437125-cefb2933-44f7-4dfb-880a-66b63876bb6e.png)
-
 Notes on the On Press code:
 
-The myBtn Lvar is set to 1 to indicate the button is pressed.  This will be used in the output config.
-If myClick is 0, meaning we are at the start of the process, the timer myTshort is set to 0.4 seconds ahead from now.
-myClick is then set to 1 to indicate the first press is complete.
-If myClick was anything other than 0 at the beginning, we set it to 2, meaning this is the second press within the 0.4 second timer.
+1. The myBtn Lvar is set to 1 to indicate the button is pressed.  This will be used in the output config.
+1. If myClick is 0, meaning we are at the start of the process, the timer myTshort is set to 0.4 seconds ahead from now.
+1. myClick is then set to 1 to indicate the first press is complete.
+1. If myClick was anything other than 0 at the beginning, we set it to 2, meaning this is the second press within the 0.4 second timer.
 
 ON RELEASE
 
@@ -119,9 +117,9 @@ The On Release code will process the Long and the Double Press events.
 
 Notes on the On Release code:
 
-myBtn is set to 0, indicating the button is no longer pressed.
-If the 0.4 seconds timer expired and myClick is equal to 1, meaning the first press was pressed long, the Long Press event is executed.
-On the other hand, if myClick is equal to 2, the second press was made within the 0.4 seconds timer, so no timer needs to be checked and the Double Press event is executed.
+1. myBtn is set to 0, indicating the button is no longer pressed.
+1. If the 0.4 seconds timer expired and myClick is equal to 1, meaning the first press was pressed long, the Long Press event is executed.
+1. On the other hand, if myClick is equal to 2, the second press was made within the 0.4 seconds timer, so no timer needs to be checked and the Double Press event is executed.
 
 ### Output Configuration
 
