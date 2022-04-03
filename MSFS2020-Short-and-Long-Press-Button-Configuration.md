@@ -1,3 +1,7 @@
+### Update: Double press has been added to this tutorial
+
+In addition to the Short and Long press configurations, a double (quick short) press has been added.  With this RPN configuration one button can be used to control three functions.  Because the programming is quite different for this case, we will present it as a separate section at the bottom of this document.
+
 ### How to do a Short and Long Press Button Configuration
 
 This RPN trick is also included in the RPN Tips and Tricks document. It has been revised to present the simpler form of this setup first and the more complex form, which utilizes an output config, second.  A very similar technique (simpler form) has been found already being used in the simulator RPN code. Some airplanes have controls with two different functions for a short versus a long press of a button. At the time of this writing, Mobiflight 9.2.0 does not have this function, although it is planned for a future release. Meanwhile, here is a way to hack this functionality. It is not pretty, but it works.  Please note that this code is RPN and is executed on the simulator side, so you can read L:, E: and A: variables, and/or make any calls to H: or K: events, as may be required.
@@ -71,3 +75,8 @@ The first part of this code checks that myBtn is 1 (button is pressed) and the c
 The second part of this code is the actual long press event. First the myTlong is increased by 0.5 seconds and stored in myTlong. This is the time limit for the next repetition long press event. In this example we use 0.5 seconds as the repetition time. You can adjust it to whatever suits your application. Using values lower than 0.2 seconds (5 repetitions per second) is not recommended, so that the repetition time is comfortably larger than the simulator cycle time. The long press event is repeated for as long as the button is held down. Any event can be executed: reading or setting Lvars, calling H: or K: events.
 
 Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane. The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press. On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open.
+
+### Short, Long and Double Press
+
+Still a third type of press is possible with the double press.  Here we will cover how to add this function.  It requires one input (On Press and On Release) configuration, and one output configuration.
+
