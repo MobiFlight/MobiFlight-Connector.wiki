@@ -97,9 +97,9 @@ Select MSFS2020 Custom Input and enter the following:
 Notes on the On Press code:
 
 1. The myBtn Lvar is set to 1 to indicate the button is pressed.  This will be used in the output config.
-1. If myClick is 0, meaning we are at the start of the process, the timer myTshort is set to 0.4 seconds ahead from now.
+1. If myClick is 0, meaning we are at the start of the process, the timer myTshort is set to 0.4 seconds ahead from now.  This time window was increased from the 0.25 seconds used in the previous case for short and long presses.  This works well, but it can be adjusted to your liking.
 1. myClick is then set to 1 to indicate the first press is complete.
-1. If myClick was anything other than 0 at the beginning, we set it to 2, meaning this is the second press within the 0.4 second timer.
+1. If myClick was anything other than 0 at the beginning (actually, it can only be 1 if not 0), we set it to 2, meaning this is the second press within the 0.4 second timer window.
 
 ON RELEASE
 
@@ -120,6 +120,19 @@ Notes on the On Release code:
 1. myBtn is set to 0, indicating the button is no longer pressed.
 1. If the 0.4 seconds timer expired and myClick is equal to 1, meaning the first press was pressed long, the Long Press event is executed.
 1. On the other hand, if myClick is equal to 2, the second press was made within the 0.4 seconds timer, so no timer needs to be checked and the Double Press event is executed.
+1. In both cases the timer and click variables are reset back to 0 to restart the process.
 
 ### Output Configuration
+
+The output configuration is necessary because, in the case of the single press, we have to wait for the 0.4 second timer to expire to determine that there was only one press within the time window. This check cannot be done from an input config that executes only once.
+
+```
+(E:SIMULATION TIME,second) (L:myTshort) > (L:myClick) 1 ==  (L:myBtn) ! and and if{ 
+(### Here goes your Short Press event code ###)
+0 s0 (>L:myTshort) l0 (>L:myClick) } }
+```
+Notes on the Output config code:
+
+1. If the 0.4 second timer has expired AND myClick is equal to 1 (meaning only 1 press) AND myBtn is not pressed (meaning the button is released and it is not a long press), then the Short Press code is executed.
+1. Then all variables are reset to restart the process.
 
