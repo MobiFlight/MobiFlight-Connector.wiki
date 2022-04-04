@@ -124,7 +124,7 @@ Notes on the On Release code:
 
 ### Output Configuration
 
-The output configuration is necessary because, in the case of the single press, we have to wait for the 0.4 second timer to expire to determine that there was only one press within the time window. This check cannot be done from an input config that executes only once.
+Create a new output configuration to run this code with every simulation cycle.  The output configuration is necessary because, in the case of the single press, we have to wait for the 0.4 second timer to expire to determine that there was only one press within the time window. This check cannot be done from an input config that executes only once.
 
 ```
 (E:SIMULATION TIME,second) (L:myTshort) > (L:myClick) 1 ==  (L:myBtn) ! and and if{ 
