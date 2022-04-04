@@ -26,7 +26,7 @@ For the button ON RELEASE event:
 (E:SIMULATION TIME,second) (L:myTshort) < if{ 
    (### Here goes your short press event ###) }
 els{ 
-   (### Here goes your long press event###) }
+   (### Here goes your long press event ###) }
 0 (>L:myTshort)
 ```
 
