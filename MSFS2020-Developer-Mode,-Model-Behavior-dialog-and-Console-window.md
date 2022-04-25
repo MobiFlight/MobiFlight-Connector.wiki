@@ -2,6 +2,8 @@ This section is a very brief discussion of the Developer Mode of MSFS2020 and th
 
 ![image](https://user-images.githubusercontent.com/2587818/125200335-4152e480-e273-11eb-9de7-8e1943cdd75c.png)
 
+![image](https://user-images.githubusercontent.com/86563553/165134791-5473342d-014a-46c5-a88c-e2b497b2ec93.png)
+
 First, the **Console** screen displays all the errors, warnings and messages generated internally by the simulator.  This window allows you to monitor what is being executed by MSFS.  The code sent by the Mobiflight wasm module to the simulator will appear as part of the error messages in the Console.  This can be very helpful in confirming that the instructions are well received by MSFS.  Also, the console will display any error messages related to problems encountered with the code received.
 
 **UPDATE.** As of SU5 the console error messages do not show the mobiflight code to be executed, only actual errors encountered like invalid variables or events.
