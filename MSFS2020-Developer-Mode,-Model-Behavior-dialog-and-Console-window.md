@@ -32,6 +32,8 @@ With SU5, a new class of events was created, the B: type events. These new event
 **New Input Events Tab**
 Also with SU5, the Model Behaviors window was modified to include a new tab called "Input Events".  This new section shows the code for the new B: events.  To see the code, select an event from the menus on the left side of the window and press Open in Control Panel.  This Control Panel within this page that allows the user to place an event here for monitoring its behavior and also trigger events.  There are several tabs on the Control Panel, but you will most likely find the code you need in the "Set" tab.  One of the nicer features of this control panel is that the code can now be selected and copy/pasted.  This is something that is still missing in the main Behaviors Debug tab.
 
+![image](https://user-images.githubusercontent.com/86563553/165138208-55440897-0a87-4aef-b426-f6a7b9fa478d.png)
+
 In many cases, the code presented in the Control Panel is intermixed with O: variables, to which we don't have access.  You will need to analyze the code and pick and choose the relevant parts that send the instructions to the simulator.
 
 **Important:** in order to see the code, you need to deselect the "Minimize data load" checkbox and press the "Reload User Container" button.  This will cause MSFS to reload the airplane files.  After this, the code will be visible in the control panel section by pressing the "Monitor in Control Panel" button.  In most cases, the interesting code is contained in the Set tab.
