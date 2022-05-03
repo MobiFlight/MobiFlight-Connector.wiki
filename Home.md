@@ -56,6 +56,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### X-Plane
 * [[X-Plane How To]]
+* [[XPUIPCOffsets.cfg Notepad++ plugin]]
 ### [[FAQ]]
 ## How to contribute
 If you are a developer check out our [[Developer Guide]]
