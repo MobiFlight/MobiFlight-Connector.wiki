@@ -22,11 +22,9 @@ The **Mouserect** section displays all the mouse interactions that the simulator
 
 Within the Mouserect section there is another subsection called Logger.  The Logger can display the status of any variables and events involved in the component selected.  It is very useful when tracking how variables behave in the simulator.  One mouse click on the in-sim control will immediately show in the Logger, confirming that you have selected the desired configuration.
 
-The Behaviors dialog has another tab called _“Local Variables”_.  There you can find a long list of all the local variables (L-vars) currently being used by MSFS with their respective value.  This can be also useful in tracking how a certain L-var changes in value when doing a particular action in the simulator.  It has a filter that allows us to search for variables containing certain text in their name.  For example, this feature is useful to monitor your own L-vars from the simulator side.
-
 A great new feature introduced in SU6 allows us to display a control in the Behavior Debug window by hovering the mouse over the control in the virtual cockpit.  When the control turns blue, press Ctrl-G in your keyboard.  The selected control will be shown in the Behavior Debug window immediately.
 
-**NEW B: Events**
+**B: Events**
 With SU5, a new class of events was created, the B: type events. These new events are now used to simplify some of the RPN code previously used in MSFS2020.  Unfortunately, we do not yet have access to them for use in Mobiflight, even though the SDK documentation appears to indicate that these B events should be available. Nonetheless, the underlying code used by these B: events can be seen in the "Input Events" tab. 
 
 **New Input Events Tab**
@@ -39,5 +37,8 @@ In many cases, the code presented in the Control Panel is intermixed with O: var
 **Important:** in order to see the code, you need to deselect the "Minimize data load" checkbox and press the "Reload User Container" button.  This will cause MSFS to reload the airplane files.  After this, the code will be visible in the control panel section by pressing the "Monitor in Control Panel" button.  In most cases, the interesting code is contained in the Set tab.
 
 **Local Variables Tab**
-All the local variables or Lvars currently used by MSFS2020 are listed in this tab.  Airplane, airport, land equipment, as well as user defined local variables are shown along with their current value. It is a helpful tool to check what the simulator is doing with the Lvars, what their value ranges are, as well as checking if Mobiflight controls are changing the corresponding variables in the simulator as expected.  The search field can be used to narrow down the list of variables.  A nice new feature of the Local Variables windows is that you can now change the values of the variables directly by just clicking on the variable line and entering a new value.  The sim will respond to this change.
+All the local variables or Lvars currently used by MSFS2020 are listed in this tab.  Airplane, airport, land equipment, as well as user defined local variables are shown along with their current value. It is a helpful tool to check what the simulator is doing with the Lvars, what their value ranges are, as well as checking if Mobiflight controls are changing the corresponding variables in the simulator as expected.  The search field can be used to narrow down the list of variables.  A nice new feature of the Local Variables windows is that you can now change the values of the variables directly by just clicking on the variable line and entering a new value.  The sim will respond to this change.  For example, the search feature is useful to monitor your own L-vars from the simulator side.  You can also click on any variable value and change it.  The sim will react according to the new value, just as if the control had been pressed in the virtual cockpit.
+
+**Certain types of Variables Remain Inaccessible**
+As of SU9, users are able to access A:, E: and L: type variables; H: and K: type of events.  All others, such as O:, I: variables, and most notably B: events remain inaccessible to the users.  
 
