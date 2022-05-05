@@ -9,14 +9,10 @@ MobiFlight provides different options as Input Actions when a user triggers an I
 * Encoder - on RightFast
 * Analog Input - onChange
 
-Every Input Event can have it's own Input Action.
-
-***
-With MobiFlight 9.4 you can now copy an input action from one tab to another
+> With MobiFlight 9.4 you can now copy an input action from one tab to another
 <img src="images/input-action-copy-paste.png" align="center" width="400" />
-***
 
-The following Input Actions are available:
+For these events, the following Input Actions are available:
 
 ## MSFS2020 - Custom Input
 <img src="images/input-action-wasm-input.png" align="center" width="400" />
