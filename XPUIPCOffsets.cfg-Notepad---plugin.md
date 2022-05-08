@@ -2,6 +2,7 @@ This Notepad++ User Defined Language (UDL) provides a high-contrast user interfa
      
 ![XPUIPC_UDL_Screenshot](https://user-images.githubusercontent.com/104312293/167274342-d3dc613d-77b2-4f12-b635-4502582f69a9.png)
 
+[Download XPUIPC.zip](https://github.com/MobiFlight/MobiFlight-Connector/files/8550016/XPUIPC.zip)
 
 ## Installation
 
