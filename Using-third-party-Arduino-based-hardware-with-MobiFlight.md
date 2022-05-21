@@ -78,7 +78,9 @@ Otherwise MobiFlight could block access to the serial port.</p>
 <p>Therefore we need to reload the firmware using the <b>avrdude</b> utility.<br>
 From a command prompt run this command, with -PCOM1 for com port 1 or in this example com port 4 with -PCOM4 at the end of the command line.<p>
 
-`"C:\Program Files (x86)\RealSimGear Firmware Utility\Data\Loader\avrdude" -C “C:\Program Files (x86)\RealSimGear Firmware Utility\Data\Loader\avrdude.conf” -v -pATmega2560 -cwiring -b115200 -D -Uflash:w:"C:\Program Files (x86)\RealSimGear Firmware Utility\Data\RSG Firmware\Binary\RealSimGear-Arduino-3.2.4-GNS530.ino.mega.hex":i -PCOM4`
+```
+"C:\Program Files (x86)\RealSimGear Firmware Utility\Data\Loader\avrdude" -C “C:\Program Files (x86)\RealSimGear Firmware Utility\Data\Loader\avrdude.conf” -v -pATmega2560 -cwiring -b115200 -D -Uflash:w:"C:\Program Files (x86)\RealSimGear Firmware Utility\Data\RSG Firmware\Binary\RealSimGear-Arduino-3.2.4-GNS530.ino.mega.hex":i -PCOM4
+```
 
 <p>The output should be like this.</p>
 
