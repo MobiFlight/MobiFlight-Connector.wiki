@@ -25,6 +25,7 @@
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
 * [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT)
+* [Using Mobiflight to control arduino-based 3rd party panels (RealSimGear GNS530)](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 ## MSFS2020
 * [[MSFS2020 RPN Tips and Tricks]]
 * [[MSFS2020 Using the Custom Input Code Box]]
