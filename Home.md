@@ -41,6 +41,8 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Baron G58 Using a Real Magneto Switch]]
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [[Mobiflight Connector BETA version installation]]
+* [Using third party Arduino based hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
+
 ### MSFS2020
 * [[MSFS2020 Transponder Keypad and Display on 7-Segment Module]]
 * [[MSFS2020 Short, Long and Double Press Button Configuration]]
