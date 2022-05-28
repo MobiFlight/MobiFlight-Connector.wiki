@@ -34,3 +34,6 @@ As I was just playing with this, and figured I'd write a wikipage to share the f
 
 For some reason my shield only lets me run the motor counter-clockwise, which might be a fault in the shield, but in any case, hopefully this information is useful for someone.
 
+![image](https://user-images.githubusercontent.com/2587818/170822093-36bcbdd7-c658-4d36-bbca-b2cef8e46df4.png)
+
+
