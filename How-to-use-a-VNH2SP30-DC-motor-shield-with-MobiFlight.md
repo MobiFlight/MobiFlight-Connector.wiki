@@ -11,18 +11,30 @@ The board has the ability to run DC motors with pretty high currents, and you ca
 So I flashed the Leonardo with Mobiflight and configured the pins that the shield uses. There are two "direction" pins, one speed control pin, and one enable/disable pin for each motor. You can also read the current sense pin as an analog input to get a reading of the relative current being used by the motor. 
 
 #### Motor 1
-* Clockwise input: 7
-* Counter-clockwise input: 8
+
+Configure these as "Led Output" in Mobiflight:
+
+* Clockwise signal: 7
+* Counter-clockwise signal: 8
 * PWM speed control: 5
-* Current sense: A2
 * Enable: A0
 
+Optionally you can configure this as Analog input:
+
+* Current sense: A2
+
 #### Motor 2
+
+Configure these as "Led Output" in Mobiflight:
+
 * Clockwise input: 4
 * Counter-clockwise input: 9
 * PWM speed control: 6
-* Current sense: A3
 * Enable: A1
+
+Optionally you can configure this as Analog input:
+
+* Current sense: A3
 
 ## Mobiflight pin configuration
 
@@ -30,12 +42,17 @@ This was easy, I just added each pin into Mobiflight as "Led Output" (except the
 
 ![image](https://user-images.githubusercontent.com/2587818/170821709-6317c4a7-a7bc-421b-85b3-04e3cc8e3ed6.png)
 
-As I was just playing with this, and figured I'd write a wikipage to share the findings until I forget, I didn't do anything fancy with the simulator yet, I simply just used the Mobiflight Transform field to hardcode values to the pins to make the motor run, and used a potentiometer in my existing sim panel to control the motor speed in the 0-255 range.
+As I was just playing with this, and figured I'd write a wiki page to share the findings until I forget, I didn't do anything fancy with the simulator yet, I simply just used the Mobiflight Transform field to hardcode values to the pins to make the motor run, and used a potentiometer in my existing sim panel to control the motor speed in the 0-255 range.
 
 ![image](https://user-images.githubusercontent.com/2587818/170821888-25d42de8-1ab8-481d-b959-805d62bf36e8.png)
 
-For some reason my shield only lets me run the motor counter-clockwise, which might be a fault in the shield, but in any case, hopefully this information is useful for someone.
+To make a motor run in clockwise direction, set "enable" pin to 1, clockwise pin to 1, counter-clockwise pin to 0, and adjust speed with PWM. To run the motor counter-clockwise, set the CW and CCW pins the other way around.
+
+For some reason my shield only lets me run the motor counter-clockwise, which might be a fault in the shield, but in any case, hopefully this information is useful for someone. I will need to test the other motor output and see what the problem is. In any case, have fun. 
 
 ![image](https://user-images.githubusercontent.com/2587818/170822093-36bcbdd7-c658-4d36-bbca-b2cef8e46df4.png)
 
+## Some ideas
+
+Naturally DC motors turn quite fast, but if you have some geared motors, or some belt wheel reduction for speed, you could think of some way to do a limit switch that sets the enable pin to 0 if tripped, and then connect a potentiometer to the movement, and see if you can build an autothrottle, or even control centering with braking and careful adjustment of direction and force, though it might require a bit faster control loop than what Mobiflight is designed for. Maybe worth a shot anyway.
 
