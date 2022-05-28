@@ -1,4 +1,6 @@
-## This is a "Monster Motor Shield" by Sparkfun that has since been discontinued, but as it was originally open source hardware design, there are clones around, and I got one from Aliexpress to play with some ideas. You can find plenty ones (also with information about low quality clones that do not work or fail, as usual with these kinds of modules). Search for "VNH2SP30 motor shield for arduino". It mounts as a shield on top of an Arduino Leonardo here without wires, which works with Mobiflight as a Pro Micro, they are essentially the same with just a different board form factor.
+## This is a "Monster Motor Shield" by Sparkfun 
+
+The board has since been discontinued by Sparkfun, but as it was originally open source hardware design, there are clones around, and I got one from Aliexpress to play with some ideas. You can find plenty ones (also with information about low quality clones that do not work or fail, as usual with these kinds of modules). Search for "VNH2SP30 motor shield for arduino". It mounts as a shield on top of an Arduino Leonardo here without wires, which works with Mobiflight as a Pro Micro, they are essentially the same with just a different board form factor.
 
 ![image](https://user-images.githubusercontent.com/2587818/170820758-06cd8f25-650d-4813-943d-fa8c9d124a0d.png)
 
