@@ -74,7 +74,7 @@ and you can reference the current value by using the @-Symbol.
 * **Potentiometers** are the typical device that you can connect via an analog input.
 
 ### Input Shift Registers
-Input Shift Registers allow to increase the number of buttons.
+Input Shift Registers allow to increase the number of buttons. Read more information about [how to configure and use an output shift register with MobiFlight](/Adding-lots-of-buttons-with-an-input-shift-register) 
 
 #### Device Settings
 <img src="images/input-type-shift-register.png" width="400" />
@@ -92,7 +92,7 @@ Input Shift Registers allow to increase the number of buttons.
 Input Shift Registers support the the same events like a button.
 
 #### Devices
-* SPI input shift register, e.g. 74HC595
+* SPI input shift register, e.g. 74HC165
 
 ### Input Multiplexer
 Multiplexer allow to increase the number of buttons.
@@ -115,9 +115,113 @@ Input Multiplexer support the the same events like a button.
 * 74HC4067 (16-bit multiplexer)
 
 ## Outputs
-### Simple output such as LEDs
-### 7 segments modules base on MAX7219 chip only
+
+### LED / Output
+The "LED / Output" is a simple one pin output that can be either set to "On" (5V) or "Off" (0V). This allows to drive LEDs or relais, transistors, etc.
+Depending on your Arduino board, some pins support PWM signals. In this case, you can control the PWM signal through values from 0-255.
+
+#### Device Settings
+<img src="images/output-type-output.png" width="400" />
+
+**Pin Settings**
+* Pin - define the pin for the output, if pin supports PWM, then (PWM) will be displayed.
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* LEDs
+* Relais, optocoupler, etc.
+
+### 7 segment modules
+7-Segment modules are used frequently in plane avionics like radios or autopilots. MobiFlight supports MAX7219 drivers. You can daisy-chain MAX7219 chips and compatible modules. Up to 8 modules or chips can be in one chain.
+
+#### Device Settings
+<img src="images/output-type-7-segment.png" width="400" />
+
+**Pin Settings**
+* DIN - the SPI data in pin
+* CS - the SPI chip select pin
+* CLK - the SPI clock pin
+* NUM - defines the number of modules that are daisy chained, this is needed for correct initialization and display.
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* MAX7219 chips
+* MAX7219 LED modules
+
 ### Servos motors
+Servo motors typically have a range of about 180 degrees and can be used for classic gauges and indicators.
+
+#### Device Settings
+<img src="images/output-type-servo.png" width="400" />
+
+**Pin Settings**
+* DIN - the servo's DIN line
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* Common servo motors, e.g. SG90
+
 ### Stepper motors
+Servo motors typically have a range of about 180 degrees and can be used for classic gauges and indicators.
+
+#### Device Settings
+<img src="images/output-type-stepper.png" width="400" />
+
+**Pin Settings**
+* Pin1 - pin 1 for coil 1
+* Pin2 - pin 1 for coil 2
+* Pin3 - pin 2 for coil 1
+* Pin4 - pin 2 for coil 2
+
+The commonly available 28ybj stepper motors and the ULN2003 breakout boards have their pin labled the same way as the MobiFlight UI. Other stepper motors might have different order or labeling.
+
+**Auto Zero Input**
+Stepper motors can be auto-homed by using a switch that closes when the "0"-position of the stepper is reached. This is optional. Remove the tick from the checkbox "None" and select a free pin instead where your switch is connected to.
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* Common stepper motors, e.g. 28ybj
+
 ### LCD displays
-### PWM output (since 8.2.0.5)
+LCD Displays are very flexible and versatile displays that can display many different values at the same time.
+MobiFlight supports LCD Displays that come with a I2C connector. These connectors have to be connected to the I2C pins of your Arduino board. Individual LCDs must have their individual I2C addresses. 
+
+#### Device Settings
+<img src="images/output-type-lcddisplay.png" width="400" />
+
+**Display Settings**
+* Address - the I2C address of your lcd display. The dropdown contains the values that are configurable.
+* Columns - the number of columns (characters) of your LCD display
+* Lines - the number of lines (rows) of your LCD display
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* Common LCD displays with I2C module, e.g. LCD 1602 (2 lines, 16 characters), LCD 2004 (4 lines, 20 characters)
+
+### Output Shift Registers
+Output Shift Registers allow to increase the number of simple outputs. Read more information about [how to configure and use an output shift register with MobiFlight](/Controlling-LEDs-with-an-output-shift-register) 
+
+#### Device Settings
+<img src="images/output-type-shift-register.png" width="400" />
+
+**Pin Settings**
+* Latch
+* Clock
+* Data
+* \# of 8 bit registers
+
+**Name**
+* The name of the device (max 16 characters)
+
+#### Devices
+* SPI output shift register, e.g. 74HC595
