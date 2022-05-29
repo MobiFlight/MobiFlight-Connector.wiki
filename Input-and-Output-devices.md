@@ -74,7 +74,7 @@ and you can reference the current value by using the @-Symbol.
 * **Potentiometers** are the typical device that you can connect via an analog input.
 
 ### Input Shift Registers
-Input Shift Registers allow to increase the number of buttons. Read more information about [how to configure and use an output shift register with MobiFlight](/Adding-lots-of-buttons-with-an-input-shift-register) 
+Input Shift Registers allow to increase the number of buttons. Read more information about [how to configure and use an output shift register with MobiFlight](Adding-lots-of-buttons-with-an-input-shift-register) 
 
 #### Device Settings
 <img src="images/input-type-shift-register.png" width="400" />
@@ -209,7 +209,7 @@ MobiFlight supports LCD Displays that come with a I2C connector. These connector
 * Common LCD displays with I2C module, e.g. LCD 1602 (2 lines, 16 characters), LCD 2004 (4 lines, 20 characters)
 
 ### Output Shift Registers
-Output Shift Registers allow to increase the number of simple outputs. Read more information about [how to configure and use an output shift register with MobiFlight](/Controlling-LEDs-with-an-output-shift-register) 
+Output Shift Registers allow to increase the number of simple outputs. Read more information about [how to configure and use an output shift register with MobiFlight](Controlling-LEDs-with-an-output-shift-register) 
 
 #### Device Settings
 <img src="images/output-type-shift-register.png" width="400" />
