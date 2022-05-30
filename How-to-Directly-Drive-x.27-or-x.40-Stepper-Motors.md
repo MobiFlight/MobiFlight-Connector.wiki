@@ -20,11 +20,13 @@ Under "Output" create a row, and name it what you'd like. Don't forget to check 
 [![Airspeed.png](https://i.postimg.cc/rphtJB4R/Airspeed.png)](https://postimg.cc/xkzCjFt9)
 
 Configure the stepper to whatever you'd like.
+
 [![Configure-it-to-whatever-you-d-like.png](https://i.postimg.cc/MTNfk1dW/Configure-it-to-whatever-you-d-like.png)](https://postimg.cc/ft7RmtGF)
 
 Under display, choose your stepper and insert your sim/stepper value.
 For me I found moving the stepper 729 steps gives 360 degrees of motion.
 The stepper has 315 degrees maximum so I set this as the test value.
+
 [![Arduino-config.png](https://i.postimg.cc/RVc686fB/Arduino-config.png)](https://postimg.cc/gn22L0NS)
 
 
