@@ -3,6 +3,10 @@
 
 <h2>X-Plane Setup</h2>
 
+### Note: The latest beta version of MobiFlight has native support for X-Plane data refs and commands right in MobiFlight connector. 
+
+**XPUIPC still works, since it uses the FSUIPC API that is still used by Prepar3D and FSX for example, so the instructions on this wiki page still work, however, the native dataref/command support is likely much easier to set up and use.** 
+
 <p>MobiFlight was developed to work best with the very popular FSX and later Prepar3D. For both sims there is FSUIPC and this allows us to interface with these simulators and access values of displays or provide input for switches and buttons in the virtual cockpit.</p>
 <p>X-Plane is a different but very exciting platform that has evolved over the last couple of years and really has become a great alternative. Especially since X-Plane 11 and the overhauled User Interface, the great graphics and more and more free as well as professional addons, the sim has never been more popular.</p>
 <p>Fortunately, for X-Plane there is a plugin available that mimics FSUIPC. This is really great because this allows us to use MobiFlight not only for FSX and Prepar3D but also X-Plane.</p>
