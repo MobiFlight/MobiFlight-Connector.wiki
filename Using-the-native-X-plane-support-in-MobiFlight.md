@@ -1,4 +1,4 @@
-The latest beta version of MobiFlight supports native X-Plane datarefs and commands. Or, in case you are reading this page somewhat later since it was written, could be the feature has matured and exists in the stable version too. 
+The latest beta version of MobiFlight supports native X-Plane datarefs and commands. Of course if are reading this page somewhat later since it was written, it could be the feature has matured and exists in the stable version too. In which case you are welcome to edit this paragraph to reflect the reality :-)
 
 Datarefs and commands can be found listed in a text file under the X-Plane 11\Resources\Plugins folder on your computer, or you can use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
 
