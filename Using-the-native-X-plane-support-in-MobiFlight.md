@@ -24,7 +24,7 @@ So we want to adjust the heading bug. We are finding out with Datareftool that t
 
 OnRight looks essentially the same, but uses the "_up" event of course.
 
-The above datarefs are from the excellent freeware "Zibo" mod of the Boeing 737 NG, so they naturally work only for that plane, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
+The above commands are for the excellent freeware "Zibo" mod of the Boeing 737 NG, so they naturally work only for that plane, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
 
 #### Writable Datarefs 
 
