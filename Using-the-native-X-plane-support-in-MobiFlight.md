@@ -22,7 +22,7 @@ So we want to adjust the heading bug. We are finding out with Datareftool that t
 
 ![image](https://user-images.githubusercontent.com/2587818/171997832-ef457ae3-7395-418a-9b62-615875ecb400.png)
 
-We then add the same for OnRight direction, but using the "_up" event of course.
+OnRight looks essentially the same, but uses the "_up" event of course.
 
 The above datarefs are from the excellent freeware "Zibo" mod of the Boeing 737 NG, so they naturally work only for that plane, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
 
