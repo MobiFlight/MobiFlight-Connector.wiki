@@ -1,10 +1,11 @@
 The following libaries are used by MobiFlight:
 
 ## Arduino Cmd Messenger
-[Project](https://github.com/thijse/Arduino-CmdMessenger) | 
+[Project](https://github.com/MobiFlight/Arduino-CmdMessenger) | 
 [License file](https://github.com/MobiFlight/Arduino-CmdMessenger/blob/master/LICENSE.md)
 
 ## SharpDX 
+[Project](https://www.nuget.org/packages/SharpDX/)
 [License file](http://sharpdx.org/License.txt)
 
 Copyright (c) 2010-2015 SharpDX - Alexandre Mutel
@@ -34,7 +35,8 @@ THE SOFTWARE.
 “Uses the FSUIPC Client DLL for .NET by Paul Henty”.
 
 ## NewtonSoft JSON
-[NuGet Package](https://www.nuget.org/packages/Newtonsoft.Json/) | MIT-License
+[NuGet Package](https://www.nuget.org/packages/Newtonsoft.Json/) | 
+[License file]()
 
 ## X-Plane Connector
 [NuGet Package](https://www.nuget.org/packages/XPlaneConnector/1.3.0) |
