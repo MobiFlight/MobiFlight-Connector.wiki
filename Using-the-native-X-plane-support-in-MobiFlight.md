@@ -14,10 +14,24 @@ With X-plane running, click "Run" on MobiFlight and your autopilot heading shoul
 
 ## Write data into X-plane
 
-This can be done in two ways, Commands and by writing a value to a Dataref. I will explain writing to datarefs later, as for some reason that seems to not work for me right now although it should work - but I will revisit the wiki page once I figure out what my problem in this is. In the meanwhile, I'll explain how to use commands instead, for now.
+This can be done in two ways, Commands and by writing a value directly to a Dataref. 
 
-So we want to adjust the heading bug. We are finding out with Datareftool that the commands that react to the heading bug in the cockpit are `laminar/B738/autopilot/heading_dn` and `laminar/B738/autopilot/heading_up` and it changes when I twist the heading knob in the virtual cockpit. So we set those as the Commands for an encoder for onLeft and onRight events, and it works great.
+#### Commands
+
+So we want to adjust the heading bug. We are finding out with Datareftool that the commands that react to the heading bug in the cockpit are `laminar/B738/autopilot/heading_dn` and `laminar/B738/autopilot/heading_up` and it changes when I twist the heading knob in the virtual cockpit. So we set those as the Commands for an encoder for onLeft and onRight events:
 
 ![image](https://user-images.githubusercontent.com/2587818/171997832-ef457ae3-7395-418a-9b62-615875ecb400.png)
 
-These datarefs work for the excellent freeware "Zibo" mod of the Boeing 737 NG, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
+We then add the same for OnRight direction, but using the "_up" event of course.
+
+The above datarefs are from the excellent freeware "Zibo" mod of the Boeing 737 NG, so they naturally work only for that plane, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
+
+#### Writable Datarefs 
+
+Note that you cannot write to all datarefs, some are read-only. You can check this from the X-plane datarefs.txt list, and also from Datareftool that shows you if it can be writen to or not, using the Edit button when you select a dataref.
+
+If it is writable, you can define a value for each position using for example a selector switch, or use an encoder with a suitable if() statement on the transform field, to limit the range of positions to the ones the switch can do. ( if($<4, $+1,4) etc..
+
+This example is also from Zibo 737, from the datarefs text file, and it is writable so we ca do this:
+
+![image](https://user-images.githubusercontent.com/2587818/171999523-a493860e-5abb-4bbc-b61b-01bd50088f14.png)
