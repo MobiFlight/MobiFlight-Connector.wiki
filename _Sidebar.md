@@ -41,3 +41,4 @@
 * [[X-Plane How To]]
 ## [[FAQ]]
 ## [[Developer Guide]]
+## [[Licenses]]
