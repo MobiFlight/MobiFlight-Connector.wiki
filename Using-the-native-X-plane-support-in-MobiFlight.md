@@ -14,7 +14,7 @@ With X-plane running, click "Run" on MobiFlight and your autopilot heading shoul
 
 ## Write data into X-plane
 
-This can be done in two ways, Commands and by writing a value to a Dataref. I will explain writing to datarefs later, as for some reason that seems to not work for me right now although it should work - but I will revisit the wiki page once I figure out what my problem in this is. In the meanwhile, lets covert the Commands.
+This can be done in two ways, Commands and by writing a value to a Dataref. I will explain writing to datarefs later, as for some reason that seems to not work for me right now although it should work - but I will revisit the wiki page once I figure out what my problem in this is. In the meanwhile, I'll explain how to use commands instead, for now.
 
 So we want to adjust the heading bug. We are finding out with Datareftool that the commands that react to the heading bug in the cockpit are `laminar/B738/autopilot/heading_dn` and `laminar/B738/autopilot/heading_up` and it changes when I twist the heading knob in the virtual cockpit. So we set those as the Commands for an encoder for onLeft and onRight events, and it works great.
 
