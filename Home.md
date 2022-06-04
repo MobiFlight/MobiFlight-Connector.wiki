@@ -58,10 +58,11 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 ### Mobiflight Liveries
 * [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
 
-
 ### X-Plane
 * [[X-Plane How To]]
 * [[XPUIPCOffsets.cfg Notepad++ plugin]]
-### [[FAQ]]
-## How to contribute
-If you are a developer check out our [[Developer Guide]]
+
+### Additional information
+* [[FAQ]]
+* If you are a developer check out our [[Developer Guide]]
+* [[Licenses]]

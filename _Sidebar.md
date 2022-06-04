@@ -39,6 +39,7 @@
 * <a href="https://docs.google.com/spreadsheets/d/1jTXlcHaJWx0B7TB63Pmma7bKwpxsxXJO6EJ3ECt7zpc/edit#gid=1409921011">MSFS2020 Events Community File</a>
 ## X-Plane
 * [[X-Plane How To]]
-## [[FAQ]]
-## [[Developer Guide]]
-## [[Licenses]]
+## Additional Information
+* [[FAQ]]
+* [[Developer Guide]]
+* [[Licenses]]
