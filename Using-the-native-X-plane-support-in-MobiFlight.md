@@ -35,3 +35,5 @@ If it is writable, you can define a value for each position using for example a 
 This example is also from Zibo 737, from the datarefs text file, and it is writable so we ca do this:
 
 ![image](https://user-images.githubusercontent.com/2587818/171999523-a493860e-5abb-4bbc-b61b-01bd50088f14.png)
+
+This example uses a rotary encoder to control the bank angle selector switch. Not completely realistic, but works.
