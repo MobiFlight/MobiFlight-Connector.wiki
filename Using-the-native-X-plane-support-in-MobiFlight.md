@@ -1,0 +1,23 @@
+The latest beta version of MobiFlight supports native X-Plane data refs and commands. Or, in case you are reading this page somewhat later since it was written, could be the feature has matured and exists in the stable version too. 
+
+Datarefs and commands can be found listed in a text file under the X-Plane 11\Resources\Plugins folder on your computer, or you can use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
+
+## Read data from X-plane
+
+As an example we wish to show the autopilot selected heading value, and with Datareftool we determined, that `sim/cockpit2/autopilot/heading_dial_deg_mag_pilot` seems to react to the heading knob being turned and is what we are looking for. 
+
+Simply click the "Outputs" tab on Mobiflight and add a new configuration line, lets call it for example "Autopilot Heading". Once you have named it, and clicked the "Active" checkbox, open the configuration dialog by clicking the button on the right side, and select "X-Plane DataRef" as the variable type. Paste the dataref path onto the DataRef field, and click "OK".
+
+![image](https://user-images.githubusercontent.com/2587818/171996982-8f181090-a435-4b2f-b539-5541c27c00b2.png)
+
+With X-plane running, click "Run" on MobiFlight and your autopilot heading should be visible in the "Flight Sim Value" column in the Mobiflight window. You can then configure the "Display" settings on the config item to show the data on a 7-segment display or LCD, like with any flight sim data.
+
+## Write data into X-plane
+
+This can be done in two ways, Commands and by writing a value to a Dataref. I will explain writing to datarefs later, as for some reason that seems to not work for me right now although it should work - but I will revisit the wiki page once I figure out what my problem in this is. In the meanwhile, lets covert the Commands.
+
+So we want to adjust the heading bug. We are finding out with Datareftool that the commands that react to the heading bug in the cockpit are `laminar/B738/autopilot/heading_dn` and `laminar/B738/autopilot/heading_up` and it changes when I twist the heading knob in the virtual cockpit. So we set those as the Commands for an encoder for onLeft and onRight events, and it works great.
+
+![image](https://user-images.githubusercontent.com/2587818/171997832-ef457ae3-7395-418a-9b62-615875ecb400.png)
+
+These datarefs work for the excellent freeware "Zibo" mod of the Boeing 737 NG, but using the Datareftool you can look up pretty much anything from X-Plane, and should be able to make things work for any plane.
