@@ -38,6 +38,7 @@
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
 ## X-Plane
 * [[X-Plane How To]]
+* [[Using the native X plane support in MobiFlight]]
 ## Additional Information
 * [[FAQ]]
 * [[Developer Guide]]
