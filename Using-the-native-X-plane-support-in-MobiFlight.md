@@ -37,3 +37,5 @@ This example is also from Zibo 737, from the datarefs text file, and it is writa
 ![image](https://user-images.githubusercontent.com/2587818/171999523-a493860e-5abb-4bbc-b61b-01bd50088f14.png)
 
 This example uses a rotary encoder to control the bank angle selector switch. Not completely realistic, but works. That particular bank angle selector has 5 positions with values 0,1,2,3 and 4, so the OnRight value has "if($<4, $+1, 4)" so it adds one with every encoder click towards right, until it reaches the maximum 4. Same for clicking left, and decrementing the value until it reaches 0 which is the minimum.
+
+For toggle switches you would first look for a pair of ON/OFF commands, but if you find a writable dataref, you can also write 1 for onPress and 0 for onRelease events of the switch.
