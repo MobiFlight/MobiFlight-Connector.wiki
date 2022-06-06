@@ -116,7 +116,7 @@ On the "Arcaze Modules"-Tab you can configure extension modules that you use on 
   * **Global Intensity** - The globale intensity of the LEDs, only available for Display Driver and LED Driver 3/32
 
 ### MobiFlight Modules - Tab
-![](images/settings/settings-mobiflight.png =600x)
+![](images/settings/settings-mobiflight.png)
 On the "MobiFlight Modules"-Tab you can configure your mobiflight boards. You can:
 * Flash a stock arduino board so that it turns into a MobiFlight boardSee the <a href="en/documentation/firmware.html">firmware update documentation for details</a>
 * You can configure your MobiFlight board by adding or removing devicesSee the <a href="en/tutorials.html">tutorials section for the different device types</a>
@@ -131,7 +131,7 @@ You can open the Config Wizard with the following actions:
 * Use space bar when the focus is set on "..."-Button - e.g. after using the tab-key.
 
 ### "Sim Variable"-Tab
-![](images/config-wizard/config-wizard-sim-variable-animated.gif =600x)
+![](images/config-wizard/config-wizard-sim-variable-animated.gif)
 
 The "Sim Variable"-tab allows you to define how to read or access the data that you would like to use in your configuration. There are several options for reading data:
 
@@ -139,16 +139,16 @@ The "Sim Variable"-tab allows you to define how to read or access the data that 
 Preferred option to access data from the Microsoft Flight Simulator 2022. This connection type uses SimConnect and the MobiFlight WASM 
 module. Make sure you have the WASM module installed correctly.
 
-![](images/config-wizard/config-wizard-sim-variable-simconnectanimated.gif =600x)
+![](images/config-wizard/config-wizard-sim-variable-simconnectanimated.gif)
 
 #### MobiFlight Variable
 You can read the values of your MobiFlight variables.
 
-![](images/config-wizard/config-wizard-sim-variable-mfvar-animated.gif =600x)
+![](images/config-wizard/config-wizard-sim-variable-mfvar-animated.gif)
 
 #### FSUIPC Offset
   
-![](images/config-wizard/config-wizard-sim-variable-fsuipc-animated.gif =600x)
+![](images/config-wizard/config-wizard-sim-variable-fsuipc-animated.gif)
 
 * **Use preset** - You can use predefined Settings that come with the MobiFlight Connector. It is the easiest way to use FSUIPC Offsets. You load a preset by:
   * **Selecting the desired function**from the drop down list, you can type the beginning of an item to reduce the number of items in the list
