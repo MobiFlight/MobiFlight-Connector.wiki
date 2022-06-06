@@ -141,7 +141,7 @@ The "Sim Variable"-tab allows you to define how to read or access the data that 
   ![](images/config-wizard/config-wizard-sim-variable-simconnectanimated.gif =600x)
 
 * **MobiFlight Variable** - You can read the values of your MobiFlight variables.
-  ![](images/config-wizard/config-wizard-sim-variable-mfvar-animated.gif.gif =600x)
+  ![](images/config-wizard/config-wizard-sim-variable-mfvar-animated.gif =600x)
 
 * **FSUIPC Offset**
   
@@ -157,19 +157,15 @@ The "Sim Variable"-tab allows you to define how to read or access the data that 
     
     **Example:** "Lights"-Offset 0x0D0C - hier the various bits represent the states of different lights of an aircraft.An example are the "Landing Lights" which are contained as preset.
   * **BCD mode** - Activates BCD Mode und interprets the value at the offset a little bit different. If you have to enable BCD-Mode or not is mentioned in the FSUIPC-Offset-Documentation. An example for BCD encoded values are Offsets regarding NAV-, COM- und SQUAWK-readings.
-  * **Multiply by** - You can multiply the FSUIPC value by the given value. The FSUIPC documentation indicates if you need this kind of transformation or not. 
-  **Example:** Autopilot Heading - divide value at offset (65536/360)
 
-<em>You can also apply more complex mathematical formulas on the comparison tab.</em>
-
-**Hint**:
-All information that is needed to properly configure a FSUIPC offset can be retrieved from the FSUIPC-SDK-Documentation:
-
-* FSUIPC4 Offsets Status.pdf
-* FSUIPC for Programmers.pdf
-
-Both PDFs are available in the freely available FSUIPC SDK and also normally ship with you FSUIPC installation files, see Peter Dowson's FSUIPC Website <a class=" external" title="http://www.schiratti.com/dowson.html" href="http://www.schiratti.com/dowson.html" rel="external nofollow" target="_blank">http://www.schiratti.com/dowson.html</a> for up-to-date links.
-
+  **Hint**:
+  All information that is needed to properly configure a FSUIPC offset can be retrieved from the FSUIPC-SDK-Documentation:
+  
+  * FSUIPC(4,5,6,7) Offsets Status.pdf
+  * FSUIPC for Programmers.pdf
+  
+  Both PDFs are available in the freely available FSUIPC SDK and also normally ship with you FSUIPC installation files, see Peter Dowson's FSUIPC Website <a class=" external" title="http://www.schiratti.com/dowson.html" href="http://www.schiratti.com/dowson.html" rel="external nofollow" target="_blank">http://www.schiratti.com/dowson.html</a> for up-to-date links.
+  
 ### "Compare"-Tab
 ![](images/config-wizard/config-wizard-compare.gif =600x)
 
@@ -187,7 +183,7 @@ The following possibilites are availabe for the fields "set it to" and "else set
 * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
 
 ### Display-Tab
-<img title="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-display-pin.png" class="internal default" src="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-display-pin.png" alt="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-display-pin.png" height="477" width="350">
+![](images/config-wizard/config-wizard-display.png =600x)
 
 The Display-Tab allows you to define how the current value is displayed. You specify whether a LED is used or a LED 7 Segment Module or any other supported ouput type. Every output device / type has it's own additional settings.
 In the lower part of the tab page you can use the test mode function to verify that your display configuration makes sense. It triggers the same test function as if you run the Test Mode from the Main Window.
@@ -217,7 +213,7 @@ In the lower part of the tab page you can use the test mode function to verify t
 You can define preconditions which have to be fulfilled so that your configuration is evaluated further. With this, more possibilities come up, like z.B. Multi-Radio-Instrumente, that depending on a switch' position show different readings. This allows to display e.g COM1, COM2, NAV1, NAV2 oder ADF on a common display.
 You can define an unlimited number of precondition items and combine them logically with "AND" or "OR".
 
-<img src="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-precondition.png" alt="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-precondition.png" title="https://www.mobiflight.com/tl_files/en/documentation/software/mfconnector-config-wizard-precondition.png" height="477" width="350">
+![](images/config-wizard/config-wizard-precondition-animated.gif =600x)
 
 #### Precondition list
 In the upper part of the tab panel you see a list of currently defined preconditions. By right clicking on the list you access the context menu. There you have access to:
