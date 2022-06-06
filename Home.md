@@ -8,22 +8,22 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 The Github Wiki is a new place where we are starting to collect more up-to-date information as a community effort. So visit this page frequently for new updates.
 
 ### Installation
-* [[MobiFlight Connector Installation]] &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [[Mobiflight Connector BETA version installation]]
-* [[Modules]]
-* [[MobiFlight Connector Files Structure]]
-* [[MobiFlight Connector Uninstall]]&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [[Modules Reset to factory default]]
-* [[Connecting Mobiflight to MSFS2020 from a remote PC]]
+* [MobiFlight Connector Installation](mobiflight-connector/MobiFlight-Connector-Installation.md) &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [Mobiflight Connector BETA version installation](mobiflight-connector/MobiFlight-Connector-Installation.md)
+* [Modules](Modules.md)
+* [MobiFlight Connector Files Structure](mobiflight-connector/MobiFlight-Connector-Files-Structure.md)
+* [MobiFlight Connector Uninstall](mobiflight-connector/MobiFlight-Connector-Uninstall.md)&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [Modules Reset to factory default](mobiflight-connector/MobiFlight-Connector-Uninstall.md)
+* [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC.md)
 ### MobiFlight Connector - User Interface
-* [[MobiFlight Connector How does it work]]
-* [[Mobiflight Connector Main Window]]
-* [[Flash module with MobiFlight firmware]]
-* [[Input and Output devices]]
-* [[Joystick Support]]
-* [[Sim Variables (for Output)]]
-* [[Input Actions]]
-* [[Merging configuration files]]
+* [MobiFlight Connector How does it work](mobiflight-connector/MobiFlight-Connector-How-does-it-work.md)
+* [Mobiflight Connector Main Window](mobiflight-connector/Mobiflight-Connector-Main-Window.md)
+* [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware.md)
+* [Input and Output devices](Input-and-Output-devices.md)
+* [Joystick Support](Joystick-Support.md)
+* [Sim Variables (for Output)](Sim-Variables-(for-Output).md)
+* [Input Actions](Input-Actions.md)
+* [Merging configuration files](Merging-configuration-files.md)
 ### Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
