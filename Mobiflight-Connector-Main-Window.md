@@ -89,7 +89,7 @@ The settings dialog provides access to general and module specific configuration
 You can access the settings dialogue via the main menu "Extras" &gt; "Settings".
 
 ### General Tab
-![](images/settings/settings-general.png =600x)
+![](images/settings/settings-general.png)
 
 The following options can be configured on the general settings tab:
 
@@ -131,7 +131,7 @@ You can open the Config Wizard with the following actions:
 * Use space bar when the focus is set on "..."-Button - e.g. after using the tab-key.
 
 ### "Sim Variable"-Tab
-<img src="images/config-wizard/config-wizard-sim-variable-animated.gif" width="600" />
+![](images/config-wizard/config-wizard-sim-variable-animated.gif)
 
 The "Sim Variable"-tab allows you to define how to read or access the data that you would like to use in your configuration. There are several options for reading data:
 
@@ -170,13 +170,13 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
   Both PDFs are available in the freely available FSUIPC SDK and also normally ship with you FSUIPC installation files, see Peter Dowson's FSUIPC Website <a class=" external" title="http://www.schiratti.com/dowson.html" href="http://www.schiratti.com/dowson.html" rel="external nofollow" target="_blank">http://www.schiratti.com/dowson.html</a> for up-to-date links.
  
 #### X-Plane DataRef
-![](images/config-wizard/config-wizard-sim-variable-xplane-animated.gif =600x)
+![](images/config-wizard/config-wizard-sim-variable-xplane-animated.gif)
 
 * **DatRef** - provide the path to the DataRef
 * **Transform** - like with other sim variabled you can also transform the value using the expression syntax.
  
 ### "Compare"-Tab
-![](images/config-wizard/config-wizard-compare.gif =600x)
+![](images/config-wizard/config-wizard-compare.gif)
 
 The Comparison-Tab allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
@@ -192,7 +192,7 @@ The following possibilites are availabe for the fields "set it to" and "else set
 * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
 
 ### Display-Tab
-![](images/config-wizard/config-wizard-display-animated.gif =600x)
+![](images/config-wizard/config-wizard-display-animated.gif)
 
 The Display-Tab allows you to define how the current value is displayed. You specify whether a LED is used or a LED 7 Segment Module or any other supported ouput type. Every output device and type has their own additional settings.
 
@@ -213,13 +213,13 @@ You can also trigger an Input Action if your current value changes. This can be 
 * Button-type - OnPress is executed when current value is "1", OnRelease is executed when current value is "0"
 * Analog input - is executed on every value change. You can reference the current value by "@" in the value field (see hint below field).
 
-![](images/config-wizard/config-wizard-display-input-action-animated.gif =600x)
+![](images/config-wizard/config-wizard-display-input-action-animated.gif)
 
 ### Precondition-Tab
 You can define preconditions which have to be fulfilled so that your configuration is evaluated further. With this, more possibilities come up, like z.B. Multi-Radio-Instrumente, that depending on a switch' position show different readings. This allows to display e.g COM1, COM2, NAV1, NAV2 oder ADF on a common display.
 You can define an unlimited number of precondition items and combine them logically with "AND" or "OR".
 
-![](images/config-wizard/config-wizard-precondition-animated.gif =600x)
+![](images/config-wizard/config-wizard-precondition-animated.gif)
 
 #### Precondition list
 In the upper part of the tab panel you see a list of currently defined preconditions. By right clicking on the list you access the context menu. There you have access to:
@@ -262,7 +262,7 @@ See this section for further details
 
 ### Input-Tab
 On the Input-Tab you configure the actions that shall happen when using a defined input device.
-![](images/input-config-wizard/input-config-wizard-animated.gif =600x)
+![](images/input-config-wizard/input-config-wizard-animated.gif)
 
 ### Choose Input
 First you select the desired device by choosing the MobiFlight Board (module) and the configured input device** from the respective drop down box.
