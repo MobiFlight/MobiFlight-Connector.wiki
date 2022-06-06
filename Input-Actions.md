@@ -43,6 +43,11 @@ You can store values in MobiFlight variables when a user triggers an input event
 ## FSUIPC - Offset
 <img src="images/input-action-fsuipc-offset.png" align="center" width="400" />
 
+You can set a value of an FSUIPC offset. The options are very similiar to the ones that <a href="en/documentation/software.html#config-wizard-FSUIPC-Tab">are described in the section of the FSUIPC settings for the (Output) Config Wizard</a>.
+The only difference is, that you have the "value"-field where you specify the actual value that shall be written to the FSUIPC offset.
+You can reference the current value of the offset "$" and can use <a href="en/documentation/software.html#Expression-Engine">the expression engine syntax for complex calculations</a>.
+Have a look at the example configuration for default planes that ships with MobiFlight Connector to see how to configure different offsets like for COM and NAV avionics.
+
 ## FSUIPC - EventID
 <img src="images/input-action-fsuipc-event.png" align="center" width="400" />
 
