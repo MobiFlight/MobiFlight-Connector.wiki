@@ -8,15 +8,7 @@ _Version 0.24_
 
      `(A:PLANE ALTITUDE, feet) 100 +`
 
-2. **Do use the file events.user.txt to test your events.**  This file is located in the wasm module folder under the Community folder of MSFS.  It has the same format as events.txt located in the same folder.  A template named "events.user.txt.inactive" is provided in the wasm installation for your convenience.  You can just rename the template by removing the ".inactive" extension from the name to use it.   Your events.user.txt file will remain untouched during any wasm module or events update.
-
-3. **Do keep a backup of your events.user.txt file.**  In testing, many things can go wrong, so it is a good idea to always backup your work to a different location.
-
-4. **DO NOT use events.txt to store your scripts.**  It will work well, but only until the next update.  This file is updated frequently and you will lose any changes made to this file after an update.  
-
-5. **DO NOT put a copy of events.user.txt in the wasm module copy folder located under the Mobiflight application folder.**  The contents of this folder are copied to the Community folder when updating the wasm module and if you have a file named events.user.txt in here, it will overwrite your good events.user.txt file.  Keep a backup of your work somewhere else.
-
-6. **Do note how events are structured.** ALL event statements have an event name, followed by #, followed by the code script. These event names and their code script only exist within the Mobiflight WASM module. When a button is pressed, MF Connector will send the event name to the WASM module. The WASM module then looks for that name in events.txt and sends the code to the simulator. Please note MSFS knows nothing about these event names, it only receives and executes the code that is sent from the WASM module. The code is hopefully the same as what the simulator has for the target function, but it doesn’t necessarily have to be.
+*** EVENTX.TXT USE IS DEPRECATED *** All code can be input directly to the newer Input and Output code boxes in Mobiflight.
 
 7. **Variables and in-sim events (not wasm module events) names are enclosed in parenthesis.**  No space after the opening, nor space before the closing parenthesis.  A variable will have a type (like A:, L:, H:, I:, M:, O:, etc), followed by the variable name, followed by an optional index (:1), followed by a comma, and followed by the optional units (percent, percent over 100, second, feet, mhz, khz, number, enum, bool, etc.).  As an example:
 
