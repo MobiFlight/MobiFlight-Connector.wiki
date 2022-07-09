@@ -32,4 +32,15 @@ Steps to solve:
 
    Note the line containing the `    "^VID_1A86&PID_7523",`
 
+5. Select this line and copy it to the clipboard with Ctrl-C.  Delete it from the mega file.
+
+6. Open arduino_uno.board.json in your text/code editor.
+
+7. Locate the same "HardwareIds" section in this file.
+
+   ![image](https://user-images.githubusercontent.com/86563553/178122668-a41a536a-75c4-4c4a-a1f5-47f6e801c164.png)
+
+8. Paste the copied information from the Clipboard to the json file
+
+   ![image](https://user-images.githubusercontent.com/86563553/178122707-316b2707-4e82-4d18-a6b8-e73c34c1262f.png)
 
