@@ -1,7 +1,5 @@
 ### Arduino board is not recognized by MFConnector correctly
 
-** PAGE IS UNDER DEVELOPMENT - PLEASE COME BACK LATER **
-
 If you are having problems getting Mobiflight to recognize your supported board, and the firmware upload fails, here is what you need to do.
 
 ### What is the issue?
