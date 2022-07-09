@@ -12,11 +12,24 @@ We should also mention that some duplicate vid/pid codes have also been detected
 
 When an ambiguous vid/pid code is detected, Mobiflight will assume the connected board is a type Mega 2560 board.  In the past, this was not a problem because the support for other smaller boards like Uno and Pro Micro, was only experimental.  Since late 2021, the support for Uno and Pro Micro boards was made official and the issue is now commonly encountered with Uno and Nano clone boards.
 
-Once the Mobiflight firmware is successfully flashed to any board, Mobiflight will correctly identify that board by the firmware version and serial number stored inside each board, regardless of its vid/pid.
+Once the Mobiflight firmware is successfully flashed to any board, Mobiflight will correctly identify that board by the firmware version and serial number stored inside each board, regardless of its vid/pid codes.
 
 ### Solution to the problem
 
-The solution approach is to temporarily allow the vid/pid code to be assigned to the clone board type.  This is achieved by editing the configuration files that store this information.  These files are located in the Mobiflight app folder, under the Boards subfolder.
+The solution is basically to temporarily allow the vid/pid code to be assigned to the clone board type.  This is achieved by editing the configuration files that store this information.  These files are located in the Mobiflight app folder, under the Boards subfolder.  You will need a text editor program, preferably a code editor like Notepad++.
 
+Steps to solve:
+
+1. Go to the Mobiflight\Boards folder.  It should contain several files with the json extension.  One for each type of supported board.
+
+2. In case something bad happens, make a backup of the files for "arduino_mega.board.json" and "arduino_uno.board.json".
+
+3. Open arduino_mega.board.json with your text or code editor app.
+
+4. Locate the "HardwareIds" section.
+
+   ![image](https://user-images.githubusercontent.com/86563553/178122507-4dfd7794-d34e-4b58-809d-9ac70a69ab9d.png)
+
+   Note the line containing the `    "^VID_1A86&PID_7523",`
 
 
