@@ -44,3 +44,10 @@ Steps to solve:
 
    ![image](https://user-images.githubusercontent.com/86563553/178122707-316b2707-4e82-4d18-a6b8-e73c34c1262f.png)
 
+9. Save the file.  You are done.
+
+Restart Mobiflight Connector and now it should correctly identify your board as an Arduino Uno.
+You may want to restore the files from the backup copies you made at the beginning.
+
+ENJOY.
+ 
