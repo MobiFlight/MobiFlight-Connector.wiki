@@ -1,6 +1,6 @@
 ### Arduino board is not recognized by MFConnector correctly
 
-If you are having problems getting Mobiflight to recognize your supported board, and the firmware upload fails, here is what you need to do.
+If you are having problems getting Mobiflight to recognize your supported board for the first time, and the firmware upload fails, here is what you need to do.
 
 ### What is the issue?
 
@@ -13,6 +13,8 @@ When an ambiguous vid/pid code is detected, Mobiflight will assume the connected
 Once the Mobiflight firmware is successfully flashed to any board, Mobiflight will correctly identify that board by the firmware version and serial number stored inside each board, regardless of its vid/pid codes.
 
 ### Solution to the problem
+
+Windows should be able to recognize that your board is a serial USB device.  If not, you may need to first, install the CH340 or other appropriate device driver to your Windows installation.
 
 The solution is basically to temporarily allow the vid/pid code to be assigned to the clone board type.  This is achieved by editing the configuration files that store this information.  These files are located in the Mobiflight app folder, under the Boards subfolder.  You will need a text editor program, preferably a code editor like Notepad++.
 
@@ -46,6 +48,12 @@ Steps to solve:
 
 Restart Mobiflight Connector and now it should correctly identify your board as an Arduino Uno.
 You may want to restore the files from the backup copies you made at the beginning.
+
+### Closing notes:
+
+The procedure shown is specific for the 1A86/7523 vid/pid combination, which is known to be the source of the issue, most of the time.
+It is possible that other vid/pid codes could be mistaken by Mobiflight.  It is a moving target.
+If you find other codes that give you problems, please report those issues in the support forum or our Discord server.
 
 ENJOY.
  
