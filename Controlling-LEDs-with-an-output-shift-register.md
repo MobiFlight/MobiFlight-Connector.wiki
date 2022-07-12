@@ -10,7 +10,7 @@ As you continue to build panels you may encounter situations where you have more
 
 Connect the 74HC595 to your Arduino and LEDs as follows:
 
-<img width="344" alt="74HC595 connections" src="https://user-images.githubusercontent.com/9524118/129448844-75cb2a01-6422-4b22-944a-3b4de89f9c2a.png">
+<img alt="74HC595 connections" src="https://user-images.githubusercontent.com/9524118/129448844-75cb2a01-6422-4b22-944a-3b4de89f9c2a.png">
 
 For a more detailed tutorial on how to make the connections see [this blog post from Last Minute Engineers](https://lastminuteengineers.com/74hc595-shift-register-arduino-tutorial/).
 
@@ -18,7 +18,7 @@ For a more detailed tutorial on how to make the connections see [this blog post 
 
 Configure a new device for your Arduino as follows:
 
-<img width="382" alt="MobiFlight device configuration - shift register" src="https://user-images.githubusercontent.com/9524118/129448856-d56b1615-123f-4878-a7ce-28bf1be734ef.png">
+<img alt="MobiFlight device configuration - shift register" src="https://user-images.githubusercontent.com/9524118/129448856-d56b1615-123f-4878-a7ce-28bf1be734ef.png">
 
 Note that you are only mapping the three pins to load data into the 74HC595. The brightness control is configured as a separate device in the next section. If you use different pins than D5, D7, and D9 here is how you should map the dropdowns in MobiFlight to the pins on the 74HC595:
 
@@ -32,7 +32,7 @@ Note that you are only mapping the three pins to load data into the 74HC595. The
 
 Configure a new device (LED / Output) for your Arduino as follows:
 
-<img width="384" alt="MobiFlight device configuration - brightness" src="https://user-images.githubusercontent.com/9524118/129448864-0c14e663-8bdd-48af-9bb2-85a79ffd8000.png">
+<img alt="MobiFlight device configuration - brightness" src="https://user-images.githubusercontent.com/9524118/129448864-0c14e663-8bdd-48af-9bb2-85a79ffd8000.png">
 
 Note that the selected pin must support PWM. If you do not want to add support for brightness control skip this step and connect pin 13 of the 74HC595 (~OE) directly to ground.
 
@@ -40,7 +40,7 @@ Note that the selected pin must support PWM. If you do not want to add support f
 
 For each output you want to assign to an LED configure the output as follows:
 
-<img width="413" alt="MobiFlight output configuration - shift register" src="https://user-images.githubusercontent.com/9524118/129448882-71f81c30-cd3e-49d1-afa0-b2b7789e9460.png">
+<img alt="MobiFlight output configuration - shift register" src="https://user-images.githubusercontent.com/9524118/129448882-71f81c30-cd3e-49d1-afa0-b2b7789e9460.png">
 
 The _Select Pins_ dropdown will show eight different possible outputs. Select the output associated with the LED you want to light up based on the output. Add additional output configurations for each additional value you want to display, selecting a different output for the remaining configurations.
 
@@ -48,7 +48,7 @@ The _Select Pins_ dropdown will show eight different possible outputs. Select th
 
 If you connected the ~OE pin to your Arduino you can configure an output to vary the brightness of the LEDs as follows:
 
-<img width="413" alt="MobiFlight output configuration - brightness" src="https://user-images.githubusercontent.com/9524118/129448921-f4ed686c-8468-4aef-8467-e67e4c04221f.png">
+<img alt="MobiFlight output configuration - brightness" src="https://user-images.githubusercontent.com/9524118/129448921-f4ed686c-8468-4aef-8467-e67e4c04221f.png">
 
 The output value must be in the range of 0-255 to control the brightness so you may need to apply an output transformation to the raw value. It is common for the brightness value to get reported from the sim as a percent so a transformation like this will scale the value appropriately:
 
