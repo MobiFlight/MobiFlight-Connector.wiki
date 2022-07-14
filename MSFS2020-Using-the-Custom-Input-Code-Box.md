@@ -40,8 +40,4 @@ The implications can be significant for users that may want to test new events o
 * Neither the simulator, nor the MF WASM module need to store the code prior to it being executed.
 * This feature can be a time saver, as testing of new code with the Custom Input box DOES NOT require you to restart the simulator.
 
-### Custom Input Code Examples
-
-<a href="https://hubhop.mobiflight.com/" target="_blank"><img src="https://hubhop.mobiflight.com/img/logo-big.fd572e09.png" alt="HubHop Logo" width="400" /></a>
-
 Mobiflight gets its events from Hubhop, an online database of all MSFS2020 events compiled by the MobiFlight community can be found <a href="https://hubhop.mobiflight.com/" target="_blank">at the HubHop website</a>.
