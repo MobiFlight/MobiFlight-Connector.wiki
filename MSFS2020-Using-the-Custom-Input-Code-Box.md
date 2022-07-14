@@ -2,7 +2,9 @@
 
 Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduced in the Inputs Config Wizard: **"Custom Input"**. This feature provides a code box where the user is free to define whatever code he wishes to run in the simulator.  This is a very powerful tool that allows us to basically specify any valid RPN code for input execution, in combination with config references and preconditions.  
 
-UPDATE: With the integration of Hubhop and Mobiflight (version 9.2 or newer), the Custom Input box has completely replaced the old way in which MSFS2020 events were handled.  Mobiflight Connector no longer uses the events.txt, or msfs2020_eventids.cip files to organize the event names and related code. The selected event code is now placed in the Custom Input box, where the user is free to modify it, if he needs to.
+UPDATE: With the integration of Hubhop and Mobiflight (version 9.2 or newer), the Custom Input box has completely replaced the old way in which MSFS2020 events were handled.  Mobiflight Connector no longer uses the events.txt, or msfs2020_eventids.cip files to organize the event names and related code. The selected event code is now placed in the Custom Input box, where the user is free to modify it, if he needs to.  
+
+The events are updated directly from Hubhop (in Extras - MSFS2020 - Download latest events) and follow the same organization: Vendor, Airplane, System.  They are presented in easy to navigate drop down live menus for each category and there is also a text filter to customize the event search as needed.
 
 ![image](https://user-images.githubusercontent.com/86563553/127091344-4946a1ec-4669-4ebb-a9bf-79da0ce041d8.png)
 
