@@ -22,8 +22,7 @@ In this input config example, an analog potentiometer is used as input device.  
 * All the code entered in the Custom Input box is stored in the Mobiflight mcc file
 
 ### Limitations
-You cannot use expression syntax in the code field.
-This won't work
+You cannot use "ncalc" type expression syntax in the code field. This won't work
 
 `$+1 (>K:HEADING_BUG_SET)`
 
