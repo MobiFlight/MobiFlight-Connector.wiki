@@ -6,7 +6,7 @@ UPDATE: With the integration of Hubhop and Mobiflight (version 9.2 or newer), th
 
 The events are updated directly from Hubhop (in Extras - MSFS2020 - Download latest events) and follow the same organization: Vendor, Airplane, System.  They are presented in easy to navigate drop down live menus for each category and there is also a text filter to customize the event search as needed.
 
-![image](https://user-images.githubusercontent.com/86563553/127091344-4946a1ec-4669-4ebb-a9bf-79da0ce041d8.png)
+![image](https://user-images.githubusercontent.com/86563553/179078965-27d63de9-43b0-4642-bf6b-78b2850d0307.png)
 
 In this input config example, an analog potentiometer is used as input device.  Please note the use of the "@" as a placeholder for the pot reading.  The analog position of the pot is read and adjusted to a range of 0-16383, and then sent to a K: event to set the position of the airplane spoilers.  The same value pot reading is converted to percent and stored in a user L: variable that can then be displayed as an output.
 
