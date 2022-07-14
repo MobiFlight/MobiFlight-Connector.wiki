@@ -20,6 +20,8 @@ In this input config example, an analog potentiometer is used as input device.  
 * Config references can be included using their respective placeholders
 * Opens the possibility to send parameters to SET type events, e.g. `@ (>K:SPOILERS_SET)`
 * All the code entered in the Custom Input box is stored in the Mobiflight mcc file
+* Mobiflight will replace the placeholders @, #, ! with their respective config reference values, but keep in mind the code itself is sent to be executed by the MSFS2020 simulator. 
+* All code needs to comply with RPN syntax rules
 
 ### Limitations
 You cannot use "ncalc" type expression syntax in the code field. This won't work
@@ -32,14 +34,14 @@ But you can use RPN to get around this
 
 ### Benefits of using the Custom Input Code Box
 
-The implications can be significant for users that may want to test new events or code.  
-* Writing and testing code in events.user.txt can still be done and works as before, but it is not necessary anymore.  
-* The code in Custom Input is managed by Mobiflight and sent for execution in MSFS2020, whenever the input device is used.  
-* Neither the simulator, nor the MF WASM module need to have prior knowledge of this code, in order for it to be executed.  
-* This feature can be a time saver, as testing of new code with the Custom Input box DOES NOT require you to restart the simulator, nor use the "touch" command anymore.
+The implications can be significant for users that may want to test new events or code.
+* Writing and testing code in events.user.txt can still be done and works as before, but it is not necessary anymore.
+* The code in Custom Input is managed by Mobiflight and sent for execution in MSFS2020 in real time, whenever the input device is used.
+* Neither the simulator, nor the MF WASM module need to store the code prior to it being executed.
+* This feature can be a time saver, as testing of new code with the Custom Input box DOES NOT require you to restart the simulator.
 
 ### Custom Input Code Examples
 
 <a href="https://hubhop.mobiflight.com/" target="_blank"><img src="https://hubhop.mobiflight.com/img/logo-big.fd572e09.png" alt="HubHop Logo" width="400" /></a>
 
-An extensive library of Custom Input code examples contributed by the MobiFlight community can be found at the <a href="https://hubhop.mobiflight.com/" target="_blank">HubHop website</a>.
+Mobiflight gets its events from Hubhop, an online database of all MSFS2020 events compiled by the MobiFlight community can be found <a href="https://hubhop.mobiflight.com/" target="_blank">at the HubHop website</a>.
