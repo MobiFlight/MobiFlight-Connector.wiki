@@ -88,7 +88,7 @@ By multiplying both config references which only have values of 1 or 0, the resu
 
 ![image](https://user-images.githubusercontent.com/86563553/142500083-f674ef92-7c5d-4916-9a49-30c983070f13.png)
 
-The work is not over yet. We have one more step to complete the Heading config.  In order to turn off the display when the special value of 999 is present we use the Compare tab.  Open the Compare tab of the heading display configuration.  Check the "Apply comparison" check box and set the condition to "if current value is =" the special value "999".  The "Set it to" field should be filled with three spaces without quotes.  Press OK. 
+The work is not over yet. We have one more step to complete the Heading config.  In order to turn off the display when the special value of 999 is present we use the Compare tab.  Open the Compare tab of the heading display configuration.  Check the "Apply comparison" check box and set the condition to "if current value is =" the special value "999".  The "Set it to" field should be filled with three spaces in single quotes.  Press OK. 
 
 ![image](https://user-images.githubusercontent.com/86563553/142512564-1544f4b2-857d-484b-84c7-3ce6c3d8669a.png)
 
