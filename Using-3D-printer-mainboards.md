@@ -2,9 +2,9 @@
 
 Many especially older 3d printer mainboards are based on the Arduino Mega 2560, and some setups even had a "3d printer shield", an add-on board that plugged on top of a regular Arduino Mega and contained additional electronics to drive the stepper motors heaters, fans and other electronics.
 
-**Naturally you should know your way around electronics to do something like this**, and also understand that I am not an expert, so anything in this document is what I have tried, but it might well be wrong too. So use this information at your own risk, of course.
+**Naturally you should know your way around electronics to do something like this**, what each of the outputs and inputs on a 3D printer expect and how they work, and also understand that I am not an expert, so anything in this document is what I have tried, but it might well be wrong too. So use this information at your own risk, of course.
 
-I happened to have a spare Velleman Vertex K8400 board that flashed with Mobiflight without problems. 
+I happened to have a spare Velleman K8400 board that flashed with Mobiflight without problems, as it is very much an Arduino Mega 2560.
 
 ![image](https://user-images.githubusercontent.com/2587818/182562966-22ce9cb9-2070-46f7-b8ff-6ed17b6bbf9f.png)
 
@@ -22,6 +22,6 @@ some where they made changes on their design. So, with a bit of detective work y
  * End stops - these can likely be used as input buttons/switches
  * Stepper motor drivers (these are using step + direction + enable + "CS" pins, so need to dig a bit how to use these with Mobiflight sensibly)
  * Heaters and fans (basically MOSFETs that can be driven as leds with PWM.
- * Thermistors likely are analog inputs so potentiomeeters can be used
+ * Thermistors are heat-sensitive resistors, so potentiometers might be usable on these pins
 
 There is also the LCD display, but I am not sure what connection that uses, MobiFlight expects I2C.
