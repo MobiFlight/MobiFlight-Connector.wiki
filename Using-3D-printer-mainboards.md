@@ -1,3 +1,5 @@
+## This is an experimental idea, not something officially supported by MobiFlight. 
+
 Many especially older 3d printer mainboards were based on the Arduino Mega 2560, and some even just contained a "3d printer shield", an add-on board that plugged on top of the Arduino and contained additional electronics to drive the stepper motors, and heaters and fans and other electronics.
 
 **Naturally you should know your way around electronics to do something like this**, and also understand that I am not an expert, so anything in this document is what I have tried, but it might well be wrong too. So use this information at your own risk, of course.
