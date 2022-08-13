@@ -72,8 +72,10 @@ Start by configuring a button in your panel to toggle a user Lvar:
 You will need to create an output config and put this code in the Variable field:
 
 ```
-(L:MyPumpsOn) if{ (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) (>L:MyStartTime) (>K:FUEL_PUMP1) } 
-els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 0 (>L:MyPumpsOn) 0 (>L:MyStartTime) } } 
+(L:MyPumpsOn) if{ (L:MyStartTime) 0 == if{ (E:SIMULATION TIME, second) 
+(>L:MyStartTime) (>K:FUEL_PUMP1) } 
+els{ (E:SIMULATION TIME, second) (L:MyStartTime) - 5 > if{ (>K:FUEL_PUMP2) 
+0 (>L:MyPumpsOn) 0 (>L:MyStartTime) } } } 
 ```
 
 The code checks to see if MyPumpsOn is 1 (button was pressed), if false, nothing is done. If true, it initializes the five second timer MyStartTime and turns on the first pump with the K:FUEL_PUMP1 event.  The simulation continues to run normally, while the code checks and waits for five seconds (the els clause).  Once the five seconds expire, the if clause inside the els clause is true, the code turns on the second pump with K:FUEL_PUMP2 and resets back to 0 both Lvars used and is ready for the next button press.
