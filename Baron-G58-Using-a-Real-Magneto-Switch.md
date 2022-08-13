@@ -64,7 +64,7 @@ On release:  nothing
 
 An output config can be used to execute RPN code repeatedly in the simulator side. We will use this facility to monitor the switch for any changes in the state of the terminals and send the appropriate instructions to the simulator according to the switch position. 
 
-Code to be pasted in the Variable field of the output config wizard
+Code to be pasted in the "Preset Code box" of the output config wizard.  You may need to check the "Show Preset Code" in order to see the code box.
 
 ```
 (L:MF_Mag1_action) if{ 0 (>L:MF_Mag1_action) 
@@ -78,7 +78,7 @@ Code to be pasted in the Variable field of the output config wizard
 
 The _action variable is used as a flag to indicate that a change of state in the switch terminals has occurred (the switch has moved) and therefore action needs to be taken.  If there is no change of state, all the code is skipped without anything done.  If there is a change of state, the first action is to reset the _action flag back to 0.  
 
-Second action is to calculate the switch position based on the state of the _L and _R variables.  Four possible states numbered from 0 to 3 are calculated, representing the switch positions: "OFF", "L", "R", and "BOTH".  Because the logic of the switch states is the inverse to what we would normally consider (remember the switch is connecting to ground the magneto that is to remain off), the scale must be reversed to have zero equal to "off" and so on.  To achieve this, we substract the calculated number from 3.
+Second action is to calculate the switch position based on the state of the _L and _R variables.  Four possible states numbered from 0 to 3 are calculated, representing the switch positions: "OFF", "L", "R", and "BOTH" (3, 2, 1 and 0).  Because the logic of the switch states is the inverse to what we would normally consider (remember the switch is connecting to ground the magneto that is to remain off), the scale must be reversed to have zero equal to "off" and so on.  To achieve this, we subtract the calculated number from 3.
 
 Third action. The calculated number is used as a parameter to set the simulator ignition switch with the K event MAGNETO1_SET.  The engine starter variable is checked and if on, the starter is turned off.
 
