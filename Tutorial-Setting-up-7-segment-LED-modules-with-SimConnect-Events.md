@@ -110,5 +110,5 @@ Notes on this parameter:
 * The brightness is set for all the digits controlled by this particular LED module or Max7219 chip.  
 * Setting the brightness with this method will override the brightness setting in the Module device configuration.
 * The output config to be used as Brightness Reference should have a value between 0 and 15.
-* The brightness is set for all the digits controlled by this particular LED module or Max7219 chip.  
-* Setting the brightness with this method will override the brightness setting in the Module device configuration.
+* You can vary the brightness by changing the value of the Brightness Reference output config.
+* An alternate method for blanking the displays is by setting the Brightness Reference to zero.
