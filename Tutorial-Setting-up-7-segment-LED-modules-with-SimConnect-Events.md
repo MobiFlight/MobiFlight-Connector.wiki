@@ -106,3 +106,6 @@ The 7 segment display config wizard also has a parameter that allows the user to
 
 ![image](https://user-images.githubusercontent.com/86563553/187006488-70085b90-85cf-4c9f-a1b7-4a3ade4c9767.png)
 
+The output config to be used as Brightness Reference should have a value between 0 and 15.
+The brightness is set for all the digits controlled by this particular LED module or Max7219 chip.  
+Setting the brightness with this method will override the brightness setting in the Module device configuration.
