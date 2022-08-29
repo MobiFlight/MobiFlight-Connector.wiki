@@ -32,7 +32,7 @@
 <p>However, no further setting may occupy these Pins. These may have to be changed or deleted.&nbsp;</p>
 <p>Finally, the Config must be saved and uploaded to the Arduino Board.</p>
 
-**UPDATE NOTE: Changes in the Mobiflight user interface do not allow the use of pins that have already been assigned.**
+**UPDATE NOTE: Changes in the Mobiflight user interface do not allow the use of pins that have already been assigned.  Workaround is to edit the board configuration mfmc file directly with a text editor app.**
 
 <p><img class="img-responsive" src="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" width="308" height="377" alt="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" title="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>The Stepper Motor setting is to be carried out as follows.</p>
