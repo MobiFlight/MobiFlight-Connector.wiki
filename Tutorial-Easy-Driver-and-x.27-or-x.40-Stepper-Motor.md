@@ -31,6 +31,9 @@
 <p>Here we manually set Pin 7 and Pin 6 under Modules. A double assignment is not provided in the drop down field.</p>
 <p>However, no further setting may occupy these Pins. These may have to be changed or deleted.&nbsp;</p>
 <p>Finally, the Config must be saved and uploaded to the Arduino Board.</p>
+
+**UPDATE NOTE: Changes in the Mobiflight user interface do not allow the use of pins that have already been assigned.**
+
 <p><img class="img-responsive" src="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" width="308" height="377" alt="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" title="https://www.mobiflight.com/tl_files/en/tutorials/community-guides/easy-driver-x27/easy-stepper-tutorial-settings-device.png" style="display: block; margin-left: auto; margin-right: auto;"></p>
 <p>The Stepper Motor setting is to be carried out as follows.</p>
 <p>Adjustments via</p>
