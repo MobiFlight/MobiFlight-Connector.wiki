@@ -45,7 +45,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Using Third Party Arduino Based Hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 
 ### MSFS2020
-* [Adding workarounds to MSFS2020 for Mobiflight](http://www.badcasserole.com/adding-workarounds-to-msfs2020-for-mobiflight/)
+* [Adding workarounds to access B: events in MSFS2020 for Mobiflight](http://www.badcasserole.com/adding-workarounds-to-msfs2020-for-mobiflight/)
 * [[MSFS2020 Transponder Keypad and Display on 7-Segment Module]]
 * [[MSFS2020 Short, Long and Double Press Button Configuration]]
 * [[MSFS2020 RPN Tips and Tricks]]
