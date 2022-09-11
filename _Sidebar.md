@@ -14,6 +14,7 @@
 * [[Sim Variables (for Output)]]
 * [[Input Actions]]
 * [[Merging configuration files]]
+* [[Disabling specific COM ports]]
 ## Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
