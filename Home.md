@@ -25,6 +25,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Sim Variables (for Output)](Sim-Variables-(for-Output))
 * [Input Actions](Input-Actions)
 * [Merging configuration files](Merging-configuration-files)
+* [Disabling specific COM ports](disabling-specific-com-ports)
 ### Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
