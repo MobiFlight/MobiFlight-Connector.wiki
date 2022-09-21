@@ -2,6 +2,10 @@ If you just got your arduino set up with the MobiFlight firmware, and are excite
 
   * This tutorial is about X-Plane - if you are starting with MobiFlight but have Microsoft Flight Simulator 2020, 
     please see this tutorial instead (TODO!).
+
+  * This tutorial covers the new, direct X-Plane support introduced in MobiFlight version 9.5, which does not require 
+    the use of xpuipc plug-in anymore. If you still use an older version for some reason, you are suggested to upgrade.
+
   * This tutorial expects that you have installed MobiFlight and configured and wired your switch and indicator led 
     for the parking brake. If you need to check that part again, please do so here (TODO!).
 
