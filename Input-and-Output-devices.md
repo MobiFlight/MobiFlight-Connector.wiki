@@ -74,7 +74,7 @@ and you can reference the current value by using the @-Symbol.
 * **Potentiometers** are the typical device that you can connect via an analog input.
 
 ### Input Shift Registers
-Input Shift Registers allow to increase the number of buttons. Read more information about [how to configure and use an output shift register with MobiFlight](Adding-lots-of-buttons-with-an-input-shift-register) 
+Input Shift Registers allow to increase the number of buttons. Read more information about [how to configure and use an input shift register with MobiFlight](Adding-lots-of-buttons-with-an-input-shift-register) 
 
 #### Device Settings
 <img src="images/input-type-shift-register.png" width="400" />
