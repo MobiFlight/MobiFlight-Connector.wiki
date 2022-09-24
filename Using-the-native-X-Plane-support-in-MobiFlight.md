@@ -1,19 +1,41 @@
 MobiFlight now provides a more direct way to interface with X-Plane by using native X-Plane DataRefs and Commands.
 
 ## X-Plane DataRefs & Commands
+X-Plane knows about two different kind of ways to interact with the simulator:
 
-
-###DataRefs### 
+### DataRefs
 DataRefs are like Sim Variables inside X-Plane that allow you to access state information from the plane, cockpit, and simulator like _speed_, _altitude_, _altimeter_ reading, _warning lights_, etc. You can "read" DataRefs and use them in Output Configs. You can also "write" to some (not all) DataRefs which allows you to use them in Input Configs. For writing to a DataRef you have to provide the new value that you define in your Input Action in MobiFlight.
 
-###Commands###
+### Commands
 Commands are meant for Input Actions only. They are really simple to use because they don't require any parameters. Generally it is recommended to use commands for inputs because you don't have to worry about calculating the correct new value first (e.g., COM1 frequency range goes from 119.000 to 136.990
 
-## Looking up DataDataRefTool plugin
-Datarefs and commands can be found listed in a text file under the X-Plane 11\Resources\Plugins folder on your computer, or you can use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
+## Finding DataRefs & Commands
+Datarefs and commands can be found listed in a text file located in your X-Plane installation directory in the `\Resources\Plugins` folder on your computer.
 
-## Read data from X-plane
+You can also use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
+It is an interactive way to identify the DataRef that changes or the Command that is triggered by an interaction with your mouse in the cockpit.
 
+### Installating DataRefTool
+The DataRefTool can be installed like other X-Plane plugins:
+* Download the zip-file from [Datareftool plugin by Lee Baker](https://datareftool.com/download)
+* Unzip the content of the zip-file to your X-Plane installation directory in the `\Resources\Plugins`-folder
+  Make sure that the _DataRefTool-plugin_ directory contains a "64"-folder
+* Restart X-Plane
+* Load into a flight
+* In the menu click `plugins` > `DataRefTool` > `Search`
+
+A new window will open:
+![](https://datareftool.com/img/datareftool.png)
+
+### Finding a DataRef
+The list of DataRefs is typically quite long but it is easy to filter the list so that you only see DataRefs that are currently changing.
+Additionally, you can also filter the names with sensible guesses like "radio", "freq", etc.
+
+* Click 
+
+### Finding a Command
+
+## Reading data from X-Plane
 As an example we wish to show the autopilot selected heading value, and with Datareftool we determined, that `sim/cockpit2/autopilot/heading_dial_deg_mag_pilot` seems to react to the heading knob being turned and is what we are looking for. 
 
 Simply click the "Outputs" tab on Mobiflight and add a new configuration line, lets call it for example "Autopilot Heading". Once you have named it, and clicked the "Active" checkbox, open the configuration dialog by clicking the button on the right side, and select "X-Plane DataRef" as the variable type. Paste the dataref path onto the DataRef field, and click "OK".
@@ -22,7 +44,7 @@ Simply click the "Outputs" tab on Mobiflight and add a new configuration line, l
 
 With X-plane running, click "Run" on MobiFlight and your autopilot heading should be visible in the "Flight Sim Value" column in the Mobiflight window. You can then configure the "Display" settings on the config item to show the data on a 7-segment display or LCD, like with any flight sim data.
 
-## Write data into X-plane
+## Writing data into X-plane
 
 This can be done in two ways, Commands and by writing a value directly to a Dataref. 
 
