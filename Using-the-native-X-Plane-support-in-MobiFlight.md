@@ -1,5 +1,15 @@
-The latest beta version of MobiFlight supports native X-Plane datarefs and commands. Of course if are reading this page somewhat later since it was written, it could be the feature has matured and exists in the stable version too. In which case you are welcome to edit this paragraph to reflect the reality :-)
+MobiFlight now provides a more direct way to interface with X-Plane by using native X-Plane DataRefs and Commands.
 
+## X-Plane DataRefs & Commands
+
+
+###DataRefs### 
+DataRefs are like Sim Variables inside X-Plane that allow you to access state information from the plane, cockpit, and simulator like _speed_, _altitude_, _altimeter_ reading, _warning lights_, etc. You can "read" DataRefs and use them in Output Configs. You can also "write" to some (not all) DataRefs which allows you to use them in Input Configs. For writing to a DataRef you have to provide the new value that you define in your Input Action in MobiFlight.
+
+###Commands###
+Commands are meant for Input Actions only. They are really simple to use because they don't require any parameters. Generally it is recommended to use commands for inputs because you don't have to worry about calculating the correct new value first (e.g., COM1 frequency range goes from 119.000 to 136.990
+
+## Looking up DataDataRefTool plugin
 Datarefs and commands can be found listed in a text file under the X-Plane 11\Resources\Plugins folder on your computer, or you can use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
 
 ## Read data from X-plane
