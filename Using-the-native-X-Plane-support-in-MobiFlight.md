@@ -36,7 +36,7 @@ The list of DataRefs and Commands is typically quite long but it is easy to filt
 Additionally, you can also filter the names with sensible guesses like "radio", "freq", etc.
 
 * clicking on the last button, top-right window area, until 
-  * button shows "Da" - filter list is now only showing DataRefs
+  * button shows "dat" - filter list is now only showing DataRefs
   * button shows "Cmd" - filter list is now only showing Commands
 
 * clicking on the second last button, top-right area
