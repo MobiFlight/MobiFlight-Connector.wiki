@@ -19,7 +19,7 @@ All X-Plane DataRefs and Commands can be found listed in a text file located in 
 You can also use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
 It is an interactive way to identify the DataRef that changes or the Command that is triggered by an interaction with your mouse in the cockpit.
 
-### Installating DataRefTool
+### Installing DataRefTool
 The DataRefTool can be installed like other X-Plane plugins:
 * Download the zip-file from [DataRefTool website](https://datareftool.com/download)
 * Unzip the content of the zip-file to your X-Plane installation directory in the `\Resources\Plugins`-folder
