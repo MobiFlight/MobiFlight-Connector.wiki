@@ -26,7 +26,7 @@ A Mobiflight Module stores in its EEPROM the list of the devices connected to it
 
 In case of any problem, the user can store the hardware configuration of any board to a file in the PC.  This file is what we call the MFMC - Acronym for MobiFlight Module Configuration (the acronym is used as the extension in the file name).  It is highly recommended that you store all of your boards hardware configurations in this type of file. Users can then load their stored configuration from one board to another.
 
-***MCC File***
+**MCC File**
 
 The user creates input configurations that map what simulator control action should be sent for each device action (e.g. button1 press means toggle Parking Brakes).  Output configurations are used to extract data from the sim and optionally display it in a device.  All input and output configurations, including the serial number of the Mobiflight Module used, are saved to an MCC file (Acronym for Mobiflight Connector Configuration).  This acronym is used as the extension to these files.
 
