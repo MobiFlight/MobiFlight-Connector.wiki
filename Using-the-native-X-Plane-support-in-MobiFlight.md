@@ -1,3 +1,5 @@
+[![Tutorial also available on YouTube](https://img.youtube.com/vi/EtZm6YZVPrE/0.jpg)](https://www.youtube.com/watch?v=EtZm6YZVPrE)
+
 MobiFlight now provides a direct way to interface with X-Plane by using native X-Plane DataRefs and Commands.
 
 ## X-Plane DataRefs & Commands
