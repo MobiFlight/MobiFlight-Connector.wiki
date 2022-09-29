@@ -22,7 +22,7 @@ Steps to solve:
 
 1. Go to the Mobiflight\Boards folder.  It should contain several files with the json extension.  One for each type of supported board.
 
-2. In case something bad happens, make a backup of the files for "arduino_mega.board.json" and "arduino_uno.board.json".
+2. Make a backup of the files for "arduino_mega.board.json" and "arduino_uno.board.json".
 
 3. Open arduino_mega.board.json with your text or code editor app.
 
