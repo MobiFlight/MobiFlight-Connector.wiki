@@ -1,8 +1,8 @@
-The PMDG 737 parking brakes require the pilot to fully press the foot pedal brakes and pull the lever in order to engage the brakes.  To disengage, the pilot just has to fully press one or both of the pedals and the hand lever is automatically released.  A servo motor can be used to release the lever mechanism.  This short tutorial objective is to only show how to configure Mobiflight to send the command to activate a servo motor.
+The PMDG 737 parking brakes require the pilot to fully press the foot pedal brakes and pull the lever in order to engage the brakes.  To disengage, the pilot just has to fully press one or both of the pedals and the hand lever is automatically released.  A servo motor can be used to release the lever mechanism.  This short tutorial objective is to only show how to configure Mobiflight to send the command to activate a servo motor and a short time later, rearm the servo to reset the lever operation.
 
 ![image](https://user-images.githubusercontent.com/86563553/193432871-5e9a00f3-220c-40c4-a3b6-1f1826114ea1.png)
 
-We shall not cover in this tutorial how to connect a mini servo motor to an Arduino board other than to show the following self explanatory image.  If necessary, please refer to other tutorials that explain this in more detail.  No attempt is made to explain the mechanics of how the servo might be used to unlatch or disengage the parking brake lever.
+We shall not cover in this tutorial how to connect a mini servo motor to an Arduino board other than to show the following self explanatory image.  If necessary, please refer to other tutorials that explain this in more detail.  No attempt is made to explain the mechanics of how the servo might be used to unlatch or disengage the parking brake lever. It is assumed the servo can immediately disengage the lever and then move back to rearm, leaving the lever disengaged. 
 
 ![image](https://user-images.githubusercontent.com/86563553/193433057-827ebd33-54c9-4268-bacf-ed253248cc7e.png)
 
@@ -54,6 +54,3 @@ NOTES ON THE CODE
 * If the L:myServo variable has been set to 100, the time elapsed is monitored for the timer expiration.
 * When the two seconds have passed, the servo is moved back and the timer variable is reset.
 * All is ready for the next time.
-
-
-
