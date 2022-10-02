@@ -54,3 +54,5 @@ NOTES ON THE CODE
 * If the L:myServo variable has been set to 100, the time elapsed is monitored for the timer expiration.
 * When the two seconds have passed, the servo is moved back and the timer variable is reset.
 * All is ready for the next time.
+
+That's it for this tutorial.  A similar technique could be used in other controls that have this type of behavior, like for example the airliners turbine start switch auto-return function or the Auto-throttle engage switch auto-off.
