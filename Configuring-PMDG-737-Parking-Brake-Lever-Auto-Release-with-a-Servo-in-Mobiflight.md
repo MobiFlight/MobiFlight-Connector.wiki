@@ -10,7 +10,7 @@ We shall not cover in this tutorial how to connect a mini servo motor to an Ardu
 
 The parking brake lever needs to be pulled with the pedal brakes fully engaged, in order to engage the parking brakes.  This can be achieved easy enough by just configuring the standard event for Parking Brake on.  However, the lever is not actually pushed to disengage the brakes, but rather the brake pedals must be fully depressed and the lever is automatically released. When this happens, the servo motor must unlatch momentarily the lever to allow it to disengage the parking brakes, but otherwise allow the parking brake lever to again engage the parking brakes, if the pilot so requires.  
 
-To achieve this, when the parking brakes are disengaged in the sim, that event will trigger the servo to move and unlatch the lever.  After this is completed, a two second timer is setup to move the servo back to the original "Armed" position to reset it and be ready for the next operation. 
+To achieve this, when the parking brakes are disengaged in the sim, that event will trigger the servo to move and unlatch the lever.  After this is completed, a five second timer is setup to move the servo back to the original "Armed" position to reset it and be ready for the next operation. 
 
 **PROCEDURE**
 
