@@ -12,6 +12,8 @@ The parking brake lever needs to be pulled with the pedal brakes fully engaged, 
 
 To achieve this, when the parking brakes are disengaged in the sim, that event will trigger the servo to move and unlatch the lever.  After this is completed, a two second timer is setup to move the servo back to the original "Armed" position to reset it and be ready for the next operation. 
 
+**PROCEDURE**
+
 This example uses RPN code in a Mobiflight output config to monitor the status of the parking brake lever, set up a timer and to set the Lvar that controls the servo position.  The same effect can be achieved using the Mobiflight output driven input events, but will not be covered here.
 
 STEP 1
@@ -22,7 +24,15 @@ Create an output config for the servo motor position control.  A user-defined L:
 
 ![image](https://user-images.githubusercontent.com/86563553/193433684-215a529a-a939-4b4c-bc3b-16fc4f308050.png)
 
-The servo min and max values are set to 0 and 100 respectively.
+The servo min and max values are set to 0 and 100 respectively, but any range can be used.
+
+STEP 2
+
+Create another output config to store the RPN code to be run with every sim cycle.
+
+![image](https://user-images.githubusercontent.com/86563553/193433742-06763331-f9c9-4441-adc5-691e9a359fa5.png)
+
+The code to be input into the preset code window is the following:
 
 ```
 (A:BRAKE PARKING POSITION, position) s0 (L:myLastPosition) != if{ 
