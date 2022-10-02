@@ -6,7 +6,23 @@ We shall not cover in this tutorial how to connect a mini servo motor to an Ardu
 
 ![image](https://user-images.githubusercontent.com/86563553/193433057-827ebd33-54c9-4268-bacf-ed253248cc7e.png)
 
-***BASIC APPROACH***
+**BASIC APPROACH**
+
+The parking brake lever needs to be pulled with the pedal brakes fully engaged, in order to engage the parking brakes.  This can be achieved easy enough by just configuring the standard event for Parking Brake on.  However, the lever is not actually pushed to disengage the brakes, but rather the brake pedals must be fully depressed and the lever is automatically released. When this happens, the servo motor must unlatch momentarily the lever to allow it to disengage the parking brakes, but otherwise allow the parking brake lever to again engage the parking brakes, if the pilot so requires.  
+
+To achieve this, when the parking brakes are disengaged in the sim, that event will trigger the servo to move and unlatch the lever.  After this is completed, a two second timer is setup to move the servo back to the original "Armed" position to reset it and be ready for the next operation. 
+
+This example uses RPN code in a Mobiflight output config to monitor the status of the parking brake lever, set up a timer and to set the Lvar that controls the servo position.  The same effect can be achieved using the Mobiflight output driven input events, but will not be covered here.
+
+STEP 1
+
+Create an output config for the servo motor position control.  A user-defined L: variable will be used: (L:myServo)
+
+![image](https://user-images.githubusercontent.com/86563553/193433676-5a4199d6-cc92-475a-8563-cd3eaf314e6d.png)
+
+![image](https://user-images.githubusercontent.com/86563553/193433684-215a529a-a939-4b4c-bc3b-16fc4f308050.png)
+
+The servo min and max values are set to 0 and 100 respectively.
 
 ```
 (A:BRAKE PARKING POSITION, position) s0 (L:myLastPosition) != if{ 
@@ -19,3 +35,4 @@ l0 (>L:myLastPosition) l0 0 == if{
 0 (>L:myServo) 0 (>L:myTimer) 0 (>L:myServoTrigger) } } 
  
 ```
+
