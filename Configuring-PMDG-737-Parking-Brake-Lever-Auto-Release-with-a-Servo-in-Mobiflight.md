@@ -42,7 +42,18 @@ l0 (>L:myLastPosition) l0 0 == if{
 
 (L:myServo) 100 == if{ 
 (E:SIMULATION TIME,second) (L:myTimer) > if{
-0 (>L:myServo) 0 (>L:myTimer) 0 (>L:myServoTrigger) } } 
+0 (>L:myServo) 0 (>L:myTimer) } } 
  
 ```
+
+NOTES ON THE CODE
+
+* The A: variable BRAKE PARKING POSITION is monitored for any change in value.  It takes values of either 0 (disengaged) or 1 (engaged).
+* Only when the value changes from 1 to 0, the servo action is triggered.
+* The servo position variable is set to 100 and the two second timer is setup.
+* If the L:myServo variable has been set to 100, the time elapsed is monitored for the timer expiration.
+* When the two seconds have passed, the servo is moved back and the timer variable is reset.
+* All is ready for the next time.
+
+
 
