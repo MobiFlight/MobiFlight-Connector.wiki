@@ -52,7 +52,7 @@ NOTES ON THE CODE
 * Only when the value changes from 1 to 0, the servo action is triggered.
 * The servo position variable is set to 100 and the two second timer is setup.
 * If the L:myServo variable has been set to 100, the time elapsed is monitored for the timer expiration.
-* When the two seconds have passed, the servo is moved back and the timer variable is reset.
+* When the five seconds have passed, the servo is moved back and the timer variable is reset.
 * All is ready for the next time.
 
 That's it for this tutorial.  A similar technique could be used in other controls that have this type of behavior, like for example the airliners turbine start switch auto-return function or the Auto-throttle engage switch auto-off.
