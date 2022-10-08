@@ -14,7 +14,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Supported Module is not recognized correctly](Module-Not-Recognized)
 * [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
 * [MobiFlight Connector Uninstall](MobiFlight-Connector-Uninstall)&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [Modules Reset to factory default](MobiFlight-Connector-Uninstall)
+* [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
 ### MobiFlight Connector - User Interface
 * [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
