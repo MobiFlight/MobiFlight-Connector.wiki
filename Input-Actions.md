@@ -1,5 +1,8 @@
 MobiFlight provides different options as Input Actions when a user triggers an Input Event, e.g. by pressing a button, turning an encoder or potentiometer.
 
+> With MobiFlight 9.4 you can now copy an input action from one tab to another
+<img src="images/input-action-copy-paste.png" align="center" width="400" />
+
 ## Input Events
 * Button - onPress
 * Button - onRelease
@@ -8,9 +11,6 @@ MobiFlight provides different options as Input Actions when a user triggers an I
 * Encoder - on Right
 * Encoder - on RightFast
 * Analog Input - onChange
-
-> With MobiFlight 9.4 you can now copy an input action from one tab to another
-<img src="images/input-action-copy-paste.png" align="center" width="400" />
 
 For these events, the following Input Actions are available:
 
