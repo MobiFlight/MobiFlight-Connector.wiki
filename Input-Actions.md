@@ -45,6 +45,11 @@ The retrigger input action allows you to send all current switch states from all
 This is helpful when your cockpit state and the state of your switches got out of sync. After retrigger, the states should no be in sync again.
 
 ## FSUIPC - Offset
+
+> This input type requires FSUIPC and works for all simulators that have FSUIPC support (FSX, P3D)
+
+> Some PMDG functions are only accessible through FSUIPC in MSFS2020
+
 <img src="images/input-action-fsuipc-offset.png" align="center" width="400" />
 
 You can set a value of an FSUIPC offset. The options are very similiar to the ones that <a href="en/documentation/software.html#config-wizard-FSUIPC-Tab">are described in the section of the FSUIPC settings for the (Output) Config Wizard</a>.
