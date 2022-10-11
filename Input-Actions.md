@@ -70,7 +70,9 @@ Have a look at the example configuration for default planes that ships with Mobi
   * Set Value - the value that you would like to store. You can use replacements, e.g. @ for the current input value (makes sense for the potentiometer), and you can reference placeholders defined for the config (on the config reference tabs). The value field also supports expressions.
 
 ## FSUIPC - EventID
+
 <img src="images/input-action-fsuipc-event.png" align="center" width="400" />
+
 ### Settings
 * Load preset - select a preset from the list and click `use`-button to load the values into the `Customize Settings` area
 * Customize Settings - the differnt values that describe a FSUIPC EventID:
