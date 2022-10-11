@@ -15,11 +15,12 @@ MobiFlight provides different options as Input Actions when a user triggers an I
 For these events, the following Input Actions are available:
 
 ## MSFS2020 - Custom Input
+> This input type only works for MSFS2020
+
 <img src="images/input-action-wasm-input.png" align="center" width="400" />
 
-***
-This action requires the installation of the latest WASM module.
-***
+
+> This action requires the installation of the latest WASM module.
 
 You can provide the code in the text box that shall be executed by MobiFlight. The code can have a maximum length of 255 characters.
 There is no syntax check.
