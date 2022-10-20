@@ -5,12 +5,11 @@
 <ul>
 <li><a target="_blank" href="http://arduino.cc/de/Main/ArduinoBoardMega2560">Arduino Mega 2560 R3</a> or compatible board</li>
 <li><a target="_blank" href="https://www.amazon.com/SongHe-ATMEGA2560-16AU-Pinheaders-Compatible-Mega2560/dp/B07TGF9VMQ/ref=sr_1_2?dchild=1&amp;keywords=mega+pro+mini&amp;qid=1608487815&amp;sr=8-2">Arduino Mega Pro Mini</a>&nbsp;or compatible board</li>
-<li><a target="_blank" href="https://www.sparkfun.com/products/12640">Sparkfun Micro Pro</a> or compatible board</li>
+<li><a target="_blank" href="https://www.sparkfun.com/products/12640">Sparkfun Pro Micro</a> or compatible board</li>
+<li><a target="_blank" href="https://store-usa.arduino.cc/products/arduino-uno-rev3">Arduino Uno</a> or compatible board</li>
 </ul>
 <p class="alert alert-info">Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.</p>
 <h2>Experimental modules</h2>
-<ul>
-<li>Arduino Uno - not stable at the moment, if you experience problems, please get an Arduino Mega instead.</li>
 </ul>
 <h2>Non-supported modules</h2>
 <ul>
