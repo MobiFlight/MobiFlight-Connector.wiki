@@ -29,8 +29,8 @@ You need to install CH340G driver --> <a href="http://www.wch.cn/download/CH341S
 <p>
 <p>
 In general, you can use all available I/O pins as digital pins.
-Analog pins are required to connect analog input devices like potentiometers.
-Pins 0 and 1 cannot be used in Mega and Uno boards, because they are used for USB port communication.
-However, these pins can be used in the Pro Micro board.
-Mobiflight can control the PWM function in PWM enabled pins.
+<p>Analog pins are required to connect analog input devices like potentiometers.
+<p>Pins 0 and 1 cannot be used in Mega and Uno boards, because they are used for USB port communication.
+However, these pins 0 and 1 can be used in the Pro Micro board.
+<p>Mobiflight can control the PWM function in PWM enabled pins.
 </p>
