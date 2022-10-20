@@ -27,8 +27,8 @@ You need to install Arduino IDE --> <a href="https://www.arduino.cc/en/software"
 <li><b>Chineses boards with CH340G</b></li>
 You need to install CH340G driver --> <a href="http://www.wch.cn/download/CH341SER_ZIP.html">DOWNLOAD</a>
 
-
+<ul>
 <li>In general, you can use all available I/O pins as digital pins.</li>
 <li>Analog pins are required to connect analog input devices like potentiometers.</li>
 <li>Pins 0 and 1 cannot be used in Mega and Uno boards, because they are used for USB port communication.  </li>
-<li>However, these pins can be used in the Pro Micro board.</li>
+<li>However, these pins can be used in the Pro Micro board.</li></ul>
