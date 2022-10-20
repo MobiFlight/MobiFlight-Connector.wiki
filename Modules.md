@@ -11,7 +11,6 @@
 <p class="alert alert-info">Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.</p>
 <h2>Experimental modules</h2>
 </ul>
-<h2>Non-supported modules</h2>
 <ul>
 <li><a href="https://www.arduino.cc/en/Guide/ArduinoMini">Arduino Mini</a>&nbsp;- not available anymore</li>
 <li><a href="https://store.arduino.cc/arduino-micro">Arduino Micro</a></li>
