@@ -26,8 +26,10 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Input Actions](Input-Actions)
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
+
 ### Examples and tutorials
 * [[Examples Output LEDs]]
+* [[Cockpit lights logic for warning lights, power and lights test function]]
 * [[Examples Input Switch]]
 * [[Example 7 segment display]]
 * [[Example Landing Gear Lights with SimConnect Events]]
