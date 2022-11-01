@@ -16,10 +16,14 @@ Both, DataRefs & Commands are identified by an individual name which has a path 
 * Command "B737 Autopilot Heading Decrement" - `laminar/B738/autopilot/heading_dn`
 
 ## Finding DataRefs & Commands
-All X-Plane DataRefs and Commands can be found listed in a text file located in your X-Plane installation directory in the `\Resources\Plugins` folder on your computer. Soon this list will be integrated in MobiFilght so that you can easily search DataRefs and Commands by category and name.
 
-You can also use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for.
-It is an interactive way to identify the DataRef that changes or the Command that is triggered by an interaction with your mouse in the cockpit.
+### Using the filter and search
+All X-Plane DataRefs and Commands can be found listed and searchable with convenient filter options and a full-text search:
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/86157512/193364293-fa056a7a-eac8-49e1-bde5-47091c87db4c.png">
+
+X-Plane comes with many thousands DataRefs and Commands defined which are all provided as `Vendor` *Laminar Research* and `Aircraft` *Generic*. This is very similar to the way you can find the presets for Microsoft Flight Simulator 2020.
+
+Since the amount of available presets can be quite overwhelming, You can also use the excellent [Datareftool plugin by Lee Baker](https://datareftool.com/) to locate the data you are looking for. It is an **interactive way** to identify the DataRef that changes or the Command that is triggered by an interaction with your mouse in the cockpit.
 
 ### Installing DataRefTool
 The DataRefTool can be installed like other X-Plane plugins:
@@ -49,13 +53,14 @@ Cool, so now that we know how to determine the correct DataRef or Command it is 
 ## Reading data from X-Plane
 As an example, we wish to show the autopilot selected heading value, and with DataRefTool we determined, that `sim/cockpit2/autopilot/heading_dial_deg_mag_pilot` seems to react to the heading knob being turned and is what we are looking for. 
 
-Simply click the "Outputs" tab on Mobiflight and add a new configuration line, lets call it for example "Autopilot Heading". Once you have named it, and clicked the "Active" checkbox, open the configuration dialog by clicking the button on the right side, and select "X-Plane DataRef" as the variable type. Paste the dataref path onto the DataRef field, and click "OK".
+Simply click the "Outputs" tab on Mobiflight and add a new configuration line, lets call it for example "Autopilot Heading". Once you have named it, and clicked the "Active" checkbox, open the configuration dialog by clicking the button on the right side, and select "X-Plane DataRef" as the variable type. 
+Click on `Show Preset Code` so that the code box appears, and paste the dataref path into the field, and click "OK".
 
-![image](https://user-images.githubusercontent.com/2587818/171996982-8f181090-a435-4b2f-b539-5541c27c00b2.png)
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/86157512/193364293-fa056a7a-eac8-49e1-bde5-47091c87db4c.png">
 
 With X-plane running, click "Run" on MobiFlight and your autopilot heading should be visible in the "Flight Sim Value" column in the Mobiflight window. You can then configure the "Display" settings on the config item to show the data on a 7-segment display or LCD, like with any flight sim data.
 
-## Writing data into X-Plane
+## Writing data to X-Plane
 This can be done in two ways by:
 * executing Commands and 
 * writing a new value directly to a Dataref. 
@@ -63,7 +68,7 @@ This can be done in two ways by:
 ### Commands
 So we want to adjust the heading bug. We are finding out with Datareftool that the commands that react to the heading bug in the cockpit are `laminar/B738/autopilot/heading_dn` and `laminar/B738/autopilot/heading_up` and it changes when I twist the heading knob in the virtual cockpit. So we set those as the Commands for an encoder for onLeft and onRight events:
 
-![image](https://user-images.githubusercontent.com/2587818/171997832-ef457ae3-7395-418a-9b62-615875ecb400.png)
+<img width="505" alt="image" src="https://user-images.githubusercontent.com/26009570/199269131-b705dff5-e097-47f9-9b73-e1576c2ce94c.png">
 
 OnRight looks essentially the same, but uses the "_up" event of course.
 
@@ -76,7 +81,7 @@ If it is writable, you can define a value for each position using for example a 
 
 This example is also from Zibo 737, from the datarefs text file, and it is writable so we ca do this:
 
-![image](https://user-images.githubusercontent.com/2587818/171999523-a493860e-5abb-4bbc-b61b-01bd50088f14.png)
+<img width="504" alt="image" src="https://user-images.githubusercontent.com/26009570/199268836-473ec6e3-816d-4479-9a14-1c32a3f38316.png">
 
 This example uses a rotary encoder to control the bank angle selector switch. Not completely realistic, but works. That particular bank angle selector has 5 positions with values 0,1,2,3 and 4, so the OnRight value has "if($<4, $+1, 4)" so it adds one with every encoder click towards right, until it reaches the maximum 4. Same for clicking left, and decrementing the value until it reaches 0 which is the minimum.
 
