@@ -66,7 +66,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
 
 ### X-Plane
-* [[Using the native X plane support in MobiFlight]]
+* [[Getting started with XPlane]]
 
 ### Additional information
 * [[FAQ]]
