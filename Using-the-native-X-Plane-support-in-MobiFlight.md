@@ -95,3 +95,6 @@ If you are a XPUIPC user, there is currently no automated way of migrating your 
 * Configs that use an offset that is defined in `XpuipcOffsetConfig.cfg` - in this case, you can look up the DataRef of Command name by looking through your config.
 
 In any case, it will be some work yes, but still quite straight forward to migrate an "FSUIPC Offset" config to a "X-Plane native" config.
+
+### Legacy documentation (XPUIPC)
+In case you would like to still continue using the XPUIPC interface, see the [old how-to guide with more information](https://github.com/MobiFlight/MobiFlight-Connector/wiki/X-Plane---Using-XPUIPC-(DEPRECATED)).
