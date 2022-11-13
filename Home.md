@@ -67,7 +67,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### X-Plane
 * [[Using the native X plane support in MobiFlight]]
-* [[XPUIPCOffsets.cfg Notepad++ plugin]]
 
 ### Additional information
 * [[FAQ]]
