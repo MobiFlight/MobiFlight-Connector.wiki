@@ -98,3 +98,4 @@ In any case, it will be some work yes, but still quite straight forward to migra
 
 ### Legacy documentation (XPUIPC)
 In case you would like to still continue using the XPUIPC interface, see the [old how-to guide with more information](https://github.com/MobiFlight/MobiFlight-Connector/wiki/X-Plane---Using-XPUIPC-(DEPRECATED)).
+You also might be interested in the [[XPUIPCOffsets.cfg Notepad++ plugin]] for editing the config file.
