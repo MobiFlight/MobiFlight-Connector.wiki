@@ -14,6 +14,8 @@ The list of supported boards is loaded by [BoardDefintions.cs](https://github.de
 
 MobiFlight uses WMI to request all connected COM ports. It then iterates over each COM port and checks to see whether the VID/PID for the device connected to the port is listed in one or more board definition files. For a board to be considered at this point its VID/PID *must* match against a VID/PID in at least one board definition file. If it matches against more than one board definition file the first matching file is used (this happens to be alphabetically by board definition file name).
 
+When this process is complete MobiFlight has a list of COM ports that have connected devices that are supported by MobiFlight and a corresponding board definition file for each of those connected COM ports.
+
 This process is done in [MobiFlightCache.cs:getSupportedPorts()](https://github.dev/MobiFlight/MobiFlight-Connector/blob/0b1ecfff66ee3e083a1516db478a3215f8da9f91/MobiFlight/MobiFlightCache.cs#L117). The function contains copious comments to explain in detail what is going on.
 
 This is done in [MobiFlightCache.cs:getSupportedPorts()](https://github.dev/MobiFlight/MobiFlight-Connector/blob/0b1ecfff66ee3e083a1516db478a3215f8da9f91/MobiFlight/MobiFlightCache.cs#L117).
