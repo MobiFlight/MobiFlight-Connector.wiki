@@ -43,4 +43,5 @@
 ## Additional Information
 * [[FAQ]]
 * [[Developer Guide]]
+* [[How board detection and firmware flashing works]]
 * [[Licenses]]
