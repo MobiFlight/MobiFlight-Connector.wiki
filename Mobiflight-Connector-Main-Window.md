@@ -232,16 +232,26 @@ You can also adtivate and deactivate a precondition. Active preconditions are ma
 
 #### Configure Preconditions
 When you select a precondition from the list, you can specify the details of the precondition.
-Use type of** - Defines the type of precondition
+Use type of ** - Defines the type of precondition
+
+* **Config**- You can use the value of another config entry. You can hereby use FSUIPC values from your Flight Simulator as precondition.
+  * **Choose config** - You select the desired config entry from the drop down list
+  * **If current value is** - You select the comparison operator and can define a value.  
+  
+    > **Hint:** The comparison is always performed with the transformed value, the one that you see in the Output Value Column. Hence it is not using the raw value from the FSUIPC Offset. It is also possible to use the expression engine syntax here, where the current value is represented by "$".
+
+* **Variable**- You can access the value of any MobiFlight variable defined in output or input configs.
+  * **Choose variable** - You select the desired variable from the drop down list
+  * **If current value is** - You select the comparison operator and can define a value.  
+  
+    > **Hint:** It is also possible to use the epxession engine syntax here, where the current value is represented by "$".
 
 * **Pin (only for Arcaze)**- the state of a pin, e.g. switch.
-* **Module**- The Arcaze-Modul which shall be used
-* **Pin**- The Pin which is used for evaluation
-* **If current state is** - the value for a successful comparison: On or Off
-* **Config**- You can use the value of another config entry. You can hereby use FSUIPC values from your Flight Simulator as precondition.
-* **Choose config** - You select the desired config entry from the drop down list
-* **If current value is** - You select the comparison operator and can define a value.  Hint:**The comparison is always performed with the transformed value, the one that you see in the Output Value Column. Hence it is not using the raw value from the FSUIPC Offset. It is also possible to use the epxession engine syntax here, where the current value is represented by "$".
-Changes must be always confirmed by hitting "Apply", otherwise they won't be saved.
+  * **Module**- The Arcaze-Modul which shall be used
+  * **Pin**- The Pin which is used for evaluation
+  * **If current state is** - the value for a successful comparison: On or Off
+
+Changes automatically are applied and saved to your config when closing the Wizard with "OK".
 
 ## Input-Config-Wizard
 The Input-Config-Wizard let's you to edit your configuration items for your input devices in a user friendly and convenient way by distributing different aspects of the configuration over different tabs.
@@ -256,9 +266,10 @@ You can open the Input Config Wizard with the following actions:
 
 ### Precondition-Tab
 You can define preconditions which have to be fulfilled so that your configuration is evaluated further. With this, more possibilities come up, like z.B. Multi-Radio-Instrumente, that depending on a switch' position let's you control different instruments with the same rotary switch or encoder. This allows to control e.g COM1, COM2, NAV1, NAV2 oder ADF with a common input device. In combination with the preconditions for outputs you have nice possiblities.
-The precondition panel offers the same option as the panel of the Config Wizard for Outputs.
 
-See this section for further details
+The [precondition panel](#precondition-tab) offers the same option as the panel of the Config Wizard for Outputs.
+
+[See this section](#precondition-tab) for further details
 
 ### Input-Tab
 On the Input-Tab you configure the actions that shall happen when using a defined input device.
