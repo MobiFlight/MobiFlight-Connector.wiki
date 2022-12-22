@@ -32,7 +32,7 @@ els{
 
 This code is executed when the button is released, indicating the end of the short or long press event. We first check the time elapsed to see if it is less than the time limit stored in "L:myTshort". The short press code is executed only if the button has been pressed for less than 0.25 seconds. Since myTshort has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press. So, the code executes the short press command.  
 
-If the time elapsed is longer than the time limit in myTshort, then it was a long press and the "els" clause is executed instead.  Any event can be called in this way.
+If the time elapsed is longer than the time limit in myTshort, then it was a long press and the "els" clause is executed instead.  Any event can be called in this way: read any variable, set Lvars, call H: or K: events, etc.
 
 Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press.
 
