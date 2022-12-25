@@ -19,11 +19,27 @@ We assume you are familiar with how to wire the hardware.  If not, there are oth
 
 **Mobiflight Configuration**
 
-Start/Stop Button input
+**Start/Stop Button input**
 
 On press
 ```
  (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
    l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
       els{ 0 (>L:myChrStart) }
+```
+
+**Reset Button Input**
+
+On press
+```
+(L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
+els{ -1 (>L:myChrTime) } } 
+```
+
+**7-Segment Output Display **
+```
+(L:myChrRun) if{ (E:SIMULATION TIME, second) (L:myChrStart) > if{ 
+   (L:myChrTime) 1 + (>L:myChrTime) 
+   (L:myChrStart) 1 + (>L:myChrStart) } }
+(L:myChrTime)
 ```
