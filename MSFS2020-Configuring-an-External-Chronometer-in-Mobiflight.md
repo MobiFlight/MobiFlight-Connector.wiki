@@ -36,6 +36,7 @@ Notes on the code:
 * If the chronometer has just started myChrTime is equal to -1.  If so, this variable is set to 0.
 * myChrStart is a timer tick of 1 second that stores the time for the next chronometer time update.
 * If the chronometer has been stopped, myChrStart is set to 0.
+* Optional, include the specific aircraft chrono toggle event to sync with the virtual cockpit
 
 **Reset Button Input**
 
@@ -51,6 +52,7 @@ els{ -1 (>L:myChrTime) } }
 Notes on the code:
 * If the chronometer is running (myChrRun is equal to 1, then the running reset is made, only myChrTime is set to 0.
 * If the chronometer is not running, myChrTime is set to -1 to signal that the display should be blank.
+* Optional, include the specific aircraft chrono reset event to sync with the virtual cockpit
 
 **7-Segment Output Display**
 
