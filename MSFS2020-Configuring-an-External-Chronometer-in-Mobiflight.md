@@ -17,3 +17,13 @@ wiring as required
 ```
 We assume you are familiar with how to wire the hardware.  If not, there are other tutorials that cover these details.
 
+**Mobiflight Configuration**
+
+Start/Stop Button input
+
+On press
+```
+ (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
+   l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
+      els{ 0 (>L:myChrStart) }
+```
