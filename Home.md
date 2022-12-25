@@ -50,6 +50,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight]]
 
 ### MSFS2020
+* [[MSFS2020 Configuring an external Chronometer in Mobiflight]]
 * [Adding workarounds to access B: events in MSFS2020 for Mobiflight](http://www.badcasserole.com/adding-workarounds-to-msfs2020-for-mobiflight/)
 * [[MSFS2020 Transponder Keypad and Display on 7-Segment Module]]
 * [[MSFS2020 Short, Long and Double Press Button Configuration]]
