@@ -2,7 +2,7 @@
 
 The purpose of this tutorial is to show how to configure a virtual Chronometer for your Mobiflight panel.  This virtual device will be independent of the virtual cockpit in MSFS2020, but with minor additions, could be made to synchronize with the sim.  However, we will not cover how to do in this document.  We will only focus on the chronometer function: starting, stopping and resetting the timer and displaying minutes and seconds in a 7-segment module.
 
-We will take as model for the behavior of our chronometer the unit found in the FBW A320 aircraft.  The chronometer in this airplane has only two buttons: one for Start/Stop and one for Reset. The Reset button restarts the time count if the timer is running or will turn off the display if the timer is not running (Stop mode).
+We will take as model for the behavior of our chronometer the unit found in the FBW A320 aircraft.  The chronometer in this airplane has only two buttons: one for Start/Stop and one for Reset. The Reset button restarts the time count if the timer is running or will turn off the display if the timer is not running (Stop mode).  The display is of minutes and seconds in a four-digit display.
 
 ![image](https://user-images.githubusercontent.com/86563553/209477688-67cee1e4-8da7-4938-8fa8-1552ef0d8df4.png)
 
