@@ -10,8 +10,8 @@ We will take as model for the behavior of our chronometer the unit found in the 
 
 You will need the following parts to build this chronometer:
 
-1 Mobiflight compatible Arduino board (Mega, Uno, or Pro Micro)
-2 button switches
-1 8-digit 7-segment module (only four digits are required)
-wiring as required
+`1 Mobiflight compatible Arduino board (Mega, Uno, or Pro Micro)`
+`2 button switches`
+`1 8-digit 7-segment module (only four digits are required)`
+`wiring as required`
 
