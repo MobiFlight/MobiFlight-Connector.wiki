@@ -28,7 +28,8 @@ On press
 (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
    l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
    els{ 0 (>L:myChrStart) }
-### here goes the specific aircraft chrono start/stop event ###
+### Here goes the specific aircraft chrono start/stop event ###
+### In the case of FBW A320 it is (>H:A32NX_CHRONO_TOGGLE)  ###
 ```
 Notes on the code:
 * myChrRun is flag that is toggled with each press of the button to signal that the chronometer is running.
