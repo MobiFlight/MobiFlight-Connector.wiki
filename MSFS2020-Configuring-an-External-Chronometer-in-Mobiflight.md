@@ -36,7 +36,7 @@ On press
 els{ -1 (>L:myChrTime) } } 
 ```
 
-**7-Segment Output Display **
+**7-Segment Output Display**
 
 ```
 (L:myChrRun) if{ (E:SIMULATION TIME, second) (L:myChrStart) > if{ 
