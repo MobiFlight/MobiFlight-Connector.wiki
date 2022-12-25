@@ -29,6 +29,11 @@ On press
    l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
       els{ 0 (>L:myChrStart) }
 ```
+Notes on the code:
+myChrRun is flag that is toggled with each press of the button to signal that the chronometer is running.
+If the chronometer has just started myChrTime is equal to -1.  If so, this variable is set to 0.
+myChrStart is a timer tick of 1 second that stores the time for the next chronometer time update.
+If the chronometer has been stopped, myChrStart is set to 0.
 
 **Reset Button Input**
 
@@ -39,6 +44,9 @@ On press
 (L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
 els{ -1 (>L:myChrTime) } } 
 ```
+Notes on the code:
+If the chronometer is running (myChrRun is equal to 1, then the running reset is made, only myChrTime is set to 0.
+If the chronometer is not running, myChrTime is set to -1 to signal that the display should be blank.
 
 **7-Segment Output Display**
 
@@ -50,9 +58,18 @@ els{ -1 (>L:myChrTime) } }
    (L:myChrStart) 1 + (>L:myChrStart) } }
 (L:myChrTime)
 ```
+Notes on the code:
+myChrRun is monitored constantly to detect whether the chronometer is running or not.
+If true, then check if it is time for the 1 second update.  If not, nothing is done.
+If it is time for a time update, myChrTime (the elapsed time value) is incremented by 1.
+The next update time is setup in myChrStart.
+The output value is always set to myChrStart for display.
 
 Transform
 ```
 if($=-1,'    ',Floor($/60%60)*100+$%60)
 ```
+The transform formula checks for a value of -1 to blank the display if true.
+If not equal to -1, then the elapsed time in seconds is parsed into minutes and seconds for the display.
 
+The End.
