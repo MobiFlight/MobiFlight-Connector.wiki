@@ -45,7 +45,8 @@ On press
 ```
 (L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
 els{ -1 (>L:myChrTime) } } 
-### Here goes the specific aircraft chrono Reset event ###
+### Here goes the specific aircraft chrono Reset event  ###
+### In the case of FBW A320 it is (>H:A32NX_CHRONO_RST) ###
 ```
 Notes on the code:
 * If the chronometer is running (myChrRun is equal to 1, then the running reset is made, only myChrTime is set to 0.
