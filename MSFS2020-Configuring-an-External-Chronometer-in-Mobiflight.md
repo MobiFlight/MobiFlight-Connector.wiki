@@ -21,6 +21,8 @@ We assume you are familiar with how to wire the hardware.  If not, there are oth
 
 **Start/Stop Button input**
 
+![image](https://user-images.githubusercontent.com/86563553/209480356-45ce6711-67ba-482d-93bb-5ceec8e9e10d.png)
+
 On press
 ```
  (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
@@ -30,6 +32,8 @@ On press
 
 **Reset Button Input**
 
+![image](https://user-images.githubusercontent.com/86563553/209480346-c46f1cff-cfd4-4fb6-be6c-cdc5a31f6d08.png)
+
 On press
 ```
 (L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
@@ -37,6 +41,8 @@ els{ -1 (>L:myChrTime) } }
 ```
 
 **7-Segment Output Display**
+
+![image](https://user-images.githubusercontent.com/86563553/209480337-4a4c91c2-1d10-4792-83fe-9d59c2d274df.png)
 
 ```
 (L:myChrRun) if{ (E:SIMULATION TIME, second) (L:myChrStart) > if{ 
