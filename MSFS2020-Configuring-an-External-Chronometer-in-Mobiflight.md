@@ -25,9 +25,10 @@ We assume you are familiar with how to wire the hardware.  If not, there are oth
 
 On press
 ```
- (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
+(L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
    l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
-      els{ 0 (>L:myChrStart) }
+   els{ 0 (>L:myChrStart) }
+### here goes the specific aircraft chrono start/stop event ###
 ```
 Notes on the code:
 * myChrRun is flag that is toggled with each press of the button to signal that the chronometer is running.
@@ -43,6 +44,7 @@ On press
 ```
 (L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
 els{ -1 (>L:myChrTime) } } 
+### Here goes the specific aircraft chrono Reset event ###
 ```
 Notes on the code:
 * If the chronometer is running (myChrRun is equal to 1, then the running reset is made, only myChrTime is set to 0.
