@@ -37,6 +37,7 @@ els{ -1 (>L:myChrTime) } }
 ```
 
 **7-Segment Output Display **
+
 ```
 (L:myChrRun) if{ (E:SIMULATION TIME, second) (L:myChrStart) > if{ 
    (L:myChrTime) 1 + (>L:myChrTime) 
