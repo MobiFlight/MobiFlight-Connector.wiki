@@ -15,3 +15,5 @@ You will need the following parts to build this chronometer:
 1 8-digit 7-segment module (only four digits are required)
 wiring as required
 ```
+We assume you are familiar with how to wire the hardware.  If not, there are other tutorials that cover these details.
+
