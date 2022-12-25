@@ -43,3 +43,9 @@ els{ -1 (>L:myChrTime) } }
    (L:myChrStart) 1 + (>L:myChrStart) } }
 (L:myChrTime)
 ```
+
+Transform
+```
+if($=-1,'    ',Floor($/60%60)*100+$%60)
+```
+
