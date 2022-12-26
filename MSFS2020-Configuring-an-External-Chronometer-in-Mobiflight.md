@@ -78,7 +78,7 @@ Create an output config in Mobiflight for the 7-segment display as shown below. 
 Notes on the code:
 * myChrRun is monitored constantly to detect whether the chronometer is running or not.
 * If true, then check if it is time for the 1 second update.  If not, nothing is done.
-* If it is time for a time update, myChrTime (the elapsed time value) is incremented by 1.
+* If it is time for an update, myChrTime (the elapsed time value) is incremented by 1.
 * The next update time is setup in myChrStart.
 * The output value is always set to myChrStart for display.
 
