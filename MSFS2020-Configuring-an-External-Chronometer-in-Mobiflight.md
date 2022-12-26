@@ -65,7 +65,7 @@ Notes on the code:
 
 **7-Segment Output Display**
 
-Create an output config in Mobiflight for the 7-segment display as shown below.
+Create an output config in Mobiflight for the 7-segment display as shown below.  Do not select any preset, as we will be running custom code with this project.
 
 ![image](https://user-images.githubusercontent.com/86563553/209480337-4a4c91c2-1d10-4792-83fe-9d59c2d274df.png)
 
