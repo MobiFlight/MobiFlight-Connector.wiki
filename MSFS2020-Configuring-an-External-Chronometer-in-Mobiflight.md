@@ -12,12 +12,17 @@ You will need the following parts to build this chronometer:
 ```
 1 Mobiflight compatible Arduino board (Mega, Uno, or Pro Micro)
 2 button switches
-1 8-digit 7-segment module (only four digits are required)
+1 8-digit 7-segment max7219 module (only four digits are required)
 wiring as required
 ```
-We assume you are familiar with how to wire the hardware.  If not, there are other tutorials that cover these details.
+We assume you are familiar with how to wire the hardware.  If not, there are other tutorials that cover these details.  Buttons have two legs, one goes to an Arduino pin, the other leg goes to ground.  The 7-segment displays have five pins: VCC goes to the Arduino 5v pin, GND goes to ground, DIN, CS, and CLK go to Arduino pins.  Make a note of which pins you have used to connect buttons and display module.  Any pins can be used.  The only exception being that pin 13 on a Mega or Uno board should not be used for an input device because it has the builtin LED connected there.
+
+Configure the Mobiflight hardware specifying the pins used to connect your hardware.  You will create one hardware config for each button and another config for the LED module.
 
 **Mobiflight Configuration**
+
+Now create one input config for the Start/Stop chronometer button and map it to the first hardware button.  
+Create another input config for the Reset button and map it to the second hardware button.
 
 **Start/Stop Button input**
 
@@ -55,6 +60,8 @@ Notes on the code:
 * Optional, include the specific aircraft chrono reset event to sync with the virtual cockpit
 
 **7-Segment Output Display**
+
+Create an output config in Mobiflight for the 7-segment display as shown below.
 
 ![image](https://user-images.githubusercontent.com/86563553/209480337-4a4c91c2-1d10-4792-83fe-9d59c2d274df.png)
 
