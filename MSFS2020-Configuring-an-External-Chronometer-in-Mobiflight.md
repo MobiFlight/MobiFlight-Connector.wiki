@@ -1,5 +1,3 @@
-### WORK IN PROGRESS -- COME BACK LATER
-
 The purpose of this tutorial is to show how to configure a virtual Chronometer for your Mobiflight panel.  This virtual device will be independent of the virtual cockpit in MSFS2020, but with minor additions, could be made to synchronize with the sim.  However, we will not cover how to do in this document.  We will only focus on the chronometer function: starting, stopping and resetting the timer and displaying minutes and seconds in a 7-segment module.
 
 We will take as model for the behavior of our chronometer the unit found in the FBW A320 aircraft.  The chronometer in this airplane has only two buttons: one for Start/Stop and one for Reset. The Reset button restarts the time count if the timer is running or will turn off the display if the timer is not running (Stop mode).  The display is of minutes and seconds in a four-digit display.
@@ -17,7 +15,7 @@ wiring as required
 ```
 We assume you are familiar with how to wire the hardware.  If not, there are other tutorials that cover these details.  Buttons have two legs, one goes to an Arduino pin, the other leg goes to ground.  The 7-segment displays have five pins: VCC goes to the Arduino 5v pin, GND goes to ground, DIN, CS, and CLK go to Arduino pins.  Make a note of which pins you have used to connect buttons and display module.  Any pins can be used.  The only exception being that pin 13 on a Mega or Uno board should not be used for an input device because it has the builtin LED connected there.
 
-Configure the Mobiflight hardware specifying the pins used to connect your hardware.  You will create one hardware config for each button and another config for the LED module.
+Configure the Mobiflight hardware specifying the pins used to connect your hardware.  You will create one hardware config for each button and another config for the LED module.  Test that your newly connected and configured hardware is detected by Mobiflight by activating the logging mode in Settings and verifying that the log registers when you push the buttons.
 
 **Mobiflight Configuration**
 
@@ -48,9 +46,12 @@ Notes on the code:
 
 **Reset Button Input**
 
+Repeat the same procedure above for the other button configuration.
+
 ![image](https://user-images.githubusercontent.com/86563553/209480346-c46f1cff-cfd4-4fb6-be6c-cdc5a31f6d08.png)
 
-On press
+On Press tab
+
 ```
 (L:myChrRun) if{ 0 (>L:myChrTime) (E:SIMULATION TIME, second) 1 + (>L:myChrStart) } 
 els{ -1 (>L:myChrTime) } } 
