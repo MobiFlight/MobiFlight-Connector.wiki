@@ -28,7 +28,9 @@ Create another input config for the Reset button and map it to the second hardwa
 
 ![image](https://user-images.githubusercontent.com/86563553/209480356-45ce6711-67ba-482d-93bb-5ceec8e9e10d.png)
 
-On press
+On press tab
+In the Input tab, select the Arduino board and the first hardware button config you created previously. In the On Press tab, select Action type is Microsoft Flight Simulator 2020.  You don't need to select any presets, as we will be using custom code in this project.  Check the Show Preset Code box and copy the code below to the code box.
+
 ```
 (L:myChrRun) ! s0 (>L:myChrRun) (L:myChrTime) -1 == if{ 0 (>L:myChrTime) }
    l0 if{ (E:SIMULATION TIME, second) 1 + (>L:myChrStart) }
