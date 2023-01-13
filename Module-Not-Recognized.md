@@ -6,6 +6,9 @@ If you are having problems getting Mobiflight to recognize your supported board 
 
 Mobiflight Connector uses the Arduino board's USB vid/pid (Vendor ID/Product ID) to identify the type of board that is connected.  These codes are supposed to be unique and each product manufacturer should ideally, request a new vid/pid for their USB connected product.  Unfortunately, this not always happens.  In particular, Chinese clones of Arduino boards, have become quite popular for Mobiflight use, due to their relative low prices and complete compatibility with their original counterparts.  The problem is that these boards use a different chip for USB communications, called a CH340, which totally works for its intended purpose, but it reports the same vid/pid (vid 1A86/pid 7523) in the case of clone Mega, Uno, or Nano boards.  This condition makes it impossible for Mobiflight to tell them apart, when first connected.  
 
+**UPDATE JAN 13 2023**
+**As of Mobiflight version 9.6.0, the board detection has been improved to recognize the ambiguous VID/PID codes of the CH340 chip used in Chinese clones of the Mega, Uno and Nano boards.  If the CH340 VID/PID is detected, you now have the option of manually selecting which board firmware version to install.**
+
 We should also mention that some duplicate vid/pid codes have also been detected for FTDI chips.
 
 When an ambiguous vid/pid code is detected, Mobiflight will assume the connected board is a type Mega 2560 board.  In the past, this was not a problem because the support for other smaller boards like Uno and Pro Micro, was only experimental.  Since late 2021, the support for Uno and Pro Micro boards was made official and the issue is now commonly encountered with Uno and Nano clone boards.
