@@ -25,17 +25,19 @@ Software:
 
 ## Data Elements to be Used
 Here are the data elements we'll need to create our composite display. Each one will be explained in more detail in the Implementation section below. We're going to be placing different sources of data into specific LED characters within the same LED module.
-| Logical Element | SimConnect Variable | Transform | Comparison Settings | Usage | LED Range | Precondition |
+| Logical Element | SimConnect Variable | Transform | Comparison Settings<sub>1</sub> | Usage | LED Range | Precondition |
 | --- | --- | --- |  --- |  --- |  --- | --- |
 | V/S Rate | (L:A32NX_AUTOPILOT_VS_SELECTED) | Abs($/100) | | Sim value for V/S | 2-3 | V/S is Managed = 0 |
-| V/S Rate (Dashes) | | | Literal "--" | Sim value for V/S | 2-3 | V/S is Managed = 1 |
-| V/S Small Zeros | | | Literal "oo" | Two lower case o's (not zeros) | 4-5 | V/S is Managed = 0 |
-| V/S Small Zeros (Dashes) | | | Literal "--" | Placeholder when V/S is Managed | 4-5 | V/S is Managed = 1 |
-| V/S Sign | | | Conditional literal "-" | Indicates when a V/S rate is negative | 1 | V/S is Managed = 0 |
-| V/S Sign (Dashes) | | | Literal "-" | Placeholder when V/S is Managed | 1 | V/S is Managed = 1 |
+| V/S Rate (Dashes) | | | Literal '--' | Sim value for V/S | 2-3 | V/S is Managed = 1 |
+| V/S Small Zeros | | | Literal 'oo' | Two lower case o's (not zeros) | 4-5 | V/S is Managed = 0 |
+| V/S Small Zeros (Dashes) | | | Literal '--' | Placeholder when V/S is Managed | 4-5 | V/S is Managed = 1 |
+| V/S Sign | | | Conditional literal '-' | Indicates when a V/S rate is negative | 1 | V/S is Managed = 0 |
+| V/S Sign (Dashes) | | | Literal '-' | Placeholder when V/S is Managed | 1 | V/S is Managed = 1 |
 | V/S is Managed | (L:A32NX_FCU_VS_MANAGED) | | | Indicates is the FCU is managing our V/S | | |
 
-Important: We can't use a single instance of the dashes placeholder ("------") for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
+<sub>1</sub>The literal values *must* include the single quotes (e.g. '--') to prevent excessive error messages in the MobiFlight Connector console when debugging.
+
+Important: We can't use a single instance of the dashes placeholder ('------') for all characters due to the behavior of MobiFlight preconditions. We need to have a value/placeholder pair for each range of LEDs (i.e. "V/S Rate" and "V/S Rate (Dashes)")
  
 # Implementation
 We'll walk through the initial setup process and a few item mappings.
@@ -61,7 +63,7 @@ This is a good time to check that your display is functional, it displays the th
 ## V/S Negative Sign
 Now let's create a new Mapping with the description "V/S Sign". For this mapping, use the SimConnect "(L:A32NX_AUTOPILOT_VS_SELECTED)" once again. Under the Compare tab, display a negative sign if the value is less than zero, otherwise a blank string value of one space " " without the quotes. (You can see that there's a blank space entered into the "else set to" field directly before the cursor in the following screenshot)
 
-![image](https://user-images.githubusercontent.com/2242776/127075140-3403f069-239e-4f15-8bcc-73e6c62449a8.png)
+![image](https://user-images.githubusercontent.com/2242776/218183528-529b01bc-4281-428e-b704-7f31f6fe561e.png)
 
 Under the Display tab, specify digit 1 for the position.
 
@@ -71,7 +73,7 @@ You can now test that the negative sign appears appropriately in position one wh
 ![image](https://user-images.githubusercontent.com/2242776/127075512-344b0c27-7c24-4934-af0e-598ed590dfa7.png)
 
 ## Small Zeros
-This is an easy one. Create a new Mapping, "V/S Small Zeros", choose SimConnect as the Variable Type, but don't specify any variable, since we're going to show a literal value. Under the "Compare" tab, change the "Comparison Settings" to display "oo" (two lower case o letters from the alphabet) if the "current value is" equal to zero (always true in this case).
+This is an easy one. Create a new Mapping, "V/S Small Zeros", choose SimConnect as the Variable Type, but don't specify any variable, since we're going to show a literal value. Under the "Compare" tab, change the "Comparison Settings" to display 'oo' (two lower case o letters from the alphabet) if the "current value is" equal to zero (always true in this case).
 
 ![image](https://user-images.githubusercontent.com/2242776/127075897-2b673d95-9ef3-4c19-93ee-3e64eb8b70c7.png)
 
@@ -96,7 +98,7 @@ Edit the "V/S Rate" mapping, and add a precondition to only process the mapping 
 
 ![image](https://user-images.githubusercontent.com/2242776/127076907-d31ede22-7fd6-423a-9bc7-cbd105eee406.png)
 
-Now we pair it with a literal "--" value (two dashes, since the field we're going to replace is two digits long). Create a new mapping, "V/S Rate (Dashes)", SimConnect type with no Variable specified, using the same "comparison" trick shown above (for the small zeros) to display two dashes:
+Now we pair it with a literal '--' value (two dashes, since the field we're going to replace is two digits long). Create a new mapping, "V/S Rate (Dashes)", SimConnect type with no Variable specified, using the same "comparison" trick shown above (for the small zeros) to display two dashes:
 
 ![image](https://user-images.githubusercontent.com/2242776/127076704-7643928d-aa3b-4582-9b3c-cf1d85160886.png)
 
