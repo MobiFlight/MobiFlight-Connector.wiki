@@ -39,6 +39,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Tutorial Setting up 7-segment LED modules with SimConnect Events]]
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
 * [[How to Directly Drive x.27 or x.40 Stepper Motors]]
+* [[Using-the-TB6600-stepper-motor-driver-in-MobiFlight]]
 * [Using Stepper Motor with Mobiflight (Captain Bob)](https://www.youtube.com/watch?v=62EG17zYyzs&t=80s&ab_channel=CaptainBob-FlightSimulation)&nbsp; <a href="https://www.youtube.com/watch?v=62EG17zYyzs"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
