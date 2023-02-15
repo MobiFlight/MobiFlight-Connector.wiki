@@ -6,4 +6,4 @@ This wiki page is pretty sparse, but it exists to note down that this way seems 
 
 ![image](https://user-images.githubusercontent.com/2587818/218670689-584de52c-0829-446f-b497-6908ba568790.png)
 
-In MobiFlight, use "EasyDriver" mode for setting up the stepper device pins. This mode will be selectable from MobiFlight 9.7 onwards, if you are reading this before 9.7, the beta version has the functionality to choose stepper connection mode.
+In MobiFlight, use "EasyDriver" mode for setting up the stepper device pins. This mode is selectable from MobiFlight 9.7 onwards.
