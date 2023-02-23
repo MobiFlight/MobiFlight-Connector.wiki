@@ -5,6 +5,8 @@ MobiFlight 8.3.0 introduced support for analog input (potentiometers).
 
 ## Schematic
 ![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
+![image](https://user-images.githubusercontent.com/86563553/220971194-11a10e8d-c7ca-4b30-ba88-921e581f566d.png)
+
 ## Device configuration
 On this example i use a mega2560.<BR/>
 ![](https://connectoo.fr/mf/tuto-pot2.png)
