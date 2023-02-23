@@ -9,7 +9,7 @@ MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This all
 
 
 ## Device configuration
-On this example i use a mega2560.<BR/>
+On this example, the picture is for a Uno board, but any supported board will work.<BR/>
 ![](https://connectoo.fr/mf/tuto-pot2.png)
 ## MobiFlight configuration
 Add new input on MobiFlight and edit it.<BR />
