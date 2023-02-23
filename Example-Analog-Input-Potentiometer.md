@@ -3,7 +3,7 @@ WORK IN PROGRESS - SORRY
 # Analog Input Potentiometer
 This function is avaible since MobiFlight BETA 8.2.0.5
 ## Schematic
-![](https://connectoo.fr/mf/tuto-pot.png)
+![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
 ## Device configuration
 On this example i use a mega2560.<BR/>
 ![](https://connectoo.fr/mf/tuto-pot2.png)
