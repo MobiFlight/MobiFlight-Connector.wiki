@@ -1,7 +1,7 @@
 WORK IN PROGRESS - SORRY
 
 # Analog Input Potentiometer
-MobiFlight 8.3.0 introduced support for analog input (potentiometers).
+MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This allows us to use potentiometers to send axis type inputs to the simulator like flaps, elevator, rudder, aileron, trims, throttle, sound volume controls, lighting brightness controls, etc.
 
 ## Schematic
 ![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
