@@ -1,3 +1,5 @@
+WORK IN PROGRESS - SORRY
+
 # Analog Input Potentiometer
 This function is avaible since MobiFlight BETA 8.2.0.5
 ## Schematic
