@@ -51,7 +51,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight]]
 
 ### MSFS2020
-* [How To Assign Honeycomb Bravo Buttons To The FBW A320 - JPGame](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
+* [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
 * [[MSFS2020 Configuring an External Chronometer in Mobiflight]]
 * [Adding workarounds to access B: events in MSFS2020 for Mobiflight](http://www.badcasserole.com/adding-workarounds-to-msfs2020-for-mobiflight/)
 * [[MSFS2020 Transponder Keypad and Display on 7-Segment Module]]
