@@ -88,4 +88,4 @@ and of course a component such as a 74HCT4067 multiplexer.
 **Important considerations about multiplexed devices:**  
 In the previous schematic, it is apparent that – for a reasonably pin-efficient architecture – the devices to be multiplexed that have a common interface must be able to share driver pins (all but the one which is routed by the Mux). In Mobiflight, this implies that the **issue of having sharable lines** would have to be resolved beforehand.
 
-*By Giorgio Croci Candiani (GioCC) for Mobiflight - v2.0 - 2023-03-15*
+*v2.0 - 2023-03-15 by Giorgio Croci Candiani (@GioCC) for Mobiflight*
