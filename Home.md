@@ -49,6 +49,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Mobiflight Connector BETA version installation]]
 * [Using Third Party Arduino Based Hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 * [[Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight]]
+* [[Key Matrix with standard MobiFlight and Multiplexers]]
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
@@ -70,6 +71,9 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### X-Plane
 * [[Getting started with XPlane]]
+
+### Technical info
+* [[Generics about Multiplexers in MobiFlight]]
 
 ### Additional information
 * [[FAQ]]
