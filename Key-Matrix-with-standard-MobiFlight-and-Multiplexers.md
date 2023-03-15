@@ -57,4 +57,4 @@ Of course this might not seem the fully optimal solution, because:
 
 However, this solution is __immediately available with the current MobiFlight version__ (possibly increasing the number of configurable multiplexers, if a larger matrix is required), and some preliminary tests seem to have shown a satisfying performance.
 
-_v1.0 - (C) 2022 Giorgio Croci Candiani (@GioCC) for Mobiflight_
+*v1.0 - 2023-03-15 by Giorgio Croci Candiani (@GioCC) for Mobiflight*
