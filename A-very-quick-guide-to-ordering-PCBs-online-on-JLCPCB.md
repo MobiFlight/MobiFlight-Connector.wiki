@@ -1,6 +1,6 @@
-# A very quick guide to ordering PCBs online on [JLCPCB](https://jlcpcb.com/)
-
 __Disclaimer:__ ___Neither the author nor MobiFlight are affiliated or associated with JLCPCB; we just often use their service as satisfied customers. There are several other PCB fabrication services that may be more suitable to your requirements or preferences; it's up to you to choose. The steps for ordering should be similar to those described below; however, we can't guarantee that they apply exactly.___
+
+Link to [JLCPCB](https://jlcpcb.com/) online store.
 
 _This infomation is current as of March 2023._
 
