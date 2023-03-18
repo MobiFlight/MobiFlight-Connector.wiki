@@ -14,7 +14,6 @@
 <h2>This is what you need for the tutorial</h2>
 
 <p>The following things are needed to go through this tutorial:</p>
-<p>Die folgende Dinge benötigst Du für dieses Tutorial:</p>
 <ul>
 <li>Most current version of MobiFlight Connector</li>
 <li>A Arduino Mega 2560 with most current MobiFlight Firmware</li>
