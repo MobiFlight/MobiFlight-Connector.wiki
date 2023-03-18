@@ -50,6 +50,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Mobiflight Connector BETA version installation]]
 * [Using Third Party Arduino Based Hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 * [[Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight]]
+* [[Beginner's guide to input multiplexers]]
 * [[Key Matrix with standard MobiFlight and Multiplexers]]
 
 ### MSFS2020
