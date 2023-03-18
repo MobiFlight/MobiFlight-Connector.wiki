@@ -1,7 +1,3 @@
-# Generics about multiplexers (MUX) in MobiFlight
-
-## What this document is for
-
 This documents aims to explain the basics on how multiplexers work, and how they can be (or already are) managed in Mobiflight.
 
 ## What multiplexers are ("MUXes" for friends)
