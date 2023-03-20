@@ -52,8 +52,10 @@ This is how it is connected:
 
 __Data__, __S0__, __S1__, __S2__, and __S3__ can be any available pins on the Arduino; as always, it is recommended to __avoid pin D13__ (connected to the onboard LED) to prevent malfunction issues.  
 _To add more than one multiplexer module_, only one additional pin is required for each (the respective "Data" pin); __selector pins S0... S3 are shared between all multiplexer modules__.
+**Currently**, there's a **limit of 4 multiplexers for the Arduino Mega and RaspberryPi Pico, and 3 for the other Arduinos**; however this is mostly an arbitrary limit that can be increased (and will likely be soon).
 
 ___Some important notes___:
+- There is no such thing as a "daisy chain", or series, connection for multiplexers: rather, they are connected in parallel, sharing the four selector lines and using just one more reserved pin each for their output (i.e. Arduino input).
 - As inputs, multiplexers draw very little current; their __power supply__ (5V and GND terminals) can therefore be __connected directly to the Arduino board__.
 - The __EN__ terminal must be connected to GND (directly or through a resistor) for the device to be enabled.  
 __On breakout boards, a 10k resistor is already mounted for this purpose__, but keep it in mind if you happen to be using the "naked" component.
