@@ -45,3 +45,6 @@
 * [[Developer Guide]]
 * [[How board detection and firmware flashing works]]
 * [[Licenses]]
+## Firmware
+* [[Memory Consumption]]
+* [[Time Consumption]]
