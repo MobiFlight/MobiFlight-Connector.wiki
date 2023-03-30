@@ -18,7 +18,7 @@
 
 *) Pico (measurements from month ago)
 
-# Readin time for Encoders:
+# Reading time for Encoders:
 
 * 1ms: actual status, works with only very very less detection of wrong direction for fast turning
 * 2ms: very less detection of wrong direction for fast turning -> OK
