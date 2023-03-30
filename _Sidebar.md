@@ -48,3 +48,4 @@
 ## Firmware
 * [[Memory Consumption]]
 * [[Time Consumption]]
+* [[Buttons]]
