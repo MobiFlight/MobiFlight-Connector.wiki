@@ -1,4 +1,4 @@
-## DISCLAIMER: Midi support still work in progress
+## DISCLAIMER: Midi support not yet released
 
 ## Supported midi boards
 MobiFlight currently contains ready to use configurations for the following midi boards:
