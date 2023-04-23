@@ -51,7 +51,8 @@ LED Mode should be set to “External”. Instructions:
 Just take care that you are in the standard octave.
 
 ## Intech EF44
-Download and install [Grid Editor](Intech EF44)
+Download and install [Grid Editor](Intech EF44).
+
 Save [[EF44 Profile]] to a json file like "Mobiflight-SessionProfile.json" and load in editor.
 
 
