@@ -1,0 +1,52 @@
+## DISCLAIMER: Midi support still work in progress
+
+## Supported midi boards
+MobiFlight currently contains ready to use configurations for the following midi boards:
+
+* [Behringer X-TOUCH MINI](https://www.behringer.com/product.html?modelCode=P0B3M)
+* [Akai MPD218](https://www.akaipro.com/mpd218)
+* [KORG nanoKONTROL2](https://www.korg.com/us/products/computergear/nanokontrol2/)
+* [Akai MPK MINI PLAY](https://www.akaipro.com/mpk-mini-play-mpkminiplay)
+
+Some midi boards require some minor changes in their device configuration which usually can be done with a configuration software from the vendor.
+
+## Behringer X-TOUCH MINI
+Download X-Touch Editor from [Behringer Website](https://www.behringer.com/product.html?modelCode=P0B3M). Software -> Editor for Windows V1.21. Or try this direct [Link](https://mediadl.musictribe.com/download/software/behringer/X-TOUCH/X-TOUCH-EDITORv1-21.zip). Extract and run.
+
+The Encoders need to be set to “Relative2” Mode. Instructions:
+
+* GLOBAL → Get A
+* ENCODERS → Bottom Section → Set all “MIN VALUE” to Relative2
+* GLOBAL → Dump A
+* GLOBAL → Get B
+* ENCODERS → Bottom Section → Set all “MIN VALUE” to Relative2
+* GLOBAL → Dump B
+
+![xtoucheditor](https://user-images.githubusercontent.com/26673978/233827818-8d47b9ad-5d73-4c0b-a0e4-0d8ebc388198.png)
+
+## Akai MPD218
+Download and Install [MPD218 Editor](https://cdn.inmusicbrands.com/akai/attachments/MPD218/MPD218_Editor_v1.0.8.exe)
+
+The Knobs need to be set to “INC/DEC 2” Mode. Instructions:
+
+* File → Load From Hardware
+* Set all Knobs to TYPE: INC/DEC 2
+* File → Send To Hardware
+
+![mpd218knobs](https://user-images.githubusercontent.com/26673978/233827928-8d550bcd-52bf-4d52-9cd7-d77e537b03a8.png)
+
+## KORG nanoKONTROL2
+Download and install KORK KONTROL Editor. [KORG KONTROL Editor](https://www.korg.com/us/support/download/software/0/159/1354/)
+
+LED Mode should be set to “External”. Instructions:
+
+* Communication → Receive Scene Data
+* CONTROL → Common→ LED Mode: External
+* Communication → Write Scene Data
+
+![korgled](https://user-images.githubusercontent.com/26673978/233828009-6f49ef73-3066-47cd-b29b-043d85166f2b.png)
+
+## Akai MPK MINI PLAY
+Just take care that you are in the standard octave.
+
+
