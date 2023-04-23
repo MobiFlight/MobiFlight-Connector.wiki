@@ -7,6 +7,7 @@ MobiFlight currently contains ready to use configurations for the following midi
 * [Akai MPD218](https://www.akaipro.com/mpd218)
 * [KORG nanoKONTROL2](https://www.korg.com/us/products/computergear/nanokontrol2/)
 * [Akai MPK MINI PLAY](https://www.akaipro.com/mpk-mini-play-mpkminiplay)
+* [Intech EF44](https://intech.studio/shop/modules/ef44)
 
 Some midi boards require some minor changes in their device configuration which usually can be done with a configuration software from the vendor.
 
@@ -48,5 +49,10 @@ LED Mode should be set to “External”. Instructions:
 
 ## Akai MPK MINI PLAY
 Just take care that you are in the standard octave.
+
+## Intech EF44
+Download and install [Grid Editor](Intech EF44)
+Save [[EF44 Profile]] to a json file like "Mobiflight-SessionProfile.json" and load in editor.
+
 
 
