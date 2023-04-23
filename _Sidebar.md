@@ -5,6 +5,7 @@
 * [[MobiFlight Connector Files Structure]]
 * [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
+* [[Midi Board Setup]]
 ## User Interface
 * [[MobiFlight Connector How does it work]]
 * [[Mobiflight Connector Main Window]]
