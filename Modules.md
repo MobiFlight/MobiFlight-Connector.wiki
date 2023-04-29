@@ -15,7 +15,7 @@ The following arduino modules are currently supported:
 > Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.
 ### Experimental modules
 
-    * Raspberry Pi Pico (MobiFlight 9.7)
+* Raspberry Pi Pico (MobiFlight 9.7)
 
 ### Not supported modules
 
