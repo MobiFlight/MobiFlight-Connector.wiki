@@ -40,7 +40,7 @@
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
 ## X-Plane
-* [[Using the native X plane support in MobiFlight]]
+* [[Getting started with XPlane]]
 ## Additional Information
 * [[FAQ]]
 * [[Developer Guide]]
