@@ -1,36 +1,64 @@
-<div class="ce_text col-md-10">
+## Compatible Arduino Modules
 
-<h2>Supported modules</h2>
-<p>The following arduino modules are currently supported:</p>
-<ul>
-<li><a target="_blank" href="http://arduino.cc/de/Main/ArduinoBoardMega2560">Arduino Mega 2560 R3</a> or compatible board</li>
-<li><a target="_blank" href="https://www.amazon.com/SongHe-ATMEGA2560-16AU-Pinheaders-Compatible-Mega2560/dp/B07TGF9VMQ/ref=sr_1_2?dchild=1&amp;keywords=mega+pro+mini&amp;qid=1608487815&amp;sr=8-2">Arduino Mega Pro Mini</a>&nbsp;or compatible board</li>
-<li><a target="_blank" href="https://www.sparkfun.com/products/12640">Sparkfun Pro Micro</a> or compatible board</li>
-<li><a target="_blank" href="https://store-usa.arduino.cc/products/arduino-uno-rev3">Arduino Uno</a> or compatible board</li>
-</ul>
-<p class="alert alert-info">Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.</p>
-<h2>Experimental modules</h2>
-</ul>
-<ul>
-<li><a href="https://www.arduino.cc/en/Guide/ArduinoMini">Arduino Mini</a>&nbsp;- not available anymore</li>
-<li><a href="https://store.arduino.cc/arduino-micro">Arduino Micro</a></li>
-<li><a href="https://store.arduino.cc/usa/arduino-pro-mini">Arduino Pro Mini</a></li>
-<li><a href="https://store.arduino.cc/arduino-nano?queryID=undefined">Arduino Nano</a></li>
-<li><a href="https://store.arduino.cc/arduino-leonardo-with-headers">Arduino Leonardo</a></li>
-<li>any other Arduino module not on the list (see Supported Modules)</li>
-</ul>
-</div>
-<h2>modules drivers</h2>
-Before Mobiflight can see modules, you need to install the driver corresponding to your board.
-<li><b>Originals Arduino Boards</b></li>
-You need to install Arduino IDE --> <a href="https://www.arduino.cc/en/software">DOWNLOAD</a><BR />
-<li><b>Chineses boards with CH340G</b></li>
-You need to install CH340G driver --> <a href="http://www.wch.cn/download/CH341SER_ZIP.html">DOWNLOAD</a>
-<p>
-<p>
-In general, you can use all available I/O pins as digital pins.
-<p>Analog pins are required to connect analog input devices like potentiometers.
-<p>Pins 0 and 1 cannot be used in Mega and Uno boards, because they are used for USB port communication.
-However, these pins 0 and 1 can be used in the Pro Micro board.
-<p>Mobiflight can control the PWM function in PWM enabled pins.
-</p>
+There is a wide range of Arduino module types available on the market, but not all modules are supported by MobiFlight. Please use the following information to make the right choice when buying an arduino module. Especially, take a look at the list of boards that are not supported - names of the Arduino boards are sometimes very similar, so double-check that when ordering your board.
+
+### Supported modules
+
+The following arduino modules are currently supported:
+
+* [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) or compatible board
+* [Arduino Mega Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-1) or compatible board
+* [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) or compatible board
+* [Arduino Nano](https://docs.arduino.cc/hardware/nano) or compatible board
+* [Arduino Pro Micro](https://shop.mobiflight.com/product/arduino-pro-micro-micro-usb) or compatible board
+
+> Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.
+### Experimental modules
+
+    * Raspberry Pi Pico (MobiFlight 9.7)
+
+### Not supported modules
+
+The following are not supported but might have a very similar sounding name, so don't confuse them by accident.
+
+* [Arduino Mini](https://www.arduino.cc/en/Guide/ArduinoMini) - not available anymore
+* [Arduino Micro](https://store.arduino.cc/arduino-micro)
+* [Arduino Pro Mini](https://store.arduino.cc/usa/arduino-pro-mini)
+* [Arduino Leonardo](https://store.arduino.cc/arduino-leonardo-with-headers)
+* any other Arduino module not on the list (see Supported Modules)
+
+## Installation
+
+> Connect, install arduino driver, start Mobiflight Connector, Upload Mobiflight Firmware, use it - it's so easy!
+
+Complete the following steps for a successful installation:
+
+* Connect the Arduino Board via an USB cable - directly at the PC or preferrably on your USB Hub with external power supply
+* If it is your first arduino board, you have to install the Driver for Windows so that the board is recognized.
+* Now start MobiFlight Connector
+* The arduino board will be detected as a compatible board
+* Upload the MobiFlight Firmware to your Arduino board with the built-in Upload function of Mobiflight Connector
+* Congratulations! - You now have your own MobiFlight Board
+
+After having uploaded the MobiFlight Firmware you can configure the module according to your needs. Go to "Extras" > "Settings" > "MobiFlight Modules" - or - click "MobiFlight Modules" on the toolbar.
+
+## Download driver for Windows
+
+> For Windows 10, the generic Arduino Uno & Mega Driver is already inculded and your Arduino should be detected correctly.
+CH-340 based chipsets
+
+Many of the Arduino Mega clones these days come with a different chipset, namely CH-340. These modules will not be automatically detected correctly by Windows and also won't show in MobiFlight. You will have to install the CH-340 chipset drivers manually.
+
+So, if you have a CH-340 based Arduino, [follow the tutorial for the CH-340 driver installation on the SparkFun website](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all).
+FTDI based chipsets
+
+If your Arduino is still not correctly detected by Windows and still doesn't show in MobiFlight, chances are that it is using a different chipset based on FTDI. You can verify by opening Device Manager, and check the information for your board (it should show a yellow excalmation mark). The properties will likely mention FTDI in one of the sections.
+
+So if you have a FTDI chipset based Arduino, [follow the tutorial for the FTDI driver installation on the SparkFun website.](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all)
+Older Windows Versions
+
+First of all, consider upgrading your older windows version to Win10. If you still have to stick to your older version, the necessary driver is part of the Arduino Software which you can [download at Arduino.cc-page directly](http://arduino.cc/en/Main/Software) werden.
+
+The installation of the driver is also documented on the [official arduino website](http://arduino.cc/de/Guide/Windows#toc4)
+
+Again, do yourself a favor and consider upgrading your Windows installation as soon as possible.
