@@ -69,11 +69,12 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
 * [MSFS2020 Hubhop online events and variables database](https://hubhop.mobiflight.com/#/)
 * [MSFS2020 Hubhop Tools - Potentiometer RPN code generator](https://hubhop.mobiflight.com/tools/)
-### Mobiflight Liveries
-* [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
 
 ### X-Plane
 * [[Getting started with XPlane]]
+
+### Mobiflight Liveries
+* [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
 
 ### Technical info
 * [[Generics about Multiplexers in MobiFlight]]
