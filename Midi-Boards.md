@@ -66,7 +66,7 @@ Save [[EF44 Profile]] to a json file like "Mobiflight-SessionProfile.json" and l
 
 ## Create configuration for new midi board
 
-Main midi messages are CC (Control Change) and NoteOn/NoteOff. Each message has a channel number, id and a value. Without a configuration file Note and CC messages are mapped to Button press. To examine the default mapping activate logging in MobiFlight via `File->Settings->Logging:Enabled.` Each message shows with two numbers in pattern CHANNEL_ID. For example CC 1_50 show a Control Change message with id 50 and channel number 1.
+Main midi messages are CC (Control Change) and NoteOn/NoteOff. Each message consists of a channel number, id and a value. Without a configuration file Note and CC messages are mapped to Button press. To examine the default mapping, activate logging in MobiFlight via `File->Settings->Logging:Enabled.` Each message shows in a pattern like CHANNEL_ID. For example CC 1_50 is a Control Change message with id 50 and channel number 1.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/1cf2491c-313d-4c17-b70e-aa0f83db4157)
 
