@@ -1,0 +1,9 @@
+# work in progress
+
+
+![A4988-Arduino-stepper-motor-wiring-schematic-diagram-pinout-1-1024x551](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/92a81ade-1497-4495-8e9a-7d10840a9724)
+
+![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
+
+![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
+
