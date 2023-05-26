@@ -11,3 +11,5 @@
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
+
+![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
