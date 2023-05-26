@@ -7,3 +7,7 @@
 
 ![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
 
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
