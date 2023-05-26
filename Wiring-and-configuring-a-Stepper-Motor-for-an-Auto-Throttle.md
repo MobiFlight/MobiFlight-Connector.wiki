@@ -13,3 +13,6 @@
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
 
 ![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
+
+![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
+
