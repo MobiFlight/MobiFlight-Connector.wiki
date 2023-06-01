@@ -56,11 +56,13 @@ WIRING DIAGRAM FOR THE MOTOR
 
 The stepper motor should include a cable to connect it. The cable connectors were supposed to match the connector in the A4988 2B, 2A, 1B and 1A pins.  During the motor first tests it became evident that this was not correctly wired, as the motor vibrated and moved erratically.  The correct wiring is as detailed below:
 
-`  A4988     COILS   STEPPER`
-    `2B -----> A+ ----> A `
-    `2A -----> A- ----> C`
-    `1B -----> B+ ----> B`
-    `1A -----> B- ----> D`
+```
+  A4988     COILS   STEPPER
+    2B -----> A+ ----> A 
+    2A -----> A- ----> C
+    1B -----> B+ ----> B
+    1A -----> B- ----> D
+```
 
 In my case, the two middle wires had to be inverted. I tested for continuity on the stepper pins to ascertain that pins A-C and pins B-D were on the same coil. Further investigation on the stepper motors pinout diagrams has revealed that there are several possible pin arrangements, so you should check your stepper manufacturer datasheet to make sure you have the correct pin order.
 
