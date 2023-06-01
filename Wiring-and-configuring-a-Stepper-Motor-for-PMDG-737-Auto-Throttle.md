@@ -1,5 +1,6 @@
 # work in progress
 
+![breadboard diagram](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7f17afd2-f07e-4c12-8732-a0f3fb4e913f)
 
 ![A4988-Arduino-stepper-motor-wiring-schematic-diagram-pinout-1-1024x551](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/92a81ade-1497-4495-8e9a-7d10840a9724)
 
