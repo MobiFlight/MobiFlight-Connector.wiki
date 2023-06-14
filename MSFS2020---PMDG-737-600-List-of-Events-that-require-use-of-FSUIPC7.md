@@ -7,6 +7,8 @@ In order to use FSUIPC7 with PMDG 737-600, you must activate PMDG SDK data broad
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6c1b2a39-3575-479f-86cf-38c0229c9fdc)
 
+*LIST OF EVENTS
+
 1. Overhead Electrical panel Meter Display top line: Offset 0x64BC char(13) 
 
 2. Overhead Electrical panel meter display bottom line: Offset 0x64C9 char(13)
@@ -41,7 +43,16 @@ In order to use FSUIPC7 with PMDG 737-600, you must activate PMDG SDK data broad
 
 17. Glareshield Right Six Pack led AIR COND: Offset 0x65B3 int(1)
 
-18. MIP AFSD
+18. MIP AFDS leds A/P RST red: Offset 0x65F1 (left) int(1), 0x65F2 (right) int(1)
+
+19. MIP AFDS leds A/P RST amber: Offset 0x65F3 (left) int(1), 0x65F4 (right) int(1)
+
+20. MIP AFDS leds A/T RST red: Offset 0x65F5 (left) int(1), 0x65F6 (right) int(1)
+
+21. MIP AFDS leds A/T RST amber: Offset 0x65F7 (left) int(1), 0x65F8 (right) int(1)
+
+22. MIP AFDS leds FMC RST amber: Offset 0x65F9 (left) int(1), 0x65FA (right) int(1)
+
 
 
 
