@@ -44,15 +44,15 @@ Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, y
 
 17. Glareshield Right Six Pack led AIR COND: Offset 0x65B3 int(1)
 
-18. MIP AFDS leds A/P RST red: Offset 0x65F1 (left) int(1), 0x65F2 (right) int(1)
+18. MIP AFDS leds A/P P/RST red: Offset 0x65F1 (left) int(1), 0x65F2 (right) int(1)
 
-19. MIP AFDS leds A/P RST amber: Offset 0x65F3 (left) int(1), 0x65F4 (right) int(1)
+19. MIP AFDS leds A/P P/RST amber: Offset 0x65F3 (left) int(1), 0x65F4 (right) int(1)
 
-20. MIP AFDS leds A/T RST red: Offset 0x65F5 (left) int(1), 0x65F6 (right) int(1)
+20. MIP AFDS leds A/T P/RST red: Offset 0x65F5 (left) int(1), 0x65F6 (right) int(1)
 
-21. MIP AFDS leds A/T RST amber: Offset 0x65F7 (left) int(1), 0x65F8 (right) int(1)
+21. MIP AFDS leds A/T P/RST amber: Offset 0x65F7 (left) int(1), 0x65F8 (right) int(1)
 
-22. MIP AFDS leds FMC RST amber: Offset 0x65F9 (left) int(1), 0x65FA (right) int(1)
+22. MIP AFDS leds FMC P/RST amber: Offset 0x65F9 (left) int(1), 0x65FA (right) int(1)
 
 23. IRS Display Left: Offset 0x642E Byte(7) string zero terminated.
 
