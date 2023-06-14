@@ -54,7 +54,11 @@ Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, y
 
 22. MIP AFDS leds FMC RST amber: Offset 0x65F9 (left) int(1), 0x65FA (right) int(1)
 
+23. IRS Display Left: Offset 0x642E Byte(7) string zero terminated.
 
+24. IRS Display Right: Offset 0x6435 Byte(8) string zero terminated.
+
+25. AFS - Autothrottle servos connected: Offset 0x643E 
 
 
 
