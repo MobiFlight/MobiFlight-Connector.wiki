@@ -13,8 +13,38 @@ In order to use FSUIPC7 with PMDG 737-600, you must activate PMDG SDK data broad
 
 3. MCP VS Display: Offset 0x65D0 int(2)
 
-4. Pressurzation system FLT ALT display: Offset 0x656C
+4. Pressurzation system FLT ALT display: Offset 0x656C char(6)
 
-5. Pressurization system LAND ALT display: Offset 0x6572
+5. Pressurization system LAND ALT display: Offset 0x6572 char(6)
+
+6. Glareshield Left Six Pack led FLT CONT: Offset 0x65A8 int(1)
+
+7. Glareshield Left Six Pack led IRS: Offset 0x65A9 int(1)
+
+8. Glareshield Left Six Pack led FUEL: Offset 0x65AA int(1)
+
+9. Glareshield Left Six Pack led ELEC: Offset 0x65AB int(1)
+
+10. Glareshield Left Six Pack led APU: Offset 0x65AC int(1)
+
+11. Glareshield Left Six Pack led OVHT DET: Offset 0x65AD int(1)
+
+12. Glareshield Right Six Pack led ANTI ICE: Offset 0x65AE int(1)
+
+13. Glareshield Right Six Pack led HYD: Offset 0x65AF int(1)
+
+14. Glareshield Right Six Pack led DOORS: Offset 0x65B0 int(1)
+
+15. Glareshield Right Six Pack led ENG: Offset 0x65B1 int(1)
+
+16. Glareshield Right Six Pack led OVERHEAD: Offset 0x65B2 int(1)
+
+17. Glareshield Right Six Pack led AIR COND: Offset 0x65B3 int(1)
+
+18. MIP AFSD
+
+
+
+
 
 
