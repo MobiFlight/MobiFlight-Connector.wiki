@@ -1,0 +1,43 @@
+MobiFlight supports adding custom boards (typically a custom PCB with an on-board microcontroller) without having to modify the desktop connector software. By building a custom version of the firmware and adding a `.board.json` file for your board you can have MobiFlight detect your board, have different maximum device counts, and control when firmware updates get applied to your board.
+
+This wiki outlines the steps required to do this, using a custom radio stack built around an RP2040 chip as the example.
+
+## Step 1: Modifying the firmware
+
+In order for MobiFlight to recognize the custom PCB as a specific type of board you need to compile the firmware with a custom value for the `MOBIFLIGHT_TYPE` #define. This value is located in the `MFBoards.h` file that corresponds to the microcontroller type used on the custom PCB.
+
+```C++
+#define MOBIFLIGHT_TYPE     "Custom Radio"
+```
+
+In addition the #define values for the various input types can be modified, e.g. to increase the number of available buttons or LCD displays.
+
+Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight:
+
+```C++
+#define MOBIFLIGHT_TYPE     "Custom Radio"
+```
+
+If you are manually building the firmware locally for distribution you can force the version number of the firmware to what you want (e.g. 1.0.0 for the initial release) by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11)
+
+## Step 2: Creating a `.board.json` file for the desktop app
+
+MobiFlight uses `.board.json` files located in the `Boards` folder to know what types of boards are supported and how to detect them. Custom PCBs should create a new `.board.json` file with the settings necessary for the custom board.
+
+Since the board in this example is based on an RP2040 chip, create a copy of the `raspberrypi_pico.board.json` file and call it `custom_radio.board.json`. Then edit the file and change the `MobiFlight Type` entry to match the value specified in the firmware:
+
+```JavaScript
+    "MobiFlightType": "Custom Radio",
+```
+
+You can also modify the ModuleLimits values to match whatever increased device limits were compiled into the firmware.
+
+To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware, and ship version `1.0.0` as the initial version.
+
+## Step 3: Testing it all out
+
+To test this all works put a copy of your custom `board.json` file in the `Boards` folder of the connector on the desktop. Connect your custom PCB then run MobiFlight.
+
+If there is no custom firmware on the custom board yet MobiFlight should report an ambiguous device connected. Then, in the modules dialog, you should be able to right click on the board and select `Update firmware` which will display `Custom Radio` as one of the options.
+
+If the board already has the firmware installed on it MobiFlight should detect it and automatically show it as a `Custom Radio` board in the modules dialog.
