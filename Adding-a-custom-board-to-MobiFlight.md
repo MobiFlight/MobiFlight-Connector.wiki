@@ -24,7 +24,7 @@ If you are manually building the firmware locally for distribution you can force
 
 MobiFlight uses `.board.json` files located in the `Boards` folder to know what types of boards are supported and how to detect them. Custom PCBs should create a new `.board.json` file with the settings necessary for the custom board.
 
-Since the board in this example is based on an RP2040 chip, create a copy of the `raspberrypi_pico.board.json` file and call it `custom_radio.board.json`. Then edit the file and change the `MobiFlight Type` entry to match the value specified in the firmware:
+Since the board in this example is based on an RP2040 chip, create a copy of the `raspberrypi_pico.board.json` file and call it `custom_radio.board.json`. Then edit the file and change the `MobiFlightType` entry to match the value specified in the firmware:
 
 ```JavaScript
     "MobiFlightType": "Custom Radio",
