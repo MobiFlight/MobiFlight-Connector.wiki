@@ -1,6 +1,6 @@
 MobiFlight supports adding custom boards (typically a custom PCB with an on-board microcontroller) without having to modify the desktop connector software. By building a custom version of the firmware and adding a `.board.json` file for your board you can have MobiFlight detect your board, have different maximum device counts, and control when firmware updates get applied to your board.
 
-This wiki outlines the steps required to do this, using a custom radio stack built around an RP2040 chip as the example.
+This wiki outlines the steps required to do this, using a custom radio PCB built around an RP2040 chip as the example.
 
 ## Step 1: Modifying the firmware
 
