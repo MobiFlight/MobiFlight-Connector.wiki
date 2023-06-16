@@ -30,9 +30,9 @@ Since the board in this example is based on an RP2040 chip, create a copy of the
     "MobiFlightType": "Custom Radio",
 ```
 
-You can also modify the ModuleLimits values to match whatever increased device limits were compiled into the firmware.
+You can also modify the `ModuleLimits` values to match whatever increased device limits were compiled into the firmware.
 
-To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware (since the full filename for the firmware is `customradio.uf2`), and ship version `1.0.0` as the initial version.
+To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware (assuming the full filename for the firmware is `customradio.uf2`), and ship version `1.0.0` as the initial version.
 
 ## Step 3: Testing it all out
 
