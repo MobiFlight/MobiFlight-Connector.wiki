@@ -10,7 +10,7 @@ In order for MobiFlight to recognize the custom PCB as a specific type of board 
 #define MOBIFLIGHT_TYPE     "Custom Radio"
 ```
 
-In addition the #define values for the various input types can be modified, e.g. to increase the number of available buttons or LCD displays.
+In addition the #define values for the various input/output types can be modified, e.g. to increase the number of available buttons or LCD displays.
 
 Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight:
 
