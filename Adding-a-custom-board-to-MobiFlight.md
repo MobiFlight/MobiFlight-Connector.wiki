@@ -15,7 +15,7 @@ In addition the #define values for the various input types can be modified, e.g.
 Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight:
 
 ```C++
-#define MOBIFLIGHT_TYPE     "Custom Radio"
+#define MOBIFLIGHT_NAME     "Custom Radio"
 ```
 
 If you are manually building the firmware locally for distribution you can force the version number of the firmware to what you want (e.g. 1.0.0 for the initial release) by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11)
