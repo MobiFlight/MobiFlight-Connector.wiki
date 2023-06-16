@@ -41,3 +41,9 @@ To test this all works put a copy of your custom `board.json` file in the `Board
 If there is no custom firmware on the custom board yet MobiFlight should report an ambiguous device connected. Then, in the modules dialog, you should be able to right click on the board and select `Update firmware` which will display `Custom Radio` as one of the options.
 
 If the board already has the firmware installed on it MobiFlight should detect it and automatically show it as a `Custom Radio` board in the modules dialog.
+
+## Additional details
+
+Boards without MobiFlight firmware installed are detected based on the VID/PID of the board. The list of valid VID/PIDs used to identify your board are defined in the `.board.json` file and can be modified by editing the `HardwareIDs` property in the file. Since all boards that use the same microcontroller will have the same VID/PID this means your custom PCB will be detected as an ambiguous device the first time it is used with MobiFlight.
+
+To avoid this and give your users the best initial experience it is best practice to ship your boards with your custom firmware pre-installed. Boards that have MobiFlight firmware already installed are detected using the `MobiFlight Type` value instead of the VID/PID. With the custom firmware pre-installed and the correct `.board.json` file added to the `Boards` folder, MobiFlight will automatically know your board is custom and will use the custom values from the board file when connected.
