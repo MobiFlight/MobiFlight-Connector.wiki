@@ -32,11 +32,11 @@ Since the board in this example is based on an RP2040 chip, create a copy of the
 
 You can also modify the ModuleLimits values to match whatever increased device limits were compiled into the firmware.
 
-To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware, and ship version `1.0.0` as the initial version.
+To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware (since the full filename for the firmware is `customradio.uf2`), and ship version `1.0.0` as the initial version.
 
 ## Step 3: Testing it all out
 
-To test this all works put a copy of your custom `board.json` file in the `Boards` folder of the connector on the desktop. Connect your custom PCB then run MobiFlight.
+To test this all works put a copy of your custom `board.json` file in the `Boards` folder of the connector on the desktop. Put the firmware in the `firmware` folder. Connect your custom PCB then run MobiFlight.
 
 If there is no custom firmware on the custom board yet MobiFlight should report an ambiguous device connected. Then, in the modules dialog, you should be able to right click on the board and select `Update firmware` which will display `Custom Radio` as one of the options.
 
