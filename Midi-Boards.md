@@ -85,7 +85,10 @@ LED Mode should be set to “External”. Instructions:
 ## Akai MPK MINI PLAY
 Productinfo: [Akai MPK MINI PLAY](https://www.akaipro.com/mpk-mini-play-mpkminiplay).
 
+### Necessary default configuration:
 Just take care that you are in the standard octave.
+
+![defaultConfigMini (Benutzerdefiniert)](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/43eda7c9-3a57-4d14-ac4e-1ca262b28a2c)
 
 ## Intech EF44
 Productinfo: [Intech EF44](https://intech.studio/shop/modules/ef44).
