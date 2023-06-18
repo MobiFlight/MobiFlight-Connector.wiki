@@ -8,7 +8,7 @@ MobiFlight currently contains ready to use configurations for the following midi
    - [KORG nanoKONTROL2](#KORG-nanoKONTROL2)
    - [Akai MPK MINI PLAY](#Akai-MPK-MINI-PLAY)
    - [Intech EF44](#Intech-EF44)
-- [Create your own configuration for a new midi board](#create-configuration-for-new-midi-board)
+- [Create your own configuration for a new midi board](#Create-your-own-configuration-for-new-midi-board)
 
 ***
 
