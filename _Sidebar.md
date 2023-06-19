@@ -45,6 +45,7 @@
 * [[FAQ]]
 * [[Developer Guide]]
 * [[How board detection and firmware flashing works]]
+* [[Adding a custom board to MobiFlight]]
 * [[Licenses]]
 ## Firmware
 * [[Memory Consumption]]
