@@ -4,6 +4,8 @@ Please be aware that Mobiflight does not yet support the PMDG 737 SDK and theref
 This document contains the known events that will not work using Simconnect and require using FSUIPC7 which does supports the PMDG SDK for MSFS2020.  
 Please refer to the FSUIPC7 documentation for details on the offsets.
 
+**Did you enable Data Broadcast in the PMDG SDK?**
+
 Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, you must activate PMDG SDK data broadcast by modifying the 737options.ini file.  The following image is from the FSUIPC documentation:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6c1b2a39-3575-479f-86cf-38c0229c9fdc)
