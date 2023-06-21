@@ -74,8 +74,9 @@ Connect pin 5 to pin 6 (RST and SLEEP). RST is a floating pin. If you’re not u
 Connect the power supply to pins 15 and 16 on the A4988 (VMOT and GND). Connect the 100uf capacitor across the 12v and GND lines. Connect the Arduino 5v and GND to pins 10 and 9 respectively on the A4988.
 
 
-
 The current to the motor needs to be adjusted with the potentiometer on the lower side of the A4988 board.  With power connected to the board, connect your multimeter as shown on the diagram and gently turn the screw of the adjustment potentiometer until you read 0.14 volts. The suggested method is to clamp an aligator clip to a screwdriver so that voltage can be measured as you adjust the screw.
+
+![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
 
 THROTTLE LEVER MECHANICS
 
@@ -86,7 +87,3 @@ The lever potentiometer is connected normally with 5v and GND on the two side te
 MOBIFLIGHT CONFIGURATION
 
 
-
-
-
-![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
