@@ -58,13 +58,19 @@ In my case, the two middle wires had to be inverted. I tested for continuity on 
 THE A4988 DRIVER BOARD
 Only two pins need to be connected between the A4988 and the Arduino board to control the stepper.  Pin 7 STEP and pin 8 DIR. With each 5v pulse on the STEP pin, the motor will advance one step, in the direction given by pin 8 (1 for CW and 0 for CCW).  Connect pin 7 to Arduino pin D3 and pin 8 to Arduino pin D2.
 
+![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
+
 The microstep resolution is controlled by pins MS1, MS2 and MS3, according to this table.  In these tests, we used the Eigth step resolution, so apply 5v to each of pins MS1 and MS2, leaving MS3 open.  This means the stepper will take 200 x 8 or 1600 microsteps per revolution.
+
+![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
 
 Connect pin 1 (EN) to Arduino pin D4.  This is the Enable pin for the board.  Default behavior with this pin open is board ACTIVE.  If you apply 5v on this pin, the board disables the motor by cutting all power to the motor coils.  This leaves the motor free to move with very little resistance.
 
 Connect pin 5 to pin 6 (RST and SLEEP). RST is a floating pin. If you’re not using this pin, connect it to an adjacent SLP/SLEEP pin to make it high and enable the driver.
 
 Connect the power supply to pins 15 and 16 on the A4988 (VMOT and GND). Connect the 100uf capacitor across the 12v and GND lines. Connect the Arduino 5v and GND to pins 10 and 9 respectively on the A4988.
+
+
 
 The current to the motor needs to be adjusted with the potentiometer on the lower side of the A4988 board.  With power connected to the board, connect your multimeter as shown on the diagram and gently turn the screw of the adjustment potentiometer until you read 0.14 volts. The suggested method is to clamp an aligator clip to a screwdriver so that voltage can be measured as you adjust the screw.
 
@@ -79,9 +85,6 @@ MOBIFLIGHT CONFIGURATION
 
 ![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
 
-![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
 
-
-![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
 
 ![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
