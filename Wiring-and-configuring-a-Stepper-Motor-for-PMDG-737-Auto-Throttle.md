@@ -12,8 +12,6 @@ The gear ratio for the stepper was chosen to be the same as the potentiometer in
 
 Nonetheless the above considerations for future growth, all the tests described here were made with only one lever.
 
-![breadboard diagram](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/35ff6845-9050-4a17-9169-0c43c0943d70)
-
 
 ![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
 
@@ -53,7 +51,7 @@ A handful of jumper wires as required
 
 WIRING DIAGRAM FOR THE MOTOR
 
-===== PICTURE HERE ===========
+![breadboard diagram](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/35ff6845-9050-4a17-9169-0c43c0943d70)
 
 The stepper motor should include a cable to connect it. The cable connectors were supposed to match the connector in the A4988 2B, 2A, 1B and 1A pins.  During the motor first tests it became evident that this was not correctly wired, as the motor vibrated and moved erratically.  The correct wiring is as detailed below:
 
