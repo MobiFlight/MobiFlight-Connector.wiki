@@ -1,5 +1,17 @@
 # work in progress
 
+STEPPER MOTOR DRIVEN AUTO THROTTLE LEVER with Mobiflight
+
+This tutorial shows how to configure a stepper motor to drive an Auto-Throttle lever in the PMDG 737-600 aircraft.  The same technique was tested successfully in the Cessna Longitude, so it is not difficult to apply to any other aircraft with Auto-throttle.  Also, this is not the only way of doing an auto-throttle with a stepper motor, but it is the result of my personal tests and I liked it because it doesn't require a clutch system to operate manually, but it does require disengaging the auto-throttle to move the levers manually.
+
+HARDWARE CONSIDERATIONS
+
+The tests were made with custom designed, 3D printed, throttle lever.  It is really nothing special: a geared lever with a geared stepper motor attached on one side and a geared potentiometer on the other side.  
+The gear ratio is 2.7:1, and it is the same for the stepper and for the potentiometer.  This ratio was chosen to have full resolution on the potentiometer scale, which moves about 270 degrees, while the lever was designed to move 100 degrees from idle to full throttle.
+The gear ratio for the stepper was chosen to be the same as the potentiometer in order to facilitate the scale conversions for input and output, and to allow the 3D model design to be symetrical about the lever gear centerline.  This symetry allows the placement of the stepper motor for the second lever (in twin engined aircraft) in the exact position where the potentiometer gear is, making it very easy to mirror image the 3D model when adding additiional levers.  
+
+Nonetheless the above considerations for future growth, all the tests described here were made with only one lever.
+
 ![breadboard diagram](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/35ff6845-9050-4a17-9169-0c43c0943d70)
 
 
@@ -16,17 +28,6 @@
 
 ![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
 
-STEPPER MOTOR DRIVEN AUTO THROTTLE LEVER with Mobiflight
-
-This tutorial shows how to configure a stepper motor to drive an Auto-Throttle lever in the PMDG 737-600 aircraft.  The same technique was tested successfully in the Cessna Longitude, so it is not difficult to apply to any other aircraft with Auto-throttle.
-
-HARDWARE CONSIDERATIONS
-
-The tests were made with custom designed, 3D printed, throttle lever.  It is really nothing special: a geared lever with a geared stepper motor attached on one side and a geared potentiometer on the other side.  
-The gear ratio is 2.7:1, and it is the same for the stepper and for the potentiometer.  This ratio was chosen to have full resolution on the potentiometer scale, which moves about 270 degrees, while the lever was designed to move 100 degrees from idle to full throttle.
-The gear ratio for the stepper was chosen to be the same as the potentiometer in order to facilitate the scale conversions for input and output, and to allow the 3D model design to be symetrical about the lever gear centerline.  This symetry allows the placement of the stepper motor for the second lever (in twin engined aircraft) in the exact position where the potentiometer gear is, making it very easy to mirror image the 3D model when adding additiional levers.  
-
-Nonetheless the above considerations for future growth, all the tests described here were made with only one lever.
 
 This is the hardware required for this build:
 
