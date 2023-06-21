@@ -55,7 +55,10 @@ The stepper motor should include a cable to connect it. The cable connectors wer
 
 In my case, the two middle wires had to be inverted. I tested for continuity on the stepper pins to ascertain that pins A-C and pins B-D were on the same coil. Further investigation on the stepper motors pinout diagrams has revealed that there are several possible pin arrangements, so you should check your stepper manufacturer datasheet to make sure you have the correct pin order.
 
+![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
+
 THE A4988 DRIVER BOARD
+
 Only two pins need to be connected between the A4988 and the Arduino board to control the stepper.  Pin 7 STEP and pin 8 DIR. With each 5v pulse on the STEP pin, the motor will advance one step, in the direction given by pin 8 (1 for CW and 0 for CCW).  Connect pin 7 to Arduino pin D3 and pin 8 to Arduino pin D2.
 
 ![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
@@ -83,7 +86,6 @@ The lever potentiometer is connected normally with 5v and GND on the two side te
 MOBIFLIGHT CONFIGURATION
 
 
-![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
 
 
 
