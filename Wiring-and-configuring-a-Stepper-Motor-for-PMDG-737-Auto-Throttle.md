@@ -7,7 +7,12 @@ This tutorial shows how to configure a stepper motor to drive an Auto-Throttle l
 HARDWARE CONSIDERATIONS
 
 The tests were made with custom designed, 3D printed, throttle lever.  It is really nothing special: a geared lever with a geared stepper motor attached on one side and a geared potentiometer on the other side.  
-The gear ratio is 2.7:1, and it is the same for the stepper and for the potentiometer.  This ratio was chosen to have full resolution on the potentiometer scale, which moves about 270 degrees, while the lever was designed to move 100 degrees from idle to full throttle.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
+
+The gear ratio was designed to be 2.7:1, and it is the same for the stepper and for the potentiometer.  This ratio was chosen to have full resolution on the potentiometer scale, which moves about 270 degrees, while the lever was designed to move 100 degrees from idle to full throttle.
 The gear ratio for the stepper was chosen to be the same as the potentiometer in order to facilitate the scale conversions for input and output, and to allow the 3D model design to be symetrical about the lever gear centerline.  This symetry allows the placement of the stepper motor for the second lever (in twin engined aircraft) in the exact position where the potentiometer gear is, making it very easy to mirror image the 3D model when adding additiional levers.  
 
 Nonetheless the above considerations for future growth, all the tests described here were made with only one lever.
@@ -76,10 +81,6 @@ MOBIFLIGHT CONFIGURATION
 
 ![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
 
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
 
 ![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
 
