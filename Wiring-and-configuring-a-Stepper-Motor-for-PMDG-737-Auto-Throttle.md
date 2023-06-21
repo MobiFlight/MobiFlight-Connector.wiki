@@ -12,21 +12,6 @@ The gear ratio for the stepper was chosen to be the same as the potentiometer in
 
 Nonetheless the above considerations for future growth, all the tests described here were made with only one lever.
 
-
-![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
-
-![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
-
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
-
-![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
-
-![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
-
-
 This is the hardware required for this build:
 
 1x Nema 17 stepper motor rated for 12v and 1A.
@@ -87,3 +72,15 @@ The lever potentiometer is connected normally with 5v and GND on the two side te
 MOBIFLIGHT CONFIGURATION
 
 
+![NEMA23-Stepper-Motor-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4d5fb74b-102e-4f3f-a017-71f16cfd3c8c)
+
+![A4988-Pins-Controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1266bb9-d0c9-40d8-b930-16c86a46562c)
+
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/10f84df9-cc7d-43cc-9633-081682be2969)
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2b1c1950-961d-4a46-b635-aeae87f29d24)
+
+![Microstep controls](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3641bf7b-67fe-4606-9afb-f9c116cdb4f3)
+
+![current limit adjustment](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a3c794b1-0de4-4139-93d0-c3e04c17f669)
