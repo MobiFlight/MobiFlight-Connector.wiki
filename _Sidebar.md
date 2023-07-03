@@ -51,3 +51,5 @@
 * [[Memory Consumption]]
 * [[Time Consumption]]
 * [[Buttons]]
+## Workshops
+* [[Beginner Workshop]](workshop-beginner.md) 
