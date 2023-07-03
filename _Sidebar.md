@@ -52,4 +52,4 @@
 * [[Time Consumption]]
 * [[Buttons]]
 ## Workshops
-* [[Beginner Workshop]](workshop-beginner.md) 
+* [Beginner Workshop](workshop-beginner) 
