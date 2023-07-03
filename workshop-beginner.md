@@ -23,6 +23,14 @@ You will learn how to configure these devices and how to assign functions inside
 - XH-JST-Wires: 2x 2-pin, 3x 3pin, 1x 4pin
 - 12 screws (5mm M3)
 
+## 3d print files (STLs)
+- Base / Core - [workshop-beginner-base.stl](images/workshops/beginner/stl/workshop-beginner-base.stl)
+- Dual push button lid - [workshop-dual-pushbutton.stl](images/workshops/beginner/stl/workshop-dual-pushbutton.stl)
+- Dual toggle switch lid - [workshop-dual-toggle-switch.stl](images/workshops/beginner/stl/workshop-dual-toggle-switch.stl)
+- Encoder lid - [workshop-encoder.stl](images/workshops/beginner/stl/workshop-encoder.stl)
+- Honeycomb/Saitek adapter - [honeycomb-adapter-short.stl](images/workshops/beginner/stl/honeycomb-adapter-short.stl)
+> For downloading, hover mouse over filename > `right-click` > `Save file as`
+
 ## Exploring the prototyping board
 ![](images/workshops/beginner/prototyping-board-connections.png)
 
@@ -153,5 +161,7 @@ We are going to use the parking brake for
 ## What to do next?
 - Take your device home
 - Play around with assigning functions
-- Join our MobiFlight Discord Server
-- Build more!
+- Watch the [Getting started video](https://www.youtube.com/watch?v=pS8KGfYRNrY)
+- Join our [MobiFlight Discord Server](https://mobiflight.com/discord)
+- Check out our [MobiFlight Community Shop](https://shop.mobiflight.com)
+- Build your own things!
