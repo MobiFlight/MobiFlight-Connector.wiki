@@ -18,8 +18,6 @@ When this process is complete MobiFlight has a list of COM ports that have conne
 
 This process is done in [MobiFlightCache.cs:getSupportedPorts()](https://github.dev/MobiFlight/MobiFlight-Connector/blob/0b1ecfff66ee3e083a1516db478a3215f8da9f91/MobiFlight/MobiFlightCache.cs#L117). The function contains copious comments to explain in detail what is going on.
 
-This is done in [MobiFlightCache.cs:getSupportedPorts()](https://github.dev/MobiFlight/MobiFlight-Connector/blob/0b1ecfff66ee3e083a1516db478a3215f8da9f91/MobiFlight/MobiFlightCache.cs#L117).
-
 ## Step 2: Testing to see if the firmware is already installed
 
 After matching against a board definition file MobiFlight attempts to communicate with the board to retrieve basic MobiFlight firmware information. This is done by executing a `GetInfo` command and checking to see if a response is received.
