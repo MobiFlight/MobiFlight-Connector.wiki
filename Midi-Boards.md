@@ -3,17 +3,20 @@
 ## Content
 MobiFlight currently contains ready to use configurations for the following midi boards:
 - [Supported midi boards](#supported-midi-boards)
-   - [Behringer X-TOUCH MINI](#Behringer-X-TOUCH-MINI)
-   - [Akai MPD218](#Akai-MPD218)
-   - [KORG nanoKONTROL2](#KORG-nanoKONTROL2)
-   - [Akai MPK MINI PLAY](#Akai-MPK-MINI-PLAY)
-   - [Intech EF44](#Intech-EF44)
-- [Create your own configuration for a new midi board](#Create-your-own-configuration-for-new-midi-board)
+   - [Behringer X-TOUCH MINI](#behringer-x-touch-mini)
+   - [Akai MPD218](#akai-mpd218)
+   - [KORG nanoKONTROL2](#korg-nanokontrol2)
+   - [Akai MPK MINI PLAY](#akai-mpk-mini-play)
+   - [Intech EF44](#intech-ef44)
+- [Create your own configuration for a new midi board](#create-your-own-configuration-for-new-midi-board)
+
+***
+:warning: For a not yet supported board, you need to create a new configuration file. Without, only some basic buttons do work. Follow those [instructions](#create-your-own-configuration-for-new-midi-board). :warning:
 
 ***
 
 ## Supported midi boards
-The Mobiflight midi board configurations are based on the default configurations of the boards. Some midi boards require some minor changes in their device configuration which usually can be done with a configuration software from the vendor.
+The Mobiflight midi board configurations are based on the default configurations of the boards. Some midi boards require some minor changes in their device configuration which usually can be done with a configuration software from the vendor. Follow the descriptions.
 
 ## Behringer X-TOUCH MINI
 Productinfo: [Behringer X-TOUCH MINI](https://www.behringer.com/product.html?modelCode=P0B3M).
@@ -107,7 +110,7 @@ Main midi messages are CC (Control Change) and NoteOn/NoteOff. Each message cons
 
 For more detailed examinations use MidiMonitor and MidiMessageSender in [SimpleMidiLib](https://github.com/Koseng/SimpleMidiLib/releases).
 
-To fully support a new midi board, create a new configuration file in the MidiBoards subdirectory in the MobiFlight installation folder, similar to `mpd218.midiboard.json`. The "InstanceName" attribute must match the identification string of the midi board. 
+To fully support a new midi board, create a new configuration file in the MidiBoards subdirectory in the MobiFlight installation folder, similar to `mpd218.midiboard.json`. The "InstanceName" attribute must match the identification string of the midi board. Documentation of the parameters is in `mfmidiboard.schema.json`. A nice editor with json schema support is Visual Studio Code. 
 
-For support, or if you created a new configuration which shall be included, contact the developers in the MobiFlight Discord. 
+For support, or if you created a new configuration which shall be included, contact the developers in the MobiFlight [Discord](https://discord.gg/U28QeEJpBV). 
 
