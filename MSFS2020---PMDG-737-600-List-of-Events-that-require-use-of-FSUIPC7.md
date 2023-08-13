@@ -46,6 +46,8 @@ Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, y
 24. IRS Display Right: Offset 0x6435 Byte(8) string zero terminated.
 
 25. AFS - Autothrottle servos connected: Offset 0x643E 
+26. Radio Panel - ADF Standby Frequency display: 0x6470 unsigned int(4) (multiplied by 10)
+
 
 
 
