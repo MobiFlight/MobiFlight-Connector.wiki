@@ -30,6 +30,7 @@
 * [Using Mobiflight to control arduino-based 3rd party panels (RealSimGear GNS530)](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 * [[How to use a VNH2SP30 DC motor shield with MobiFlight]]
 * [[Using 3D printer mainboards]]
+* [[Playing-sounds-by-sending-keystrokes-to-AutoHotKey]]
 
 ## MSFS2020
 * [[MSFS2020 RPN Tips and Tricks]]
