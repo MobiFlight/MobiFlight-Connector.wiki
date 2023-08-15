@@ -57,6 +57,8 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Beginner's guide to input multiplexers]]
 * [[Key Matrix with standard MobiFlight and Multiplexers]]
 * [[Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle]]
+* [[Playing-sounds-by-sending-keystrokes-to-AutoHotKey]]
+
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
