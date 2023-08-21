@@ -10,9 +10,11 @@ The following table lists the required bytes from the device buffer for each dev
 | lcdDisplay        | 18 byte | 18 byte   |
 | output            | 2 byte  | 2 byte    |
 | Output Shifter    | 15 byte | 9 byte    |
-| Led Segment       | 28 byte | 25 byte   |
+| Led Segment       | (28) byte | 25 byte   |
 | Servos            | 23 byte | 23 byte   |
 | Stepper           | 14 byte | 14 byte   |
+
+required bytes for LED Segment with Fast IO might be wrong, must be checked again
 
 # Memory consumption per Board
 FastIO is **not** implemented yet and it has to be decided if this will be implemented. The requried memory consumption for this is listed to get a decision.
