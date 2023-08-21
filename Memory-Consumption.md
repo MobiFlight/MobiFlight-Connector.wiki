@@ -10,7 +10,7 @@ The following table lists the required bytes from the device buffer for each dev
 | lcdDisplay        | 18 byte | 18 byte   |
 | output            | 2 byte  | 2 byte    |
 | Output Shifter    | 15 byte | 9 byte    |
-| Led Segment       | 28 byte | 22 byte   |
+| Led Segment       | 28 byte | 25 byte   |
 | Servos            | 23 byte | 23 byte   |
 | Stepper           | 14 byte | 14 byte   |
 
