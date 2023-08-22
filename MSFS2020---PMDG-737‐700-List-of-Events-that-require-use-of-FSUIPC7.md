@@ -1,4 +1,4 @@
-### PMDG 737-600 List of Events that require use of FSUIPC7
+### PMDG 737-700 List of Events that require use of FSUIPC7
 
 Please be aware that Mobiflight does not yet support the PMDG 737 SDK and therefore not all outputs are available through Simconnect for this aircraft.
 This document contains the known events that will not work using Simconnect and require using FSUIPC7 which does supports the PMDG SDK for MSFS2020.  
