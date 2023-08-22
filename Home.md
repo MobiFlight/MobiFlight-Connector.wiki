@@ -75,7 +75,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
 * [MSFS2020 Hubhop online events and variables database](https://hubhop.mobiflight.com/#/)
 * [MSFS2020 Hubhop Tools - Potentiometer RPN code generator](https://hubhop.mobiflight.com/tools/)
-* [[MSFS2020 - PMDG 737-600 List of Events that require use of FSUIPC7]]
+* [[MSFS2020 - PMDG 737-700 List of Events that require use of FSUIPC7]]
 
 ### X-Plane
 * [[Getting started with XPlane]]
