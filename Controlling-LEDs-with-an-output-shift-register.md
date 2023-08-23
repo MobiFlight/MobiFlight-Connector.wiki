@@ -60,7 +60,7 @@ The basic shift register support opens up a wide range of possibilities for Mobi
 
 ## Alternative compatible components
 
-The following drivers should be pin to pin compatible, albeit with different packages and sometime (mostly negligible) performance differences, but be sure to always check the datasheet of a given component to be sure. They usually have an example circuit. If unsure, politely ask on #pcb-design on Discord. Also, if you use any of these listed below, feel free to add coments and vendor links after them,
+The following drivers should be pin to pin compatible, albeit with different packages and sometime (mostly negligible) performance differences, but be sure to always check the datasheet of a given component to be sure. They usually have an example circuit. If unsure, politely ask on #hardware or #pcb-design on Discord. Also, if you use any of these listed below, feel free to add coments and vendor links after them,
 
 - STP16CP05
 - TLC5927
