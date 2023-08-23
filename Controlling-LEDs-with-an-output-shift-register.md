@@ -57,3 +57,28 @@ The output value must be in the range of 0-255 to control the brightness so you 
 # Next steps
 
 The basic shift register support opens up a wide range of possibilities for MobiFlight. While this tutorial walked through using a basic shift register the same concepts apply to other chips that function like shift registers. LED control chips like the [TLC5917IN](https://www.ti.com/lit/ds/symlink/tlc5917.pdf), [TLC5940](https://www.ti.com/lit/ds/symlink/tlc5940.pdf) and [DM13A](https://trgcomponents.com/uploads/media/SP-DM13A-A.006_01.pdf) work the same way with MobiFlight but have the added benefit of ensuring constant current to the LEDs while only requiring a single resistor. While the wiring is slightly different the settings in MobiFlight are the same.
+
+## Alternative compatible components
+
+The following drivers should be pin to pin compatible, albeit with different packages and sometime (mostly negligible) performance differences, but be sure to always check the datasheet of a given component to be sure. They usually have an example circuit. If unsure, politely ask on #pcb-design on Discord. Also, if you use any of these listed below, feel free to add coments and vendor links after them,
+
+- STP16CP05
+- TLC5927
+- TLC5928
+- TLC59283 (SSOP24 p0.64) (cheap on Mouser)
+- TB62701
+- TB62706
+- TB62709
+- TB62747 (SSOP24 p1-p0.64) (cheap on Mouser)
+- TC62D748 (SSOP24 p0.64) (cheap on Mouser)
+
+- DM13A       (SSOP24 p1-p0.64)
+- DM134/5/6   (SSOP24 p1-p0.64)
+- MBI5024     (SSOP24 p1-p0.64)
+- MBI5026     (DIP-SOP-SSOP)
+- MBI5041     (SSOP24 p1-p0.64)
+- SM16126D    (SSOP24 p1-p0.64)
+- SCT2210
+- SCT2026
+- FD9802 
+
