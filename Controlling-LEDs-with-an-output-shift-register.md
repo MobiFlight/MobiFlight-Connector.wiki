@@ -77,7 +77,6 @@ The following drivers should be pin to pin compatible, albeit with different pac
 - MBI5024     (SSOP24 p1-p0.64)
 - MBI5026     (DIP-SOP-SSOP)
 - MBI5041     (SSOP24 p1-p0.64)
-- SM16126D    (SSOP24 p1-p0.64)
 - SCT2210
 - SCT2026
 - FD9802 
