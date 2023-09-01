@@ -29,7 +29,7 @@ The datasheet also tells us, that the device will requires (in worst case) 3.5 
 
 (Note: the same is true for similar ICs, such as XL7219)
 
-The SN74LVC4245APWR "_OCTAL BUS TRANSCEIVER AND 3.3-V TO 5-V SHIFTER WITH 3-STATE OUTPUTS_" can help.
+**The SN74LVC4245APWR "_OCTAL BUS TRANSCEIVER AND 3.3-V TO 5-V SHIFTER WITH 3-STATE OUTPUTS_" can help.**
 This IC has two power supplies, VCCA and VCCB.
 From the datasheet:
 _This 8-bit (octal) noninverting bus transceiver contains two separate supply rails; B port has VCCB, which is set at 3.3 V, and A port has VCCA, which is set at 5 V. This allows for translation from a 3.3-V to a 5-V environment, and vice versa._
