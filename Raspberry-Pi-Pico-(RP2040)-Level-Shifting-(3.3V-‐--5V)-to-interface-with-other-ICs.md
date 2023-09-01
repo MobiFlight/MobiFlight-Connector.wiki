@@ -29,7 +29,7 @@ The datasheet also tells us, that the device will requires (in worst case) 3.5 
 
 (Note: the same is true for similar ICs, such as XL7219)
 
-**The SN74LVC4245APWR "_OCTAL BUS TRANSCEIVER AND 3.3-V TO 5-V SHIFTER WITH 3-STATE OUTPUTS_" can help.**
+The **SN74LVC4245APWR** "_OCTAL BUS TRANSCEIVER AND 3.3-V TO 5-V SHIFTER WITH 3-STATE OUTPUTS_" can help.
 This IC has two power supplies, VCCA and VCCB.
 From the datasheet:
 _This 8-bit (octal) noninverting bus transceiver contains two separate supply rails; B port has VCCB, which is set at 3.3 V, and A port has VCCA, which is set at 5 V. This allows for translation from a 3.3-V to a 5-V environment, and vice versa._
@@ -37,12 +37,12 @@ _This 8-bit (octal) noninverting bus transceiver contains two separate supply ra
 That means the IC can be used similar to this image:
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/143515984/d330812a-62ef-4c88-9fd8-9a40c5b38696)
 
-Also other level shift ICs can be used, e.g. TXS0104ERGYR. However, care must be taken, since not all different ICs have the same assignment of VCCA and VCCB. In TXS0104ERGYR, the VCCA must be the 3.3 V supply and VCCB the 5.0 V.
+Also other level shift ICs can be used, e.g. **TXS0104ERGYR**. However, care must be taken, since not all different ICs have the same assignment of VCCA and VCCB. In TXS0104ERGYR, the VCCA must be the 3.3 V supply and VCCB the 5.0 V.
 
 ## Example: I2C
 NXP has a great [Application Note](https://assets.nexperia.com/documents/application-note/AN10441.pdf) on how to do level shifting for I2C signals. Level shifting of I2C signals is different compared to "simple" output signals, since I2C is bidirectional, where both devices can drive the same signal line.
 One simple solution is using small signal MOSFETs for level shifting:
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/143515984/7c21ac7c-31d9-479e-aac4-6b09d6f3cbe9)
 
-A variety of ready-to-use level shifters based on that approach (and commonly using BSS138 MOSFETs) are available ("_4-channel I2C-safe Bi-directional Logic Level Converter_").
+A variety of ready-to-use level shifters based on that approach (and commonly using **BSS138** MOSFETs) are available ("_4-channel I2C-safe Bi-directional Logic Level Converter_").
 
