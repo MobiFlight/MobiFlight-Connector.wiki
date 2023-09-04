@@ -37,6 +37,9 @@ _This 8-bit (octal) noninverting bus transceiver contains two separate supply ra
 That means the IC can be used similar to this image:
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/143515984/d330812a-62ef-4c88-9fd8-9a40c5b38696)
 
+Note: All unused inputs of the device must be held at the associated VCC or GND to ensure proper device operation.
+Since only three signals have to be converted, LOAD, DATA and CLOCK, there will be five remaining input channels, to which this requirement applies (unless they are used for other purposes).
+
 Also other level shift ICs can be used, e.g. **TXS0104ERGYR**. However, care must be taken, since not all different ICs have the same assignment of VCCA and VCCB. In TXS0104ERGYR, the VCCA must be the 3.3 V supply and VCCB the 5.0 V.
 
 ## Example: I2C
