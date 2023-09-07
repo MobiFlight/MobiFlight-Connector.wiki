@@ -1,18 +1,19 @@
 # Device Buffer, usage per device
 The following table lists the required bytes from the device buffer for each device.
-|                   | Fast IO | Normal IO |
-| ----------------- | ------- | --------- |
-| analog device     | 29 byte | 29 byte   |
-| button            | 6 byte  | 4 byte    |
-| digital input MUX | 9 byte  | 6 byte    |
-| encoder           | 35 byte | 31 byte   |
-| input shifter     | 17 byte | 11 byte   |
-| lcdDisplay        | 18 byte | 18 byte   |
-| output            | 2 byte  | 2 byte    |
-| Output Shifter    | 15 byte | 9 byte    |
-| Led Segment       | (28) byte | 25 byte   |
-| Servos            | 23 byte | 23 byte   |
-| Stepper           | 14 byte | 14 byte   |
+
+|                   | Fast IO AVR | Normal IO AVR|    Pico    |
+| ----------------- | -------     | ---------    | ---------  |
+| analog device     | 29 byte     | 29 byte      |   40 byte  |
+| button            | 6 byte      | 4 byte       |   8 byte   |
+| digital input MUX | 9 byte      | 6 byte       |   8 byte   |
+| encoder           | 35 byte     | 31 byte      |  29 byte   |
+| input shifter     | 17 byte     | 11 byte      |  16 byte   |
+| lcdDisplay        | 18 byte     | 18 byte      |  24 byte   |
+| output            | 2 byte      | 2 byte       |   2 byte   |
+| Output Shifter    | 15 byte     | 9 byte       |   9 byte   |
+| Led Segment       |(28) byte    | 25 byte      |  36 byte   |
+| Servos            | 23 byte     | 23 byte      |  64 byte   |
+| Stepper           | 14 byte     | 14 byte      | 100 byte   |
 
 required bytes for LED Segment with Fast IO might be wrong, must be checked again
 
