@@ -169,7 +169,7 @@ Adjust the *global intensity* and affect the default brigthness of the module on
 #### Devices
 * MAX7219 chips
 * MAX7219 LED modules
-# TM1637 4 and 6 digit chips and modules
+* TM1637 4 and 6 digit chips and modules
 
 ### Servos motors
 Servo motors typically have a range of about 180 degrees and can be used for classic gauges and indicators.
