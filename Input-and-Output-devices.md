@@ -134,16 +134,34 @@ Depending on your Arduino board, some pins support PWM signals. In this case, yo
 * Relais, optocoupler, etc.
 
 ### 7 segment modules
-7-Segment modules are used frequently in plane avionics like radios or autopilots. MobiFlight supports MAX7219 drivers. You can daisy-chain MAX7219 chips and compatible modules. Up to 8 modules or chips can be in one chain.
+7-Segment modules are used frequently in plane avionics like radios or autopilots. MobiFlight supports MAX7219 and TM1637 drivers. 
 
-#### Device Settings
+#### MAX7219 drivers
+MAX7219 can drive 8 digits. They require three pins. You can daisy-chain MAX7219 chips and compatible modules. Up to 8 modules or chips can be in one such chain.
+
+#### TM1637 drivers
+TM1637 drivers have four or eight digits. They require two pins. They cannot be daisy chained. 
+
+#### Device Settings (MAX7219)
 <img src="images/output-type-7-segment.png" width="400" />
+
+#### Device Settings (TM1637)
+<img src="images/output-type-7-segment-tm1637.png" width="400" />
+
+**Type**
+Select what kind of chip the 7-segment device is using. You can choose from:
+* **MAX72xx** - all MAX7219 or MAX7222 based displays
+* **TM1637 4Digit** - TM1637 based displays with four (4) digits
+* **TM1637 6Digit** - TM1637 based displays with six (6) digits
 
 **Pin Settings**
 * DIN - the SPI data in pin
-* CS - the SPI chip select pin
+* CS - the SPI chip select pin (only MAX7219)
 * CLK - the SPI clock pin
 * NUM - defines the number of modules that are daisy chained, this is needed for correct initialization and display.
+
+**Global intensity**
+Adjust the *global intensity* and affect the default brigthness of the module on start of MobiFlight. You can later adjust the brightness as part of your output config.
 
 **Name**
 * The name of the device (max 16 characters)
@@ -151,6 +169,7 @@ Depending on your Arduino board, some pins support PWM signals. In this case, yo
 #### Devices
 * MAX7219 chips
 * MAX7219 LED modules
+# TM1637 4 and 6 digit chips and modules
 
 ### Servos motors
 Servo motors typically have a range of about 180 degrees and can be used for classic gauges and indicators.
