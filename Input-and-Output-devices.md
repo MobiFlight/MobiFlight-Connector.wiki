@@ -1,5 +1,9 @@
 The following device types are currently supported by the MobiFlight firmware:
 
+  * [Input devices](#input-devices) 
+  * [Output devices](#output-devices)
+  * [Custom devices](#custom-devices)
+
 ## Input devices
 Input devices are all kinds of devices that allow a user to trigger an input event through a hardware device.
 
@@ -114,7 +118,7 @@ Input Multiplexer support the the same events like a button.
 #### Devices
 * 74HC4067 (16-bit multiplexer)
 
-## Outputs
+## Output devices
 
 ### LED / Output
 The "LED / Output" is a simple one pin output that can be either set to "On" (5V) or "Off" (0V). This allows to drive LEDs or relais, transistors, etc.
@@ -244,3 +248,21 @@ Output Shift Registers allow to increase the number of simple outputs. Read more
 
 #### Devices
 * SPI output shift register, e.g. 74HC595
+
+## Custom Devices 
+Custom devices are a new type of supported device which allows the MobiFlight Community to extend the capabilities of the MobiFlight boards.
+
+### Adding and removing custom devices
+You can add and remove custom devices in the same way you do it for [Input devices](#input-devices) or [Output devices](#output-devices)
+
+<img src="images/custom-device.png" width="400" />
+The list of available custom devices depends on the connected board and whether the board supports one or more specific custom device.
+
+### Installing custom devices
+A custom device requires a specific firmware and a specific config file for MobiFlight which has to be installed into the `devices`-folder.
+The process currently is very manual since this a very new and experimental feature. Please contact the provider of the custom device for installation instructions.
+
+
+
+
+
