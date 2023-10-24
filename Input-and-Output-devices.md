@@ -144,7 +144,7 @@ Depending on your Arduino board, some pins support PWM signals. In this case, yo
 MAX7219 can drive 8 digits. They require three pins. You can daisy-chain MAX7219 chips and compatible modules. Up to 8 modules or chips can be in one such chain.
 
 #### TM1637 drivers
-TM1637 drivers have four or eight digits. They require two pins. They cannot be daisy chained. 
+TM1637 drivers can drive 6 digits; common modules on the market have four or six digits. They require two pins. They cannot be daisy chained. 
 
 #### Device Settings (MAX7219)
 <img src="images/output-type-7-segment.png" width="400" />
