@@ -53,5 +53,6 @@
 * [[Memory Consumption]]
 * [[Time Consumption]]
 * [[Buttons]]
+* [[How to setup a custom device]]
 ## Workshops
 * [Beginner Workshop](workshop-beginner) 
