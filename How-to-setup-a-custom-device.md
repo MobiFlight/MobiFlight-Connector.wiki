@@ -23,7 +23,7 @@ Follow the next steps carefully!
 
 If you are done, it should look like this:
 
-![image](https://github.com/elral/MobiFlight-Connector/assets/3263285/ba00eb9c-382c-4b28-8837-92d020c225cc)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/58bf29c7-11df-47e9-a045-99ca731d917c)
 
 Now it's time to test all these settings. Open a teminal window in PlatformIO and type `pio run`. This will compile all environments defined in `platformio.ini` including your newly defined environments. If everything is setup correct, no failure should be reported.
 If you want only to compile your new environment, type `pio run -e YourName_YourCustomDevice_board` (see 7.ii).
@@ -52,23 +52,23 @@ Within MFCustomDevice.cpp is an example, how to read this information from the E
 2. Copy firmware from `.pio/build/YourEnvironmentName/YourEnvironmentName_0_0_1.hex` or/and `.uf2` to `/firmware` folder. You can do a right click on the .hex or .uf2 file and choose "Reveal in File Explorer" to open the folder with the file explorer.
 If you are done, it should look like this:
 
-![image](https://github.com/elral/MobiFlight-Connector/assets/3263285/aaa3807a-a5d7-4714-8851-7fe04ec56485)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/3d4446dc-e774-4c0c-bda4-7320ec66d242)
 
 ### Testing
 Now it's a good point to test everything you have set up. The existing firmware itself will do nothing, but you can check if your new custom board will show up under the Mobiflight Modules dialog if flashing the firmware to your new board. Additionally you can check if your custom device could be choosed and gets uploaded to your board.
 A new Mega w/o firmware is connected:
 
-![image](https://github.com/elral/MobiFlight-Connector/assets/3263285/2405e6c3-a7a2-4a9f-a92f-d9e9e09dd818)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/7167ecb9-c254-400c-88be-fc5ef5b103b3)
 
 In the list of firmwares there should be an entry which matches `'-DMOBIFLIGHT_TYPE="YourName_YourDevice_board"'` from `YourChangedName_platformio.ini`.
 Choose this entry and your firmware gets uploaded.
 After this step you should be able to add a custom device.
 
-![image](https://github.com/elral/MobiFlight-Connector/assets/3263285/a9962c33-fd1c-4802-a185-ea0ad809fdf6)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/59f292f7-cbb1-4570-b0be-c5a933958e9e)
 
 For each `YourName.YourDevice.device.json` a list item with `"Type": "YourName_YourDevice"` should show up. Choose one of them and check if all pins will show up. If you have more than one custom device defined test this with all of them.
 
-![image](https://github.com/elral/MobiFlight-Connector/assets/3263285/df5724a3-54d1-48be-b196-f0d2f7ba1efa)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/55d15e50-39ee-4474-a251-61da51754320)
 
 
 ## Setting up your custom firmware
