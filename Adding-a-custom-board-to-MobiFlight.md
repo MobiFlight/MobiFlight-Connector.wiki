@@ -18,7 +18,8 @@ Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the def
 #define MOBIFLIGHT_NAME     "Custom Radio"
 ```
 
-If you are manually building the firmware locally for distribution you can force the version number of the firmware to what you want (e.g. 1.0.0 for the initial release) by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11)
+If you are manually building the firmware locally for distribution you should force the version number of the firmware to something other than the default by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11). The version number should be [at least 2.4.2](https://github.com/MobiFlight/MobiFlight-Connector/blob/e816d3ab65bbb2422163c8a4436e2aa78c81ba50/MobiFlight/MobiFlightModule.cs#L29C1-L36C1)
+so MobiFlight knows the firmware supports regenerating serial numbers, setting the board name, TM1637 displays, and custom devices.
 
 ## Step 2: Creating a `.board.json` file for the desktop app
 
@@ -32,7 +33,7 @@ Since the board in this example is based on an RP2040 chip, create a copy of the
 
 You can also modify the `ModuleLimits` values to match whatever increased device limits were compiled into the firmware.
 
-To control when your board receives firmware updates it is best to modify the `FirmwareBaseName` and `LatestFirmwareVersion` properties to match your firmware. For example, you might use `customradio` as the base name for your firmware (assuming the full filename for the firmware is `customradio.uf2`), and ship version `1.0.0` as the initial version.
+Don't forget to change the `LatestFirmwareVersion` to match the version number set in step 1.
 
 ## Step 3: Testing it all out
 
