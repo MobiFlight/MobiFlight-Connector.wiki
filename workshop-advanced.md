@@ -11,6 +11,8 @@ You will build a device that uses
 
 You will learn how to configure these devices and how to assign functions inside the simulator so that you can interact with it.
 
+You can [download an example solution for MSFS2020](images/workshops/advanced/config/workshop-advanced-solution-msfs2020.mcc) or [X-Plane](images/workshops/advanced/config/workshop-advanced-solution-xplane.mcc) for the config, in case you get stuck.
+
 ## Required parts
 - 1x Arduino
 - 1x MobiFlight Prototyping board
@@ -327,7 +329,7 @@ To create multiple pages with their own information (e.g., COM1 vs COM2) we will
     * for the 4-button version, use button `^`
   - Click `On Press` tab, to define the action for depressing the button
   - Select Action Type `MobiFlight - Variable`
-  - Use type `Number`, name `Page` and value `($+1)%2`
+  - Use type `Number`, name `Page` and value `if($=1,0,$+1)`
 - Click `OK` to close the Input Config Wizard
   ![](images/workshops/advanced/config-page-up.png)
 - Click on `Output configs` tab
@@ -342,7 +344,7 @@ To create multiple pages with their own information (e.g., COM1 vs COM2) we will
   - Push the page up button
   - Check that the `Flight Sim Value` for `Page` shows a value of 0 and 1, alternating with every push
 
-You can figure out how to do the same for the page down button, just use `($-1)%2` instead.
+You can figure out how to do the same for the page down button, just use `if($=0,1,$-1)` instead.
 
 #### Preconditions - output configuration
 - Click on `Output configs` tab
