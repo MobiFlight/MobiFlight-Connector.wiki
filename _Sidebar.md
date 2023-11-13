@@ -5,6 +5,7 @@
 * [[MobiFlight Connector Files Structure]]
 * [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
+
 ## User Interface
 * [[MobiFlight Connector How does it work]]
 * [[Mobiflight Connector Main Window]]
@@ -16,6 +17,7 @@
 * [[Input Actions]]
 * [[Merging configuration files]]
 * [[Disabling specific COM ports]]
+
 ## Examples and tutorials
 * [[Examples Output LEDs]]
 * [[Examples Input Switch]]
@@ -40,8 +42,14 @@
 * [[MSFS2020 How to Create a Blinking LED configuration]]
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
+
 ## X-Plane
 * [[Getting started with XPlane]]
+
+## Workshops
+* [MobiFlight Workshop - Beginner](workshop-beginner)
+* [MobiFlight Workshop - Advanced](workshop-advanced)
+
 ## Additional Information
 * [[FAQ]]
 * [[Developer Guide]]
@@ -49,10 +57,9 @@
 * [[How board detection and firmware flashing works]]
 * [[Adding a custom board to MobiFlight]]
 * [[Licenses]]
-## Firmware
+
+### Firmware
 * [[Memory Consumption]]
 * [[Time Consumption]]
 * [[Buttons]]
 * [[How to setup a custom device]]
-## Workshops
-* [Beginner Workshop](workshop-beginner) 

@@ -59,8 +59,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle]]
 * [[Playing-sounds-by-sending-keystrokes-to-AutoHotKey]]
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
-* [MobiFlight Workshop - Beginner](workshop-beginner.md)
-* [MobiFlight Workshop - Advanced](workshop-advanced.md)
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
@@ -89,7 +87,14 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Generics about Multiplexers in MobiFlight]]
 * [[A very quick guide to ordering PCBs online on JLCPCB]]
 
+### Workshops
+* [MobiFlight Workshop - Beginner](workshop-beginner)
+* [MobiFlight Workshop - Advanced](workshop-advanced)
+
 ### Additional information
 * [[FAQ]]
 * If you are a developer check out our [[Developer Guide]]
+* [[MSFS2020 SimConnect]]
+* [[How board detection and firmware flashing works]]
+* [[Adding a custom board to MobiFlight]]
 * [[Licenses]]
