@@ -1,5 +1,3 @@
-# Adding a custom board to MobiFlight
-
 If you want to setup an own custom device and the above mentioned files nedd not to be modified (hopefully for the most cases), follow the steps under [Setup Custom Device](https://github.com/MobiFlight/MobiFlight-Connector/wiki/How-to-setup-a-custom-device).
 If you want to use an existing custom device which is now supported like:
 * FCU/EFIS display from KAV simulation
