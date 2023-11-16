@@ -1,9 +1,11 @@
 If you want to setup an own custom device and the above mentioned files nedd not to be modified (hopefully for the most cases), follow the steps under [Setup Custom Device](https://github.com/MobiFlight/MobiFlight-Connector/wiki/How-to-setup-a-custom-device).
+
 If you want to use an existing custom device which is now supported like:
 * FCU/EFIS display from KAV simulation
 * sending data via I2C (Generic I2C device)
 * GNC255 display as base for your own extensions
 jump below.
+
 If your custom device needs modifications in one or more existing devices or other base files, follow the next steps.
 
 ## Adding a custom board
