@@ -61,7 +61,7 @@ Boards without MobiFlight firmware installed are detected based on the VID/PID o
 
 To avoid this and give your users the best initial experience it is best practice to ship your boards with your custom firmware pre-installed. Boards that have MobiFlight firmware already installed are detected using the `MobiFlight Type` value instead of the VID/PID. With the custom firmware pre-installed and the correct `.board.json` file added to the `Boards` folder, MobiFlight will automatically know your board is custom and will use the custom values from the board file when connected.
 
-*## How to use Custom Devices supported from MF
+## How to use Custom Devices supported from MF
 
 Mobiflight supports some Custom Deiveces per default.
 For now these Custom Deiveces are:
