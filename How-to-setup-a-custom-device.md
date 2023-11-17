@@ -77,7 +77,7 @@ See all hints in the files. It is also a good idea to check how the examples are
 
 ## Overview how the json files are related
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/e9b1d968-8d3a-4ea1-b17d-79782af6f601)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/0123829b-27c1-49ad-96d2-30a751da6e25)
 
 ## Firmware version
 
