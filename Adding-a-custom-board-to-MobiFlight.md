@@ -91,6 +91,6 @@ The last step is to get the required firmware file. For now only the firmware fo
 
 There is one special Custom Device named `all_CustomDevices`. This version has all 3 Custom Devices included. Copy all missing device.json files, all missing board.json files (after renaming the existing) and the firmware file to the respective folder like decribed above.
 
-As a last step start Mobiflight, open Mobiflight Modules and click an `Update firmware`. You can choose which firmware version could be flashed. Choose the one for the Custom Device you want to use.
+As a last step start Mobiflight, open Mobiflight Modules and click an `Update firmware`. You can choose which firmware version could be flashed. Choose the one for the Custom Device you want to use. If you have already installed a standard firmware on your board, you have to reset the board before uploading the custom firmware. Be sure that you have saved your config to your local drive! 
 
 Once you have this done, you can click on _Add Device_->_Custom Device_ and all custom devices will be listed which are supported from this FW version you have uploaded before. If you have already installed a firmware on the board you want to use for Custom Devices, you have to reset the board before flashing the new firmware. But caution, an already existing config will also be deleted!
