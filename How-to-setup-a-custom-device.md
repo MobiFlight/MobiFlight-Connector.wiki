@@ -78,3 +78,7 @@ See all hints in the files. It is also a good idea to check how the examples are
 ## Overview how the json files are related
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/a61765dc-e07c-493e-b5c6-1f908e50afd0)
+
+## Firmware version
+
+See [firmware version](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Adding-a-custom-board-to-MobiFlight#step-2-setting-the-firmware-version) for setting up the firmware version.
