@@ -77,4 +77,4 @@ See all hints in the files. It is also a good idea to check how the examples are
 
 ## Overview how the json files are related
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/fddfb43e-dcd9-449b-8615-b9f06c9de9d0)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/a61765dc-e07c-493e-b5c6-1f908e50afd0)
