@@ -81,4 +81,4 @@ See all hints in the files. It is also a good idea to check how the examples are
 
 ## Firmware version
 
-See [firmware version](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Adding-a-custom-board-to-MobiFlight#step-2-setting-the-firmware-version) for setting up the firmware version.
+See the [additional hints](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Adding-a-custom-board-to-MobiFlight#step-2-setting-the-firmware-version) for setting up the firmware version.
