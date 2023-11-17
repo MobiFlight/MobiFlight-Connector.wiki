@@ -16,20 +16,29 @@ This wiki outlines the steps required to do this, using a custom radio PCB built
 
 ## Step 1: Modifying the firmware
 
-In order for MobiFlight to recognize the custom PCB as a specific type of board you need to compile the firmware with a custom value for the `MOBIFLIGHT_TYPE`. This value is located in the `platformio.ini` file that corresponds to the microcontroller type used on the custom PCB.
+In order for MobiFlight to recognize the custom PCB as a specific type of board you need to compile the firmware with a custom value for the `MOBIFLIGHT_TYPE`. This value is located in the `MFBoards.h` file that corresponds to the microcontroller type and can get be overwritten by adding:
 
 ```C++
 '-DMOBIFLIGHT_TYPE="Custom Radio"'
 ```
 
-In addition the #define values for the various input/output types can be modified, e.g. to increase the number of available buttons or LCD displays.
+into section `build_flags =` within the platformio.ini file.
 
-Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight:
+Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight. It is done in the same way as `MOBIFLIGHT_TYPE` by adding `MOBIFLIGHT_NAME in the same section of the `platformio.ini`file:
 
 ```C++
-#define MOBIFLIGHT_NAME     "Custom Radio"
+'-DMOBIFLIGHT_NAME="Custom Radio"'
 ```
 
+If both are added, it should look like:
+```C++
+build_flags = 
+	${env.build_flags}
+	'-DMOBIFLIGHT_TYPE="MobiFlight Mega"'
+	-I./_Boards/Atmel/Board_Mega
+```
+
+In addition the #define values for the various input/output types can be modified, e.g. to increase the number of available buttons or LCD displays.
 
 If you are manually building the firmware locally for distribution you should force the version number of the firmware to something other than the default by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11). The version number should be [at least 2.4.2](https://github.com/MobiFlight/MobiFlight-Connector/blob/e816d3ab65bbb2422163c8a4436e2aa78c81ba50/MobiFlight/MobiFlightModule.cs#L29C1-L36C1)
 so MobiFlight knows the firmware supports regenerating serial numbers, setting the board name, TM1637 displays, and custom devices.
