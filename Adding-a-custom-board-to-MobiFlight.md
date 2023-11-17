@@ -41,10 +41,12 @@ build_flags =
 
 In addition the #define values for the various input/output types can be modified, e.g. to increase the number of available buttons or LCD displays.
 
+## Step 2: Setting the firmware version
+
 If you are manually building the firmware locally for distribution you should force the version number of the firmware to something other than the default by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11). The version number should be [at least 2.4.2](https://github.com/MobiFlight/MobiFlight-Connector/blob/e816d3ab65bbb2422163c8a4436e2aa78c81ba50/MobiFlight/MobiFlightModule.cs#L29C1-L36C1)
 so MobiFlight knows the firmware supports regenerating serial numbers, setting the board name, TM1637 displays, and custom devices.
 
-## Step 2: Creating a `.board.json` file for the desktop app
+## Step 3: Creating a `.board.json` file for the desktop app
 
 MobiFlight uses `.board.json` files located in the `Boards` folder to know what types of boards are supported and how to detect them. Custom PCBs should create a new `.board.json` file with the settings necessary for the custom board.
 
@@ -58,7 +60,7 @@ You can also modify the `ModuleLimits` values to match whatever increased device
 
 Don't forget to change the `LatestFirmwareVersion` to match the version number set in step 1.
 
-## Step 3: Testing it all out
+## Step 4: Testing it all out
 
 To test this all works put a copy of your custom `board.json` file in the `Boards` folder of the connector on the desktop. Put the firmware in the `firmware` folder. Connect your custom PCB then run MobiFlight.
 
