@@ -35,7 +35,7 @@ If both are added, it should look like:
 build_flags = 
 	${env.build_flags}
 	'-DMOBIFLIGHT_TYPE="Custom Radio"'
-        '-DMOBIFLIGHT_TYPE="Custom Radio"'
+        '-DMOBIFLIGHT_NAME="Custom Radio"'
 	-I./_Boards/Atmel/Board_Mega
 ```
 
