@@ -24,7 +24,7 @@ In order for MobiFlight to recognize the custom PCB as a specific type of board 
 
 into section `build_flags =` within the platformio.ini file.
 
-Optionally you can modify the `MOBIFLIGHT_NAME` #define, which specifies the default name for the board when it is initially detected by MobiFlight. It is done in the same way as `MOBIFLIGHT_TYPE` by adding `MOBIFLIGHT_NAME in the same section of the `platformio.ini`file:
+Optionally you can modify the `MOBIFLIGHT_NAME`, which specifies the default name for the board when it is initially detected by MobiFlight. It is done in the same way as `MOBIFLIGHT_TYPE` by adding `MOBIFLIGHT_NAME` in the same section of the `platformio.ini` file:
 
 ```C++
 '-DMOBIFLIGHT_NAME="Custom Radio"'
