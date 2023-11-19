@@ -213,7 +213,7 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 * **Compare Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79efb2fb-0fec-41d5-8bdb-47283c7a40da)
 
   The Compare modifier allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
