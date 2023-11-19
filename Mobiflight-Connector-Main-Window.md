@@ -53,7 +53,15 @@ The config list items contain the following information:
 * **Flight Sim Value**- The last raw value which has been received from the sim or which has been stored in a MobiFlight variable. Only up-to-date if MobiFlight is connected to the flight sim and running ("Run"-Mode).
 * **Output Value** - Current value which is used for the output device. This value can vary from the original raw value according to the rules you configure in the Config Wizard (Transform, compare, interpolation).
 * **...**- Click on the button to access the Config-Wizard (see. 2.). You can also open the Config-Wizard by double clicking on the row.
-* **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
+* **Config line operations**
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d2d45b69-1842-4a03-beb3-0a056b9e8b13)
+
+  * **Copy** Copy the selected row.
+  * **Paste** Paste the copied row in the selected location.
+  * **Duplicate row** Create a new row with identical parameters to the selected row (like copy/paste combined).
+  * **Delete row(s)** Delete the selected row(s)
+  * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
 ### Configuration list - Inputs
 ![](images/main/main-form-inputs.png)
