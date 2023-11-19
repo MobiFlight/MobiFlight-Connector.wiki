@@ -211,7 +211,12 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/34c3c5dd-24e1-44bf-aa06-c31515ca51bb)
 
-Contains the Config References section and the Modifiers section
+Contains the Config References section and the Modifiers section.
+
+### Config References
+* Config References allow us to access the value of an output config to be used in another input or output config.  
+* The value of a config reference is linked to a placeholder character.  
+* This character can be any ASCII character. 
 
 ### Modifiers Section
 
