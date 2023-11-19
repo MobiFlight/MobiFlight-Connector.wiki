@@ -89,7 +89,7 @@ Found at the bottom left corner of the Mobiflight window.
     * for SimConnect - the WASM module is not started, make sure it is installed correctly.
   * green - MobiFlight is successfully connected to your flight sim.
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d415200e-74bd-406f-8907-8247f0cdec2e)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/0a6e4e91-b12f-4fd0-84b6-585d159592b1)
 
 * **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
   * Green - The linked profile for the current aircraft in the simulator is loaded.
