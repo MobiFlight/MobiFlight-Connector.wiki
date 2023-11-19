@@ -73,7 +73,12 @@ The config list items contain the following information:
 * **Input** - It shows the name of the used input device and the module's name. You can sort configs by this column. 
 * **Type**- The type of input device. You can sort configs by this column. 
 * **...**- Click on the button to access the Input-Config-Wizard (see. 3.). You can also open the Input-Config-Wizard by double clicking on the row.
-* **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop input config lines to change their position in the list.
+* **Config line operations**
+  * **Copy** Copy the selected row.
+  * **Paste** Paste the copied row in the selected location.
+  * **Duplicate row** Create a new row with identical parameters to the selected row (like copy/paste combined).
+  * **Delete row(s)** Delete the selected row(s)
+  * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
 ### Statusbar
 Found at the bottom left corner of the Mobiflight window.
