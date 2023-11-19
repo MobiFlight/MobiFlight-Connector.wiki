@@ -53,7 +53,7 @@ The config list items contain the following information:
 * **Flight Sim Value**- The last raw value which has been received from the sim or which has been stored in a MobiFlight variable. Only up-to-date if MobiFlight is connected to the flight sim and running ("Run"-Mode).
 * **Output Value** - Current value which is used for the output device. This value can vary from the original raw value according to the rules you configure in the Config Wizard (Transform, compare, interpolation).
 * **...**- Click on the button to access the Config-Wizard (see. 2.). You can also open the Config-Wizard by double clicking on the row.
-* **Drag and Drop** As of Beta version 9.7.1.9 You can drag and drop output config lines to change their position in the list.
+* **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
 ### Configuration list - Inputs
 ![](images/main/main-form-inputs.png)
@@ -67,7 +67,7 @@ The config list items contain the following information:
 * **Input** - It shows the name of the used input device and the module's name. You can sort configs by this column. 
 * **Type**- The type of input device. You can sort configs by this column. 
 * **...**- Click on the button to access the Input-Config-Wizard (see. 3.). You can also open the Input-Config-Wizard by double clicking on the row.
-* **Drag and Drop** As of Beta version 9.7.1.9 You can drag and drop input config lines to change their position in the list.
+* **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop input config lines to change their position in the list.
 
 ### Statusbar
 ![](images/main/main-form-statusbar-animated.gif)
