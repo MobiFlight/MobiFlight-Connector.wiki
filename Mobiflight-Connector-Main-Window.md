@@ -211,6 +211,11 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/34c3c5dd-24e1-44bf-aa06-c31515ca51bb)
 
+* **Transform Modifier**
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
+
+
 * **Compare Modifier** 
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
