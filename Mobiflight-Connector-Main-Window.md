@@ -219,7 +219,9 @@ Contains the Config References section and the Modifiers section.
 * Config References allow us to access the value of an output config to be used in another input or output config.  
 * The value of a config reference is linked to a placeholder character.  
 * This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. 
-* Predefined placeholders are `$` (current config value) and `@` (analog input value) 
+* Predefined placeholders are 
+  `$` (current config value) and 
+  `@` (analog input value) 
 * For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
 
 ### Modifiers Section
