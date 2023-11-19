@@ -91,7 +91,6 @@ The settings dialog provides access to general and module specific configuration
 You can access the settings dialogue via the main menu "Extras" &gt; "Settings".
 
 ### General Tab
-![](images/settings/settings-general.png)
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d81bd089-c9c4-43f8-8b25-275a316681d7)
 
 The following options can be configured on the general settings tab:
