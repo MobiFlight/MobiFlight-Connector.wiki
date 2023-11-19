@@ -218,7 +218,7 @@ Contains the Config References section and the Modifiers section.
 
 * Config References allow us to access the value of an output config to be used in another input or output config.  
 * The value of a config reference is linked to a placeholder character.  
-* This character can be any ASCII character. 
+* This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. For example: If a formula such as <if($=0,1,0)>
 
 ### Modifiers Section
 
