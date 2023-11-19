@@ -72,6 +72,8 @@ The config list items contain the following information:
 ### Statusbar
 Found at the bottom left corner of the Mobiflight window.
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/30ff96c8-9e49-4e9a-8a2d-c15f39bbc04e)
+
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
 
 * **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
@@ -90,6 +92,7 @@ Found at the bottom left corner of the Mobiflight window.
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d415200e-74bd-406f-8907-8247f0cdec2e)
 
 * **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
+  * Green - The linked profile for the current aircraft in the simulator is loaded.
   * Link current config. Active when the current profile loaded in Mobiflight is not linked to the current aircraft loaded in the simulator. Pressing will link this profile to the current aircraft loaded.
   * Open linked config. Active if the current aircraft loaded in the simulator has a linked profile, not currently loaded.
   * Remove link. Deletes the link between the current aircraft and the current profile.
