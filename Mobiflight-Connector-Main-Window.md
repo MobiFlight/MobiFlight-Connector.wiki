@@ -72,16 +72,28 @@ The config list items contain the following information:
 ### Statusbar
 ![](images/main/main-form-statusbar-animated.gif)
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
+
 * **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
   * yellow - No supported module has been found
   * green - at least one supported module has been recognized on your PC
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7145e9db-67dc-4d5a-84e2-33b4883f6868)
+
 * **Sim Status**- indicates the status of your flight sim connection.
   * yellow - There is no flight sim connection - Possible reasons: 
     * your flightsimulator has not been started yet,
     * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
     * for SimConnect - the WASM module is not started, make sure it is installed correctly.
   * green - MobiFlight is successfully connected to your flight sim.
-* **Offline Mode** - Indicates whether you are currently in "Offline Mode".
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d415200e-74bd-406f-8907-8247f0cdec2e)
+
+* **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
+  * Link current config. Active when the current profile loaded in Mobiflight is not linked to the current aircraft loaded in the simulator. Pressing will link this profile to the current aircraft loaded.
+  * Open linked config. Active if the current aircraft loaded in the simulator has a linked profile, not currently loaded.
+  * Remove link. Deletes the link between the current aircraft and the current profile.
+  * Auto-load linked config. Will automatically load the linked profile whenever the linked aircraft is loaded in the simulator.
 * **Status Info...** - Indicates status of your execution mode
   * "Status Info..." - The software is currently not in Run Mode. You stopped it or an have not yet started it. While not running, the FSUIPC values will and attached devices will not be updated.
   * "Running..." - Currently MobiFlight Connector is in "Run-Mode". Values are read from and written to FSUIPC, output and input devices are also updated.  Hint: As long as the little dots move around, the application is running fine. Should they stop to move it is likely that an error occured and the "Run mode" stopped or the application has to be restarted (latter case happens only very rarely).
