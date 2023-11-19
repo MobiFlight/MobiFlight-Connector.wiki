@@ -250,7 +250,11 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
 * **Interpolation Modifier** 
 
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d5f1ed72-ebdc-4600-ba1d-f9856eebad6f)
+
 * **Blink Modifier** 
+
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33bc515e-046d-49e5-8084-e2c07ab619b9)
 
 * **Padding Modifier** 
 
