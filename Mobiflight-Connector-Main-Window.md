@@ -223,11 +223,11 @@ Example:** The indication of the Flaps Position - the output that drives the LED
   * **Tips & Tricks for comparisons**
   The following possibilites are availabe for the fields "set it to" and "else set it to":
 
-  * You can leave the field empty to use the currently provided value.
-  * You can also use "$" to reference the currently provided number.
-  * If you want to blank a 7-segment display module, you can use "SPACES"
-  * You can use characters as values for 7-segment displays, e.g. dashes "---"
-  * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
+    * You can leave the field empty to use the currently provided value.
+    * You can also use "$" to reference the currently provided number.
+    * If you want to blank a 7-segment display module, you can use "SPACES"
+    * You can use characters as values for 7-segment displays, e.g. dashes "---"
+    * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
 
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
