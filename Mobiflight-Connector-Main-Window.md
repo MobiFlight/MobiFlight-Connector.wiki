@@ -213,8 +213,9 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 * **Transform Modifier**
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
 
+  The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). 
 
 * **Compare Modifier** 
 
