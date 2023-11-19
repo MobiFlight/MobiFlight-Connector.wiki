@@ -226,7 +226,9 @@ Contains the Config References section and the Modifiers section.
 
 ### Modifiers Section
 
-Modifiers are used to change the value or appearance of a the value received by an output config.  There are currently six modifiers available:
+Modifiers are used to change the value or appearance of the value received by an output config.  You can think of modifiers as a chain where each modifier is a link.  Each output from one modifier is passed to the next modifier as input in the chain.  If convenient, the a given modifier may be used more than once in the chain.
+
+There are currently six modifiers available:
 1. Transform
 1. Compare
 1. Interpolation
