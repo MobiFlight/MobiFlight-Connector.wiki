@@ -226,6 +226,14 @@ Contains the Config References section and the Modifiers section.
 
 ### Modifiers Section
 
+Modifiers are used to change the value or appearance of a the value received by an output config.  There are currently six modifiers available:
+1. Transform
+1. Compare
+1. Interpolation
+1. Blink
+1. Padding
+1. Substring
+
 * **Transform Modifier**
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
