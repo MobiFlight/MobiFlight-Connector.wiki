@@ -97,9 +97,11 @@ The following options can be configured on the general settings tab:
 
 * **Recent files** - Set the number of files which are shown in the recent files list. 5 is default.
 * **Logging** - if you experience problems with the software it might be helpful to enable the logging mode and set the Log level to info or debug. You can later provide the information on the forum so that the cause of the problem can be found more easily. Normally you do not need to active logging - it slows down the performance a little and might cause problems e.g. with encoder readings.**
-* **Offline Mode** - You can execute MobiFlight configs even without an active flight simulator connection. This can be useful for testing and if MobiFlight does not support your flight sim natively.
 * **Beta Versions** - Activate the option to participate in the beta program. You will receive update notification when a new beta version has been released. Have in mind that beta-versions are not as stable as official releases.
 * **Community Feedback Program** - Activate the option to participate in the [MobiFlight Feedback Program](https://www.mobiflight.com/en/documentation/community-feedback-program.html)
+* **Run Options** 
+  * Automatically perform retrigger action with "run"-mode.  Will automatically send your panel switches status to the simulator when entering Run mode.
+  * Minimize to System Tray on Autorun. Will minimize the Mobiflight window to the System Tray after starting, if Autorun is activated.
 * **Language** - You can select the language for the UI. A change will require a MobiFlight restart.
   * System Default - Your current system settings
   * English - English interface
