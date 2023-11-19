@@ -202,9 +202,12 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 ![](images/config-wizard/config-wizard-sim-variable-xplane-animated.gif)
 
 * **DatRef** - provide the path to the DataRef
-* **Transform** - like with other sim variabled you can also transform the value using the expression syntax.
+* **Transform** - like with other sim variables you can also transform the value using the expression syntax.
  
-### "Compare"-Tab
+### "Compare"-Tab (has been deprecated as of Mobiflight 9.7.1.6 beta and moved to the Modify tab)
+
+### Modify Tab ###
+
 ![](images/config-wizard/config-wizard-compare.gif)
 
 The Comparison-Tab allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.
