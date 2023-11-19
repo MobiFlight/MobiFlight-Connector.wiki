@@ -83,12 +83,11 @@ Found at the bottom left corner of the Mobiflight window.
 * **Sim Status**- indicates the status of your flight sim connection.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7145e9db-67dc-4d5a-84e2-33b4883f6868)
-
-    * yellow - There is no flight sim connection - Possible reasons: 
-      * your flightsimulator has not been started yet,
-      * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
-      * for SimConnect - the WASM module is not started, make sure it is installed correctly.
-    * green - MobiFlight is successfully connected to your flight sim.
+  * yellow - There is no flight sim connection - Possible reasons: 
+    * your flightsimulator has not been started yet,
+    * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
+    * for SimConnect - the WASM module is not started, make sure it is installed correctly.
+  * green - MobiFlight is successfully connected to your flight sim.
 
 * **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
 
