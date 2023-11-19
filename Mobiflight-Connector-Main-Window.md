@@ -75,9 +75,9 @@ Found at the bottom left corner of the Mobiflight window.
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/30ff96c8-9e49-4e9a-8a2d-c15f39bbc04e)
 
 * **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
-    * yellow - No supported module has been found
-    * green - at least one supported module has been recognized on your PC
+* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
+*     * yellow - No supported module has been found
+*     * green - at least one supported module has been recognized on your PC
 
 * **Sim Status**- indicates the status of your flight sim connection.
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7145e9db-67dc-4d5a-84e2-33b4883f6868)
