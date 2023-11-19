@@ -77,19 +77,18 @@ Found at the bottom left corner of the Mobiflight window.
 * **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
-
-  * yellow - No supported module has been found
-  * green - at least one supported module has been recognized on your PC
+    * yellow - No supported module has been found
+    * green - at least one supported module has been recognized on your PC
 
 * **Sim Status**- indicates the status of your flight sim connection.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7145e9db-67dc-4d5a-84e2-33b4883f6868)
 
-  * yellow - There is no flight sim connection - Possible reasons: 
-    * your flightsimulator has not been started yet,
-    * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
-    * for SimConnect - the WASM module is not started, make sure it is installed correctly.
-  * green - MobiFlight is successfully connected to your flight sim.
+    * yellow - There is no flight sim connection - Possible reasons: 
+      * your flightsimulator has not been started yet,
+      * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
+      * for SimConnect - the WASM module is not started, make sure it is installed correctly.
+    * green - MobiFlight is successfully connected to your flight sim.
 
 * **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
 
