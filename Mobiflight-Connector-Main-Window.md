@@ -70,7 +70,7 @@ The config list items contain the following information:
 * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop input config lines to change their position in the list.
 
 ### Statusbar
-![](images/main/main-form-statusbar-animated.gif)
+Found at the bottom left corner of the Mobiflight window.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
 
