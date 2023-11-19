@@ -97,7 +97,10 @@ Found at the bottom left corner of the Mobiflight window.
   * Open linked config. Active if the current aircraft loaded in the simulator has a linked profile, not currently loaded.
   * Remove link. Deletes the link between the current aircraft and the current profile.
   * Auto-load linked config. Will automatically load the linked profile whenever the linked aircraft is loaded in the simulator.
-* **Status Info...** - Indicates status of your execution mode
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/576bfdbf-7c47-4ac0-88e7-5f92ff213792)
+
+* **Status Info...** - Bottom right corner of the main Mobiflight window.  It indicates status of your execution mode
   * "Status Info..." - The software is currently not in Run Mode. You stopped it or an have not yet started it. While not running, the FSUIPC values will and attached devices will not be updated.
   * "Running..." - Currently MobiFlight Connector is in "Run-Mode". Values are read from and written to FSUIPC, output and input devices are also updated.  Hint: As long as the little dots move around, the application is running fine. Should they stop to move it is likely that an error occured and the "Run mode" stopped or the application has to be restarted (latter case happens only very rarely).
 
