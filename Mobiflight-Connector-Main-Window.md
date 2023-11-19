@@ -71,6 +71,7 @@ The config list items contain the following information:
 
 ### Statusbar
 Found at the bottom left corner of the Mobiflight window.
+
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/30ff96c8-9e49-4e9a-8a2d-c15f39bbc04e)
 
 * **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
