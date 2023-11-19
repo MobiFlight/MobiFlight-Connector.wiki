@@ -258,7 +258,11 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
 * **Padding Modifier** 
 
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79dce26b-0935-4880-8942-1fe0ec55bd5e)
+
 * **Substring Modifier** 
+
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/1e93aee0-d4f3-460c-af96-49733fbe6701)
 
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
