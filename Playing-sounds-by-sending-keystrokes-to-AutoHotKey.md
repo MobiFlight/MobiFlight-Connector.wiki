@@ -31,7 +31,9 @@ In this example we do a low fuel warning sound when the fuel quantity goes below
 - Finally we set the "Display" to "Input Action" to create the keyboard event for Autohotkey.
 
 First the fuel quanity read, create a new input configuration:
+
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/2587818/e6473064-2fa6-4b1e-82cb-14ce450f8b5c)
+
 Set the Transform to `if($<3,1,0)` so that our output value is set to 1 whenever the fuel quantity is below 3 gallons, as an example.
 
 To send the keystroke, we will use a bit of a workaround, since MobiFlight only supports keyboard events from input devices like switches. So we set our "Display" to "Input Action" and specify the keyboard shortcut there. Since our value is either 0 or 1, we will choose the "OnPress / OnRelease" option which generates the OnPress event when the fuel quantity gets low enough for a warning.
