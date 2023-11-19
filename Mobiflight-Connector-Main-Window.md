@@ -213,21 +213,21 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 * **Compare Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79efb2fb-0fec-41d5-8bdb-47283c7a40da)
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
 
   The Compare modifier allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
 
   Hint:**You can only define one comparison rule. It is not possible to define e.g. a lower and upper limit at the same time. **You must use the powerful feature of "Preconditions" for this. With Preconditions you can combine an unlimited number of such conditions.
 
-### Tips & Tricks for comparisons
-The following possibilites are availabe for the fields "set it to" and "else set it to":
+  * **Tips & Tricks for comparisons**
+  The following possibilites are availabe for the fields "set it to" and "else set it to":
 
-* You can leave the field empty to use the currently provided value.
-* You can also use "$" to reference the currently provided number.
-* If you want to blank a 7-segment display module, you can use "SPACES"
-* You can use characters as values for 7-segment displays, e.g. dashes "---"
-* You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
+  * You can leave the field empty to use the currently provided value.
+  * You can also use "$" to reference the currently provided number.
+  * If you want to blank a 7-segment display module, you can use "SPACES"
+  * You can use characters as values for 7-segment displays, e.g. dashes "---"
+  * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
 
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
