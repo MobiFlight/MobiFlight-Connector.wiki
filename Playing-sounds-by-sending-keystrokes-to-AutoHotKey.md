@@ -11,6 +11,7 @@ Right click and select "Open" with AutoHotKey (you can see the icon here in the 
 Here's a quick script to play a sound when a given (Shift-F12) keyboard input is detected:
 
 ```
+#Requires AutoHotkey v2.0
 ~+F12::SoundPlay, C:\vPilot\Sounds\SelCal.wav
 return
 ```
