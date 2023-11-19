@@ -222,7 +222,6 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
   * **Tips & Tricks for comparisons**
   The following possibilites are availabe for the fields "set it to" and "else set it to":
-
     * You can leave the field empty to use the currently provided value.
     * You can also use "$" to reference the currently provided number.
     * If you want to blank a 7-segment display module, you can use "SPACES"
