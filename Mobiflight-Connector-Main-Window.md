@@ -217,7 +217,7 @@ Contains the Config References section and the Modifiers section.
  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/b7c1f7e4-a39a-41e1-b090-f2daa95bdab9)
 
 * Config References allow us to access the value of an output config to be used in another input or output config.  
-* The value of a config reference is linked to a placeholder character.  
+* The value of a config reference is linked to a placeholder character. This character link is only valid inside the input or output config where the Config Reference is made.  In other words, the same placeholder character can be used to reference different independent values, in separate Config Reference definitions.  There is no conflict.
 * This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. 
 * Predefined placeholders are 
   * `$` (current config value) and 
@@ -248,6 +248,14 @@ Example:** The indication of the Flaps Position - the output that drives the LED
   * If you want to blank a 7-segment display module, you can use "SPACES"
   * You can use characters as values for 7-segment displays, e.g. dashes "---"
   * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
+
+* **Interpolation Modifier** 
+
+* **Blink Modifier** 
+
+* **Padding Modifier** 
+
+* **Substring Modifier** 
 
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
