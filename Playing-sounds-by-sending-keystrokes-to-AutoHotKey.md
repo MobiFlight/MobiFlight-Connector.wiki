@@ -22,4 +22,25 @@ The specifics of this can be found in documentation, but save this to a file lik
 
 As our synthetic keyboard input is not intended to MSFS2020, but rather to AutoHotKey, we don't need to worry about the limitation of MSFS to not see programmatically generated keyboard input, and the event should work.
 
+## How do I make a sound when something happens in the simulator?
+
+In this example we do a low fuel warning sound when the fuel quantity goes below a certain value. This requires an extra step, because MobiFlight supports keyboard shortcuts only from input devices. However we can use a workaround as detailed below:
+
+- We create an output config to read the fuel quantity on selected tank from the simulator
+- We then create a Transform rule to set our config value to 1 when the fuel quantity is below a certain value
+- Finally we set the "Display" to "Input Action" to create the keyboard event for Autohotkey.
+
+First the fuel quanity read, create a new input configuration:
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/2587818/e6473064-2fa6-4b1e-82cb-14ce450f8b5c)
+Set the Transform to `if($<3,1,0)` so that our output value is set to 1 whenever the fuel quantity is below 3 gallons, as an example.
+
+To send the keystroke, we will use a bit of a workaround, since MobiFlight only supports keyboard events from input devices like switches. So we set our "Display" to "Input Action" and specify the keyboard shortcut there. Since our value is either 0 or 1, we will choose the "OnPress / OnRelease" option which generates the OnPress event when the fuel quantity gets low enough for a warning.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/2587818/fba416cb-9fc2-47a2-a127-d6323af7b060)
+
+You can name your Output configuration so that it includes the defined shortcut key, so you can have them nicely listed for when you want to add them to the Autohotkey script.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/2587818/b2f922ac-cb35-4560-ab72-a410c44dc22b)
+
+
 Happy flying!
