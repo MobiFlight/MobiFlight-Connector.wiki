@@ -29,7 +29,7 @@ The menu bar contains the following items
   * Information about current software version
 
 ### Main toolbar
-![](images/main/main-form-toolbar.png)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/cf48451e-86cb-4eaf-a4d0-8b2f8a6dd223)
 
 * **Save** - save the current configuration. It is enabled if there are changes made to the current configuration.
 * **Run** - executes the current configuration. It is only clickable if supported modules are recognized (MobiFlight Board or Arcaze) and your flight sim is running
