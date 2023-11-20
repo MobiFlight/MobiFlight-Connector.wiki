@@ -156,11 +156,21 @@ On the "MobiFlight Modules"-Tab you can configure your mobiflight boards. You ca
 * Flash a stock arduino board so that it turns into a MobiFlight boardSee the <a href="en/documentation/firmware.html">firmware update documentation for details</a>
 * You can configure your MobiFlight board by adding or removing devicesSee the <a href="en/tutorials.html">tutorials section for the different device types</a>
 
-* **Modules context menu**
+**Modules context menu**
 Right clicking on a module icon brings up this context menu
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33ad7e61-1a26-415f-86c9-1c5e4348958b)
 
+* **Add device** - Create a new device entry for this board
+* **Remove device** - Delete a device entry in this board
+* **Upload Config** - Upload the current device config to the board
+* **Open** - Open a device config backup file (mfmc)
+* **Save As...** - Save the current device config to a mfmc file
+* **Update Firmware** - Install or reload the Mobiflight firmware to this board
+* **Regenerate Serial** - Regenerate a new serial number for this board
+* **Reload Config** - 
+* **Reset Board** - Factory reset the board (loads blink sketch)
+* **Ignore COM port** - Specify which COM ports should not be scanned by Mobiflight
 
 ## Config-Wizard
 
