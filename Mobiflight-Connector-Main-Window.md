@@ -5,6 +5,8 @@
 ### Main menu
 ![](images/main/main-form-main-menu-animated.gif)
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/01dafef8-0494-466f-8c5e-436936310adf)
+
 The menu bar contains the following items
 
 * **File**
