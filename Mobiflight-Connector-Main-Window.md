@@ -7,23 +7,23 @@
 
 The menu bar contains the following items
 
-* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ca75c881-c479-4f36-8a8b-182ae2115edf)
 * **File**
+* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ca75c881-c479-4f36-8a8b-182ae2115edf)
   * **New** - Create a new MF Config file
   * **Open** - Open MF config file
   * **Merge** - Merge two MF config file
   * **Save As** - Save a copy of current MF config file
   * **Recent Documents** - Open a config file from your list of recently opened files (the number of files can be configured in the settings dialog)
 
-* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
 * **Extras**
+* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
   * **MSFS2020** - Install MSFS2020 WASM  module and Events
     * 
   * **Manage Orphaned serial** - Opens dialog to manage orphaned serials of arcaze modules in current config
   * **Settings**- Mobiflight-Connector main settings
 
-* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/663fbb9e-7e24-4bcb-ab8a-7386cfedb805)
 * **Help**
+* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/663fbb9e-7e24-4bcb-ab8a-7386cfedb805)
   * **Open help in web** - brings you to the current website
   * **Check for update** - checks on the internet if updates are available
   * Information about current software version
