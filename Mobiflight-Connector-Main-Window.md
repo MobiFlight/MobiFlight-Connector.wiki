@@ -67,7 +67,7 @@ The config list items contain the following information:
   * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
 ### Configuration list - Inputs
-![](images/main/main-form-inputs.png)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/09ddcf00-6bf1-4d9a-a5ed-68110625143e)
 
 The configuration list on the inputs tab shows you all entries of the currently loaded file (see file name in title bar) concerning input configuration.
 The config list items contain the following information:
