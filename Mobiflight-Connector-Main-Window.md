@@ -297,11 +297,13 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79dce26b-0935-4880-8942-1fe0ec55bd5e)
 
-  
+  Intended for output formatting, the padding modifier will pad the specified character, to the right or left, to fill the number of characters in the specified field.
 
 * **Substring Modifier** 
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/1e93aee0-d4f3-460c-af96-49733fbe6701)
+
+  This modifier will extract the specified characters (start and end position) from the input string.
 
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
