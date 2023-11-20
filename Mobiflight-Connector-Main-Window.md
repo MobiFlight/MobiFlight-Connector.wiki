@@ -400,12 +400,17 @@ First you select the desired device by choosing the MobiFlight Board (module) an
 Depending on the type you will see different Input settings options.
 
 #### Type Button
-A button offers two options or say events.
+A button offers four separate action options or events.
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a9fd4474-8c87-4f02-a2e7-883977a09324)
 
-* On Press - Is evaluated the moment the button is pressed
-* On Release - Is evaluated the moment the button is released
+* **On Press** - Is evaluated the moment the button is pressed
+* **On Release** - Is evaluated when the button is released, if the press time was less than the specified Long Release time
+* **On Hold** - Is evaluated when the button is held for longer than the specified time. Repeating event while hold is also possible.
+* **On Long Release** - Is evaluated when the button is release, if the press time was longer than the specified Long Release time
+* Hint: Note that both On Press and On Hold can be evaluated, if specified, but only either On Release or On Long Release will be evaluated depending on how long the button was pressed.
+* Most momentary buttons will only use On Press
+* Most latching switches will use On Press and On Release
 
-You don't have to assign for both events individual actions but you can.
 #### Type Encoder
 An encoder offers four options or say events.
 
