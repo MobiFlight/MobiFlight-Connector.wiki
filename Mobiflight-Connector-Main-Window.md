@@ -151,6 +151,7 @@ On the "Arcaze Modules"-Tab you can configure extension modules that you use on 
 
 ### MobiFlight Modules - Tab
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2ed78e33-28b8-4c71-9cb0-e435e008f864)
+
 On the "MobiFlight Modules"-Tab you can configure your mobiflight boards. You can:
 * Flash a stock arduino board so that it turns into a MobiFlight boardSee the <a href="en/documentation/firmware.html">firmware update documentation for details</a>
 * You can configure your MobiFlight board by adding or removing devicesSee the <a href="en/tutorials.html">tutorials section for the different device types</a>
