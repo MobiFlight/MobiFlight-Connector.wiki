@@ -45,7 +45,7 @@ The menu bar contains the following items
 * **Exit**- Closes the application. If there are still unsaved changes, you will see a message that informs you and gives you the possibility to first save your changes or discard them - as you like.
 
 ### Config view - "Output"
-![](images/main/main-form-outputs.png)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c3f6c674-a92c-45dd-93bd-f89c767a0643)
 
 The configuration list on the output tab shows you all entries of the currently loaded file (see file name in title bar).
 The config list items contain the following information:
