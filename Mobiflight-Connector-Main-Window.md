@@ -157,6 +157,7 @@ On the "MobiFlight Modules"-Tab you can configure your mobiflight boards. You ca
 * You can configure your MobiFlight board by adding or removing devicesSee the <a href="en/tutorials.html">tutorials section for the different device types</a>
 
 **Modules context menu**
+
 Right clicking on a module icon brings up this context menu
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33ad7e61-1a26-415f-86c9-1c5e4348958b)
