@@ -26,7 +26,11 @@ The menu bar contains the following items
   * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/663fbb9e-7e24-4bcb-ab8a-7386cfedb805)
   * **Open help in web** - brings you to the current website
   * **Check for update** - checks on the internet if updates are available
-  * Information about current software version
+  * **Join Discord Server** - open the Mobiflight Discord server in your browser
+  * **Visit HubHop Website** - open the HubHop main page in your browser
+  * **Visit Youtube Channel** - open the Mobiflight Youtube Channel in your browser
+  * **About** - Information about current software version
+  * **Release notes** - Notes about the latest release
 
 ### Main toolbar
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/cf48451e-86cb-4eaf-a4d0-8b2f8a6dd223)
@@ -263,18 +267,18 @@ There are currently six modifiers available:
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
 
-  The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). 
+  The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). This modifier is capable of handling string values.
 
 * **Compare Modifier** 
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
 
-  The Compare modifier allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.
+  The Compare modifier allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.  It can handle string values.
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
 
   Hint:**You can only define one comparison rule. It is not possible to define e.g. a lower and upper limit at the same time. **You must use the powerful feature of "Preconditions" for this. With Preconditions you can combine an unlimited number of such conditions.
   * **Tips & Tricks for comparisons**
-  The following possibilites are availabe for the fields "set it to" and "else set it to":
+  The following possibilities are available for the fields "set it to" and "else set it to":
     * You can leave the field empty to use the currently provided value.
     * You can also use "$" to reference the currently provided number.
     * If you want to blank a 7-segment display module, you can use "SPACES"
@@ -308,7 +312,7 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 ### Display-Tab
 ![](images/config-wizard/config-wizard-display-animated.gif)
 
-The Display-Tab allows you to define how the current value is displayed. You specify whether a LED is used or a LED 7 Segment Module or any other supported ouput type. Every output device and type has their own additional settings.
+The Display-Tab allows you to define how the current value is displayed. You specify whether a LED is used or a LED 7 Segment Module or any other supported output type. Every output device and type has their own additional settings.
 
 In the lower part of the tab page you can use the test mode function to verify that your display configuration makes sense. It triggers the same test function as if you run the Test Mode from the Main Window.
 
@@ -323,7 +327,7 @@ Options are:
   * **Use type of** - Select the type of device.
 
 #### Display - Input Action
-You can also trigger an Input Action if your current value changes. This can be either a input action based of 
+You can also trigger an Input Action if your current value changes. This can be either an input action based of 
 * Button-type - OnPress is executed when current value is "1", OnRelease is executed when current value is "0"
 * Analog input - is executed on every value change. You can reference the current value by "@" in the value field (see hint below field).
 
