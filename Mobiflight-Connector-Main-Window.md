@@ -3,7 +3,7 @@
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/01dafef8-0494-466f-8c5e-436936310adf)
 
 ### Main menu
-![](images/main/main-form-main-menu-animated.gif)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/98cb37e5-23a3-46ad-bb5e-0d88d9f99d7c)
 
 The menu bar contains the following items
 
