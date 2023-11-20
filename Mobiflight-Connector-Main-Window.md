@@ -16,7 +16,7 @@ The menu bar contains the following items
   * **Recent Documents** - Open a config file from your list of recently opened files (the number of files can be configured in the settings dialog)
 
 * **Extras**
-* ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
+  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
   * **Hubhop** - Download latest presets to update the MSFS2020 events database
   * **MSFS2020** - Install MSFS2020 WASM  module and Update legacy "events.txt" file.
   * **Manage Orphaned serial** - Opens dialog to manage orphaned serials of Arduino and Arcaze modules in current config
