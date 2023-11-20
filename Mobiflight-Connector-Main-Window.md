@@ -17,9 +17,9 @@ The menu bar contains the following items
 
 * **Extras**
 * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
-  * **MSFS2020** - Install MSFS2020 WASM  module and Events
-    * 
-  * **Manage Orphaned serial** - Opens dialog to manage orphaned serials of arcaze modules in current config
+  * **Hubhop** - Download latest presets to update the MSFS2020 events database
+  * **MSFS2020** - Install MSFS2020 WASM  module and Update legacy "events.txt" file.
+  * **Manage Orphaned serial** - Opens dialog to manage orphaned serials of Arduino and Arcaze modules in current config
   * **Settings**- Mobiflight-Connector main settings
 
 * **Help**
