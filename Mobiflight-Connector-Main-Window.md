@@ -285,13 +285,19 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d5f1ed72-ebdc-4600-ba1d-f9856eebad6f)
 
+  Create a conversion function between the input and output ranges, by defining two or more points.  Mobiflight will linearly interpolate any point in the output range given a value in the input range.  Non-linear relationships can be approximated by using multiple points of reference.
+
 * **Blink Modifier** 
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33bc515e-046d-49e5-8084-e2c07ab619b9)
 
+  Intended for use with LED outputs, the Blink modifier will generate a repeating timed sequence of ON and OFF values following the parameters defined for this modifier. More complicated blink sequences can be created by pressing the Add button to add another sequence. 
+
 * **Padding Modifier** 
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79dce26b-0935-4880-8942-1fe0ec55bd5e)
+
+  
 
 * **Substring Modifier** 
 
