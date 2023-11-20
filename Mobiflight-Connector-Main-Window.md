@@ -413,6 +413,7 @@ A button offers four separate action options or events.
 
 #### Type Encoder
 An encoder offers four options or say events.
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fd8c2d89-03a3-4549-bcf6-00e6d43be0c5)
 
 * On Left - Is evaluated whenever the encoder is turned left, but slowly
 * On Left (Fast)- Is evaluated whenever the encoder is turned left, but quicker
