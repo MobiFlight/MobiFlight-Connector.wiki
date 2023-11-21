@@ -411,6 +411,13 @@ A button offers four separate action options or events.
 * Most momentary buttons will only use On Press
 * Most latching switches will use On Press and On Release
 
+**Summary of the button action logic**
+- OnPress is always executed
+- OnHold is always executed after configured Delay
+- OnHold Repeat is always executed after first Delay and then repeatedly on RepeatDeley
+- OnRelease is always executed if OnLongRelease is not configured
+- If OnLongRelease is configured either OnRelease or OnLongRelease is executed depending on the Delay configured in OnLongRelease
+ 
 #### Type Encoder
 An encoder offers four options or say events.
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fd8c2d89-03a3-4549-bcf6-00e6d43be0c5)
