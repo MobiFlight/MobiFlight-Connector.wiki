@@ -28,7 +28,7 @@ build_flags =
 
 In addition the #define values for the various input/output types can be modified within the `MFBoards.h` file which belongs to your type of board, e.g. to increase the number of available buttons or LCD displays.
 
-If you want to disable a complete device to reduce the memory consumption, you have to add an additional #define in the `platformio.ini`file. For e.g. disabling the stepper support you have to add `-DMF_STEPPER_SUPPORT=0`. Your section `build_flags` will the look like:
+If you want to disable a complete device to reduce the memory consumption, you have to add an additional #define in the `platformio.ini`file. For e.g. disabling the stepper support you have to add `-DMF_STEPPER_SUPPORT=0`. Your section `build_flags` will then look like:
 
 ```C++
 build_flags = 
