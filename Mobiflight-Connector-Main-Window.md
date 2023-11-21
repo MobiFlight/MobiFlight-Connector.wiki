@@ -169,11 +169,11 @@ Right clicking on a module icon brings up this context menu
 * **Add device** - Create a new device entry for this board
 * **Remove device** - Delete a device entry in this board
 * **Upload Config** - Upload the current device config to the board
-* **Open** - Open a device config backup file (mfmc)
+* **Open** - Load a device config from a backup file (mfmc)
 * **Save As...** - Save the current device config to a mfmc file
 * **Update Firmware** - Install or reload the Mobiflight firmware to this board
 * **Regenerate Serial** - Regenerate a new serial number for this board
-* **Reload Config** - 
+* **Reload Config** - Reload to MF Connector the config stored in the board's EEPROM
 * **Reset Board** - Factory reset the board (loads blink sketch)
 * **Ignore COM port** - Specify which COM ports should not be scanned by Mobiflight
 
