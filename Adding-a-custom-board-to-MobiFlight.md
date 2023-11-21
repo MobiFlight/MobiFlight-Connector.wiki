@@ -26,7 +26,7 @@ build_flags =
 	-I./_Boards/Atmel/Board_Mega
 ```
 
-In addition the #define values for the various input/output types can be modified, e.g. to increase the number of available buttons or LCD displays.
+In addition the #define values for the various input/output types can be modified within the `MFBoards.h` file which belongs to your type of board, e.g. to increase the number of available buttons or LCD displays.
 
 ## Step 2: Setting the firmware version
 
