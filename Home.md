@@ -97,4 +97,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MSFS2020 SimConnect]]
 * [[How board detection and firmware flashing works]]
 * [[Adding a custom board to MobiFlight]]
+* [[Using a pre-build custom device]]
+* [[How to setup a custom device]]
 * [[Licenses]]
