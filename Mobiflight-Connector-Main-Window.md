@@ -401,7 +401,7 @@ Depending on the type you will see different Input settings options.
 
 #### Type Button
 A button offers four separate action options or events.
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/a9fd4474-8c87-4f02-a2e7-883977a09324)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6ab788bc-914c-410a-9cfa-72cdf957849d)
 
 * **On Press** - Is evaluated the moment the button is pressed
 * **On Release** - Is evaluated when the button is released, if the press time was less than the specified Long Release time
