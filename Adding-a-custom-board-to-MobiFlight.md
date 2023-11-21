@@ -5,7 +5,7 @@ This wiki outlines the steps required to do this, using a custom radio PCB built
 
 ## Step 1: Modifying the firmware
 
-In order for MobiFlight to recognize the custom PCB as a specific type of board you need to compile the firmware with a custom value for the `MOBIFLIGHT_TYPE`. This value is located in the `MFBoards.h` file that corresponds to the microcontroller type and can get be overwritten by adding:
+In order for MobiFlight to recognize the custom PCB as a specific type of board you need to compile the firmware with a custom value for the `MOBIFLIGHT_TYPE`. Add this value within the `platformio.ini` file within the environment that corresponds to the microcontroller type:
 
 ```C++
 '-DMOBIFLIGHT_TYPE="Custom Radio"'
