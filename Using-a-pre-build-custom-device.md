@@ -11,7 +11,7 @@ Within the `/Boards` folder of your Mobiflight installation folder there are two
 
 If you want to use these Custom Devices on a Raspberry Pi Pico, you have to copy the xyz_pico.board.json file to your `/Boards` folder.
 
-The last step is to get the required firmware file. For now only the firmware for KAV's FCU and EFIS display for the mega is under the folder `/firmware` available. For the generic I2C device and basic GNC255 display the firmware files can be found under https://github.com/MobiFlight/MobiFlight-FirmwareSource/releases. Once you opened this link click on `Assets` and all available firmware files are listed.
+The last step is to get the required firmware file. For now only the firmware for KAV's FCU and EFIS display for the mega is under the folder `/firmware` available. For the generic I2C device and basic GNC255 display the firmware files can be found under [Firmaware Releases](https://github.com/MobiFlight/MobiFlight-FirmwareSource/releases). Once you opened this link click on `Assets` and all available firmware files are listed.
 
 There is one special Custom Device named `all_CustomDevices`. This version has all 3 Custom Devices included. Copy all missing device.json files, all missing board.json files (after renaming the existing) and the firmware file to the respective folder like decribed above.
 
