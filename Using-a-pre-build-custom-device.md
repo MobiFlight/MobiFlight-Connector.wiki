@@ -7,7 +7,7 @@ For now these Custom Deiveces are:
 * a simple GNC255 display as a base to extend according your needs
 
 To use one of these devices you have to do some further steps.
-Within the `/Boards` folder of your Mobiflight installation folder there are two board.json files (KAV displays and generic I2C support) marked as inactive. Delete the `.inactive`to get them recognized by the connector. If you want to use the basic GNC255 display you have to download the board.json file from the Custom Device reposority https://github.com/MobiFlight/MobiFlight-CustomDevices within the folder `Mobiflight/GNC255/_connector_files`. You have also to copy the device.json file to the folder `/Devices` within your Mobiflight installation folder.
+Within the `/Boards` folder of your Mobiflight installation folder there are two board.json files (KAV displays and generic I2C support) marked as inactive. Delete the `.inactive`to get them recognized by the connector. If you want to use the basic GNC255 display you have to download the board.json file from the [Custom Device reposority](https://github.com/MobiFlight/MobiFlight-CustomDevices) within the folder `Mobiflight/GNC255/_connector_files`. You have also to copy the device.json file to the folder `/Devices` within your Mobiflight installation folder.
 
 If you want to use these Custom Devices on a Raspberry Pi Pico, you have to copy the xyz_pico.board.json file to your `/Boards` folder.
 
