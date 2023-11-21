@@ -119,7 +119,7 @@ Found at the bottom left corner of the Mobiflight window.
   * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/aca9cd7e-30fa-408e-bec6-4d1c57c40ab8)
   * "Status Info..." - The software is currently not in Run Mode. You stopped it or an have not yet started it. While not running, the FSUIPC values will and attached devices will not be updated.
   * "Running..." - Currently MobiFlight Connector is in "Run-Mode". Values are read from and written to FSUIPC, output and input devices are also updated.  Hint: As long as the little dots move around, the application is running fine. Should they stop to move it is likely that an error occured and the "Run mode" stopped or the application has to be restarted (latter case happens only very rarely).
-  * "Hubhop last update" - NEW FEATURE The date shown next to the Hubhop logo is the date of the last event database update. 
+  * **Hubhop last update** - NEW FEATURE The date shown next to the Hubhop logo is the date of the last event database update. 
 
 ## Settings dialog
 The settings dialog provides access to general and module specific configuration options.
@@ -252,7 +252,7 @@ Contains the Config References section and the Modifiers section.
   * `@` - analog input value 
 * For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
 
-### Modifiers Section
+### Modifiers Section NEW FEATURE
 
 Modifiers are used to change the value or appearance of the value received by an output config.  You can think of modifiers as a chain where each modifier is a link.  Each output from one modifier is passed to the next modifier as input in the chain.  If convenient, the a given modifier may be used more than once in the chain.
 
@@ -260,9 +260,9 @@ There are currently six modifiers available:
 1. Transform
 1. Compare
 1. Interpolation
-1. Blink
-1. Padding
-1. Substring
+1. Blink NEW FEATURE
+1. Padding NEW FEATURE
+1. Substring NEW FEATURE
 
 * **Transform Modifier**
 
@@ -406,8 +406,8 @@ A button offers four separate action options or events.
 
 * **On Press** - Is evaluated the moment the button is pressed
 * **On Release** - Is evaluated when the button is released, if the press time was less than the specified Long Release time
-* **On Hold** - Is evaluated when the button is held for longer than the specified time. Repeating event while hold is also possible.
-* **On Long Release** - Is evaluated when the button is release, if the press time was longer than the specified Long Release time
+* **On Hold** - NEW FEATURE Is evaluated when the button is held for longer than the specified time. Repeating event while hold is also possible.
+* **On Long Release** - NEW FEATURE Is evaluated when the button is release, if the press time was longer than the specified Long Release time
 * Hint: Note that both On Press and On Hold can be evaluated, if specified, but only either On Release or On Long Release will be evaluated depending on how long the button was pressed.
 * Most momentary buttons will only use On Press
 * Most latching switches will use On Press and On Release
