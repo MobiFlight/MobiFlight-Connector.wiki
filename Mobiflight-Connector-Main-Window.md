@@ -247,8 +247,8 @@ Contains the Config References section and the Modifiers section.
 * The value of a config reference is linked to a placeholder character. This character link is only valid inside the input or output config where the Config Reference is made.  In other words, the same placeholder character can be used to reference different independent values, in separate Config Reference definitions.  There is no conflict.
 * This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. 
 * Predefined placeholders are 
-  * `$` (current config value) and 
-  * `@` (analog input value) 
+  * `$` - the current value of the config  
+  * `@` - analog input value 
 * For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
 
 ### Modifiers Section
@@ -269,7 +269,7 @@ There are currently six modifiers available:
 
   The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). This modifier is capable of handling string values.
 
-* **Compare Modifier** 
+* **Compare Modifier** (Compare tab was deprecated and the function moved to the Modify tab)
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
 
