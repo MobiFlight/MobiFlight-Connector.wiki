@@ -28,6 +28,17 @@ build_flags =
 
 In addition the #define values for the various input/output types can be modified within the `MFBoards.h` file which belongs to your type of board, e.g. to increase the number of available buttons or LCD displays.
 
+If you want to disable a complete device to reduce the memory consumption, you have to add an additional #define in the `platformio.ini`file. For e.g. disabling the stepper support you have to add `-DMF_STEPPER_SUPPORT=0`. Your section `build_flags` will the look like:
+
+```C++
+build_flags = 
+	${env.build_flags}
+	'-DMOBIFLIGHT_TYPE="Custom Radio"'
+        '-DMOBIFLIGHT_NAME="Custom Radio"'
+        -DMF_STEPPER_SUPPORT=0
+	-I./_Boards/Atmel/Board_Mega
+```
+
 ## Step 2: Setting the firmware version
 
 If you are manually building the firmware locally for distribution you should force the version number of the firmware to something other than the default by modifying the `get_version.py` file to [specify an explicit version number](https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/e9b757cf41e9448b59e68dc85793a7ad08de67df/get_version.py#L11). The version number should be [at least 2.4.2](https://github.com/MobiFlight/MobiFlight-Connector/blob/e816d3ab65bbb2422163c8a4436e2aa78c81ba50/MobiFlight/MobiFlightModule.cs#L29C1-L36C1)
