@@ -250,7 +250,7 @@ Contains the Config References section and the Modifiers section.
 * Predefined placeholders are 
   * `$` - the current value of the config  
   * `@` - analog input value 
-* For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula (like `i`, `f`, or `=` )as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
+* For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula (like `i`, `f`, or `=` ) as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
 
 ### Modifiers Section NEW FEATURE
 
