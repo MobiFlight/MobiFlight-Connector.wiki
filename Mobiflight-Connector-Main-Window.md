@@ -295,7 +295,7 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
   ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33bc515e-046d-49e5-8084-e2c07ab619b9)
 
-  Intended for use with LED outputs, the Blink modifier will generate a repeating timed sequence of ON and OFF values following the parameters defined for this modifier. More complicated blink sequences can be created by pressing the Add button to add another sequence. 
+  Intended for use with LED outputs, the Blink modifier will generate a repeating timed sequence of ON and OFF values following the time parameters defined as a Blink sequence. More complicated blink sequences can be created by adding two or more sequences together. 
 
 * **Padding Modifier** 
 
