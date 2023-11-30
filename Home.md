@@ -59,6 +59,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle]]
 * [[Playing-sounds-by-sending-keystrokes-to-AutoHotKey]]
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
+* [[USB power delivery considerations]]
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
