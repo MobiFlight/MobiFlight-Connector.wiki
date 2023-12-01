@@ -18,7 +18,7 @@ Before we start looking into the details of USB power supply, we need to introdu
 In almost all cases, the host will also be the source and the device will be the sink.<sup>1</sup>
 Until the introduction of USB-C, there was a clear definition that let you distinguish a host from a device by looking at the connector. Hosts would always have a USB-A connector. USB-C changed this axiom. We will talk about it later.
 
-![grafik](https://github.com/MobiFlight/MobiFlight-Connector/assets/71044068/2360aa4d-42b7-4661-83aa-45e49b3cde3a)
+![grafik](https://github.com/MobiFlight/MobiFlight-Connector/assets/71044068/11a8222c-e2ec-4f13-bb69-4432bb1f7448)
 
 ## Power suppy via USB 2.0 and USB 3.x
 
