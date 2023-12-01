@@ -38,14 +38,14 @@ supply at least five unit loads to each port. Such ports are called high-power p
 ### USB 3.x
 For USB 3.x the same rules apply as for USB 2.0. The main difference is that we can get 150mA initially, and up to 900mA after enumeration. But wait! It is important to understand that **you don’t get 900mA automatically if you plug your USB device into a 3.x port**. You can only get the higher current if your device identifies as a USB 3.x device. A regular Arduino board, which is a USB 2.0 device, will not get more than 500mA from a USB 3.x port.
 
-### But that's not true! My board does get more than 500ma!
+### But my board does get more than 500mA!
 
 Yes... and this is the part where it becomes complicated. So far, we have only talked about the USB specifications. The thing we didn't take into consideration: Do manufacturers really care? No, they don't. Most USB hardware providers exceed the requirements of the specification with regards to power supply. They don't want to take the risk that random USB devices don't work with their hardware. In most cases you will be able to draw more power from a USB source.
 That's good for us! But please keep in mind: Strictly speaking, you're operating outside of the USB specification. **There is no guarantee that it will always work with any hardware.**
 
 ### What about USB hubs with external power supply?
 
-Here is the good news: Active USB hubs must provide 500mA per port. Fußnote2 That means if you’re using a self-powered hub, you can always assume to have 500mA (or 900mA if it's a USB 3.x hub) available on every single port.
+Here is the good news: Active USB hubs must provide 500mA per port.<sup>2</sup> That means if you’re using a self-powered hub, you can always assume to have 500mA (or 900mA if it's a USB 3.x hub) available on every single port.
 
 _to be continued_
 
