@@ -1,6 +1,6 @@
-> DISCLAIMER: Midi support not yet released
+> DISCLAIMER: Midi support will be available starting with MobiFlight V10
 
-## Content
+# Content
 MobiFlight currently contains ready to use configurations for the following midi boards:
 - [Supported midi boards](#supported-midi-boards)
    - [Behringer X-TOUCH MINI](#behringer-x-touch-mini)
@@ -12,11 +12,13 @@ MobiFlight currently contains ready to use configurations for the following midi
 
 ***
 > [!WARNING]  
-> For a not yet supported board, you need to create a new configuration file. Without, only some basic buttons do work. Follow those [instructions](#create-your-own-configuration-for-new-midi-board).
+> For a not yet supported board, you need to create a new configuration file. Without a dedicated configuration file, only some basic buttons do work and user experience is limited. Follow those [instructions](#create-your-own-configuration-for-new-midi-board).
 ***
 
-## Supported midi boards
-The Mobiflight midi board configurations are based on the default configurations of the boards. Some midi boards require some minor changes in their device configuration which usually can be done with a configuration software from the vendor. Follow the descriptions.
+# Supported midi boards
+The MobiFlight midi board configurations are based on the default firmware configurations of the boards. Some midi boards require some minor additional changes in their device configuration, usually to be done with a configuration software from the vendor. Follow the descriptions in the respective board chapter.
+
+As an alternative, MobiFlight ships ready to use firmware board configurations, which might be loaded in the board editors. They are installed to the following directory: ```yourInstallationDir\MidiBoards\BoardEditorConfigs```. Use at your own risk.
 
 ## Behringer X-TOUCH MINI
 Productinfo: [Behringer X-TOUCH MINI](https://www.behringer.com/product.html?modelCode=P0B3M).
@@ -102,7 +104,7 @@ Save [[EF44 Profile]] to a json file like "Mobiflight-SessionProfile.json" and l
 
 ***
 
-## Create your own configuration for new midi board
+# Create your own configuration for new midi board
 
 Main midi messages are CC (Control Change) and NoteOn/NoteOff. Each message consists of a channel number, id and a value. Without a configuration file all Note and CC messages are mapped to Button press. To examine the default mapping, activate logging in MobiFlight via `File->Settings->Logging:Enabled.` Each message shows in a pattern like CHANNEL_ID. For example CC 1_50 is a Control Change message with id 50 and channel number 1.
 
