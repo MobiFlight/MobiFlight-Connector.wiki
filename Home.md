@@ -10,56 +10,57 @@ Also check out the [MobiFlight Youtube Channel](https://www.youtube.com/channel/
 The Github Wiki is a new place where we are starting to collect more up-to-date information as a community effort. So visit this page frequently for new updates.
 
 ### Installation
-* [MobiFlight Connector Installation](MobiFlight-Connector-Installation) &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [Mobiflight Connector BETA version installation](MobiFlight-Connector-Installation)
-* [Modules](Modules)
-* [Supported Module is not recognized correctly](Module-Not-Recognized)
-* [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
-* [MobiFlight Connector Uninstall](MobiFlight-Connector-Uninstall)&nbsp;<a href="https://www.youtube.com/watch?v=vebzIB7wvp0"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [Modules Reset to factory default](Modules-Reset-to-factory-default)
-* [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
-* [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
+* [MobiFlight Connector installation](MobiFlight-Connector-Installation) &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [Overview of supported boards](Modules)
+* [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware)
 
 ### MobiFlight Connector - User Interface
-* [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 * [Mobiflight Connector Main Window](Mobiflight-Connector-Main-Window)
-* [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware)
 * [Input and Output devices](Input-and-Output-devices)
+* [Input Actions](Input-Actions)
 * [Joystick Support](Joysticks)
 * [Midi Boards Support](Midi-Boards)
 * [Sim Variables (for Output)](Sim-Variables-(for-Output))
-* [Input Actions](Input-Actions)
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
 
+### Tipps & tricks
+* [Supported Module is not recognized correctly](Module-Not-Recognized)
+* [Modules Reset to factory default](Modules-Reset-to-factory-default)
+* [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
+* [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
+* [Mobiflight Connector BETA version installation](Mobiflight-Connector-BETA-version-installation)
+
 ### Examples and tutorials
-* [[Examples Output LEDs]]
-* [[Cockpit lights logic for warning lights, power and lights test function]]
-* [[Examples Input Switch]]
-* [[Example 7 segment display]]
-* [[Example Landing Gear Lights with SimConnect Events]]
-* [[Example Encoder with SimConnect Events]]
-* [[Example Servo motor]]
-* [[Controlling LEDs with an output shift register]]
-* [[Tutorial Setting up 7-segment LED modules with SimConnect Events]]
-* [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
-* [[How to Directly Drive x.27 or x.40 Stepper Motors]]
-* [[Using-the-TB6600-stepper-motor-driver-in-MobiFlight]]
+* [Examples Output LEDs](Examples-Output-LEDs)
+* [Cockpit lights logic for warning lights, power and lights test function](Cockpit-lights-logic-for-warning-lights,-power-and-lights-test-function)
+* [Examples Input Switch](Examples-Input-Switch)
+* [Example 7 segment display](Example-7-segment-display)
+* [Example Landing Gear Lights with SimConnect Events](Example-Landing-Gear-Lights-with-SimConnect-Events)
+* [Example Encoder with SimConnect Events](Example-Encoder-with-SimConnect-Events)
+* [Example Servo motor](Example-Servo-motor)
+* [Controlling LEDs with an output shift register](Controlling-LEDs-with-an-output-shift-register)
+* [Tutorial Setting up 7-segment LED modules with SimConnect Events](Tutorial-Setting-up-7-segment-LED-modules-with-SimConnect-Events)
+* [Tutorial Easy Driver and x.27 or x.40 Stepper Motor](Tutorial-Easy-Driver-and-x.27-or-x.40-Stepper-Motor)
+* [How to Directly Drive x.27 or x.40 Stepper Motors](How-to-Directly-Drive-x.27-or-x.40-Stepper-Motors)
+* [Using the TB6600 stepper motor driver in MobiFlight](Using-the-TB6600-stepper-motor-driver-in-MobiFlight)
 * [Using Stepper Motor with Mobiflight (Captain Bob)](https://www.youtube.com/watch?v=62EG17zYyzs&t=80s&ab_channel=CaptainBob-FlightSimulation)&nbsp; <a href="https://www.youtube.com/watch?v=62EG17zYyzs"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [[Tutorial for Airbus VS display via 7-Segment LED Module]]
-* [[Example Analog Input Potentiometer]]
+* [Tutorial for Airbus VS display via 7-Segment LED Module](Tutorial-for-Airbus-VS-display-via-7-Segment-LED-Module)
+* [Example Analog Input Potentiometer](Example-Analog-Input-Potentiometer)
 * [Baron G58 Tutorial Gear, Flaps, Mags, ELT Input Output Programming](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Baron-G58-Wiki.-Includes-custom-programming-and-wiring-for-Gear,-Flaps,-Mags-&-ELT)
-* [[Baron G58 Using a Real Magneto Switch]]
+* [Baron G58 Using a Real Magneto Switch](Baron-G58-Using-a-Real-Magneto-Switch)
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
-* [[Mobiflight Connector BETA version installation]]
 * [Using Third Party Arduino Based Hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
-* [[Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight]]
-* [[Beginner's guide to input multiplexers]]
-* [[Key Matrix with standard MobiFlight and Multiplexers]]
-* [[Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle]]
-* [[Playing-sounds-by-sending-keystrokes-to-AutoHotKey]]
+* [Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight](Configuring-PMDG-737-Parking-Brake-Lever-Auto-Release-with-a-Servo-in-Mobiflight)
+* [Beginner's guide to input multiplexers](Beginner's-guide-to-input-multiplexers)
+* [Key Matrix with standard MobiFlight and Multiplexers](Key-Matrix-with-standard-MobiFlight-and-Multiplexers)
+* [Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle](Wiring-and-configuring-a-Stepper-Motor-for-PMDG-737-Auto-Throttle)
+* [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
-* [[USB power delivery considerations]]
+* [USB power delivery considerations](USB-power-supply-considerations)
+* [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
+* [Modules Reset to factory default](Modules-Reset-to-factory-default)
+* [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
