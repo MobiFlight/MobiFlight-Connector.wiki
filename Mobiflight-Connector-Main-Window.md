@@ -126,7 +126,7 @@ The settings dialog provides access to general and module specific configuration
 You can access the settings dialogue via the main menu "Extras" &gt; "Settings".
 
 ### General Tab
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d81bd089-c9c4-43f8-8b25-275a316681d7)
+![image](/images/settings/settings-general.png)
 
 The following options can be configured on the general settings tab:
 
@@ -135,8 +135,10 @@ The following options can be configured on the general settings tab:
 * **Beta Versions** - Activate the option to participate in the beta program. You will receive update notification when a new beta version has been released. Have in mind that beta-versions are not as stable as official releases.
 * **Community Feedback Program** - Activate the option to participate in the [MobiFlight Feedback Program](https://www.mobiflight.com/en/documentation/community-feedback-program.html)
 * **Run Options** 
-  * Automatically perform retrigger action with "run"-mode.  Will automatically send your panel switches status to the simulator when entering Run mode.
-  * Minimize to System Tray on Autorun. Will minimize the Mobiflight window to the System Tray after starting, if Autorun is activated.
+  * `Automatically perform retrigger action with "run"-mode` - Will automatically send your panel switches status to the simulator when entering Run mode.
+  * `Minimize to System Tray on Autorun` - Will minimize the Mobiflight window to the System Tray after starting, if Autorun is activated.
+* **HubHop** 
+  * `Check HubHop presets on application start` - Will automatically check your local HubHop database for age. If older than 7 days, it will remind you to update your database during startup.
 * **Language** - You can select the language for the UI. A change will require a MobiFlight restart.
   * System Default - Your current system settings
   * English - English interface
