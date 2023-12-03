@@ -11,8 +11,8 @@ MobiFlight currently contains ready to use configurations for the following midi
 - [Create your own configuration for a new midi board](#create-your-own-configuration-for-new-midi-board)
 
 ***
-:warning: For a not yet supported board, you need to create a new configuration file. Without, only some basic buttons do work. Follow those [instructions](#create-your-own-configuration-for-new-midi-board). :warning:
-
+> [!WARNING]  
+> For a not yet supported board, you need to create a new configuration file. Without, only some basic buttons do work. Follow those [instructions](#create-your-own-configuration-for-new-midi-board).
 ***
 
 ## Supported midi boards
