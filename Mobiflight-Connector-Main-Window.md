@@ -89,6 +89,15 @@ The config list items contain the following information:
   * **Delete row(s)** Delete the selected row(s)
   * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
+### Sorting and Rearranging configs
+In both lists, outputs and inputs, you can sort the current view by clicking on the column header. The sort order is `ascending`, `descending`, `reset sorting`. The sorting of the items will not be reflected on saving. This means the order in the config file will be the same as when no sorting is active.
+![image](images/main/sort-and-reset-sorting.gif)
+
+To change the actual order of the config items, you can drag 'n drop individual single lines. The new order will also be persisted on saving the config.
+![image](images/main/drag-n-drop.gif)
+
+> Drag 'n drop doesn't work when sorting is active. Reset sorting first, and then rearrange config items.
+
 ### Statusbar
 Found at the bottom left corner of the Mobiflight window.
 
