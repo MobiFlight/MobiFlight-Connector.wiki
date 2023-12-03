@@ -126,12 +126,12 @@ The settings dialog provides access to general and module specific configuration
 You can access the settings dialogue via the main menu "Extras" &gt; "Settings".
 
 ### General Tab
-![image](/images/settings/settings-general.png)
+![image](images/settings/settings-general.png)
 
 The following options can be configured on the general settings tab:
 
-* **Recent files** - Set the number of files which are shown in the recent files list. 5 is default.
-* **Logging** - if you experience problems with the software it might be helpful to enable the logging mode and set the Log level to info or debug. You can later provide the information on the forum so that the cause of the problem can be found more easily. Normally you do not need to active logging - it slows down the performance a little and might cause problems e.g. with encoder readings.**
+* **Recent files** - `Set the number of files which are shown in the recent files list` - 5 is default.
+* **Logging** - if you experience problems with the software it might be helpful to `enable` the logging mode and set the `Log level` to info or debug. You can later provide the information on the forum so that the cause of the problem can be found more easily.
 * **Beta Versions** - Activate the option to participate in the beta program. You will receive update notification when a new beta version has been released. Have in mind that beta-versions are not as stable as official releases.
 * **Community Feedback Program** - Activate the option to participate in the [MobiFlight Feedback Program](https://www.mobiflight.com/en/documentation/community-feedback-program.html)
 * **Run Options** 
@@ -140,10 +140,10 @@ The following options can be configured on the general settings tab:
 * **HubHop** 
   * `Check HubHop presets on application start` - Will automatically check your local HubHop database for age. If older than 7 days, it will remind you to update your database during startup.
 * **Language** - You can select the language for the UI. A change will require a MobiFlight restart.
-  * System Default - Your current system settings
-  * English - English interface
-  * German - German interface
-* **Config Execution Speed** - You can control the general execution of MobiFlight. The setting determines how often MobiFlight will execute your output configs. Slow is every 250ms, very fast is every 50ms.
+  * `System Default`- Your current system settings
+  * `English` - English interface
+  * `German` - German interface
+* **Config Execution Speed** - You can control the general execution of MobiFlight. The setting determines how often MobiFlight will execute your output configs. Slow is every 250ms, very fast is every 50ms. It is recommended to set this value to `Very Fast`.
 * **Test mode speed** - If you have a larger number of output config items then it makes sense to change this to a faster value. Default is slow (1 second per row).
 
 ### Arcaze Modules - Tab
