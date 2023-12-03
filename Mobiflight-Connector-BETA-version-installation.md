@@ -6,7 +6,7 @@ It is very valuable to receive early feedback from the community on these new fe
 > BETA versions are less tested, and less stable and may contain bugs. Sometimes there might be a breaking change which makes it hard to roll back to the stable. Generally such issues are addressed very quickly by the development process.
 
 > [!TIP]
-> It is recommended to always make a backup of your configs (.mmc) and device configs (.mfmc) which will make sure that you can successfully go back to the stable release, [see instructions](#rollback-to-release)
+> It is recommended to always make a backup of your configs (.mmc) and device configs (.mfmc) which will make sure that you can successfully go back to the stable release, [see instructions](#rollback-to-stable-release)
 
 If you are interested in helping to improve MobiFlight, or if you are experiencing a bug that is already fixed in a BETA release, then do the following simple steps to enable BETA updates:
 
@@ -22,7 +22,7 @@ If you are interested in helping to improve MobiFlight, or if you are experienci
 
 If you don't manually check, next time MobiFlight is going to start will check for the latest BETA version automatically. Just like the normal automated update process.
 
-## Rollback to Release
+## Rollback to stable release
 There is no built-in way to roll back to the stable version of MobiFlight. You have to do it manually but it is rather simple:
 
 * Close MobiFlight in case it is running
@@ -40,4 +40,4 @@ There is no built-in way to roll back to the stable version of MobiFlight. You h
 Now you are back to the latest stable.
 
 > [!TIP]
-> A beta version can contain new firmware and might have change (e.g., config structure) that when rolling back cannot be handled properly. Make sure to backup your configs regulary, this will help when going back from a beta.
+> A beta version can contain new firmware and might contain changes (e.g., config structure) that when rolling back cannot be handled properly. Make sure to backup your configs regulary, this will help when going back from a beta.
