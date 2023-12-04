@@ -24,7 +24,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
 
-### Tipps & tricks
+### Tips & tricks
 * [Supported Module is not recognized correctly](Module-Not-Recognized)
 * [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
