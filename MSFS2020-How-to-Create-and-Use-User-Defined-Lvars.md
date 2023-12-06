@@ -1,5 +1,7 @@
 If using MSFS2020, the Mobiflight WASM module allows the user to create, read and write L: variables, also called "Lvars" for short, inside the simulator.  Please understand these are value storage locations that are kept inside the simulator, not Mobiflight.  This functionality is the main focus of this tutorial.  These user-defined Lvars can be useful in cases where you want to create RPN (Reverse Polish Notation) routines to model or control certain functions, beyond what the simulator does out of the box.
 
+Be aware that even though the simulator is managing these Lvars, the simulator code does not use them or check for them, therefore, any changes in the simulator driven by these Lvars, cannot be replicated from the virtual cockpit controls.  In other words, you can code the behavior of a chronometer time unit for your external physical panel and it will function correctly, as long as you use the button inputs coded for your panel.  Your external chrono unit will most likely not behave properly if you use the onscreen virtual controls.  This is because the simulator internal coding does not know how to control your external panel.  For most of us, this should not be a problem, as once we have an external panel, we would not use the onscreen controls.
+
 Bear in mind, an alternate method called "Mobiflight Variables" to store and manage values was introduced in Mobiflight version 9.3.0.  These Mobiflight Variables store values locally inside Mobiflight and are used mainly for internal panel control functions and cannot be accessed by the MSFS2020 simulator functions.  You very likely want to use the internal MobiFlight user variables instead of user-defined L-vars for most cases. 
 
 ### User Defined Lvars
@@ -18,6 +20,8 @@ The Lvar syntax consists of the L: type definition, followed by the variable nam
 
 ### Typical Uses
 
+You can use these useer-defined Lvars in input event calls within Mobiflight.
+
 **Alternating toggle (push-on, push-off).** Each call alternates the Lvar between 0 and 1.
 
 `(L:mf_Switch1, bool) ! (>L:mf_Switch1, bool)`
@@ -33,3 +37,5 @@ The Lvar syntax consists of the L: type definition, followed by the variable nam
 **Decrease value within a given range.** Each call decreases the value by 1, after reaching minimum, value wraps around back to maximum value.  Note the code is actually adding 1 less than the maximum value and the modulus function results in one less.  No lower bound check is needed.
 
 `(L:mf_RotaryPos, Number) 3 + 4 % (>L:mf_RotaryPos, Number)`
+
+**Setting Up a timer.** Each call sets a timer that needs to be followed in an output config.
