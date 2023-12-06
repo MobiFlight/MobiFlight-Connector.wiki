@@ -38,4 +38,18 @@ You can use these useer-defined Lvars in input event calls within Mobiflight.
 
 `(L:mf_RotaryPos, Number) 3 + 4 % (>L:mf_RotaryPos, Number)`
 
-**Setting Up a timer.** Each call sets a timer that needs to be followed in an output config.
+**Setting Up a timer.** Each call sets a timer that needs to be followed in an output config.  This can be from an input config in Mobiflight, but requires an output config to complete the action
+
+`(E:SIMULATION TIME, second) 2 + (>L:mf_Timer)` 
+
+In this example, a 2-second timer is setup by the input action.
+
+Output config.  Code to be placed in the Mobiflight output config code box.
+
+```
+(L:mf_Timer) 0 > if{ 
+   (E:SIMULATION TIME, second) (L:mf_Timer) > if{ 
+      0 (>L:mf_timer)
+      *** here goes whatever action is needed after the 2-second timer ***
+} }
+```
