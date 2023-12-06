@@ -14,11 +14,18 @@ The Lvar syntax consists of the L: type definition, followed by the variable nam
 * **unit** For user-defined variables this is either "number" or "bool".  Units are case insensitive also, so BOOL and bool are the same.
 * Number unit is a real number that can have a decimal part. Example 3.1416.
 * Bool unit is a boolean type number that can only have values of either 0 or 1.  Useful for modeling switches.
+* Space after the comma is optional.  No space allowed after opening parenthesis or before closing parenthesis.
 
 ### Typical Uses
 
 **Alternating toggle (push-on, push-off)** Each call alternates the Lvar between 0 and 1.
 
-`(L:mf_Switch1,bool) ! (>L:mf_Switch1,bool)`
+`(L:mf_Switch1, bool) ! (>L:mf_Switch1, bool)`
 
+**Increase value by an increment** Each call increments the Lvar by a set increment.
 
+`(L:mf_Brightness, Number) 5 + 0 max 100 min (>L:mf_Brightness, Number)`
+
+**Cycle value within a given range** Each call increments the value by 1, after reaching maximum, value wraps around back to initial value.
+
+`(L:mf_RotaryPos, Number) ++ 4 % (>L:mf_RotaryPos, Number)`
