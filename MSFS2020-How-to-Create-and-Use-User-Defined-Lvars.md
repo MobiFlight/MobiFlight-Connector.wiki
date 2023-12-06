@@ -2,11 +2,23 @@ If using MSFS2020, the Mobiflight WASM module allows the user to create, read an
 
 Bear in mind, an alternate method called "Mobiflight Variables" to store and manage values was introduced in Mobiflight version 9.3.0.  These Mobiflight Variables store values locally inside Mobiflight and are used mainly for internal panel control functions and cannot be accessed by the MSFS2020 simulator functions.  You very likely want to use the internal MobiFlight user variables instead of user-defined L-vars for most cases. 
 
-### USER DEFINED L VARIABLES
+### User Defined Lvars
 
-To put it in simple terms, by just making reference to a valid new Lvar name in any RPN statement sent to the simulator, this variable is automatically created and managed by the simulator.
+To put it in simple terms, by just making reference to a valid new Lvar name in any RPN statement sent to the simulator, this variable is automatically created and managed by the simulator and can be read and written to by you.  By its nature, a useer-defined Lvar should have a unique name that will not be in conflict with any of the Lvars used in the simulator (unless your intention is to modify what the simulator does).  I suggest that you prefix all your Lvar names with "MF_" or "MY_" to ensure these names are not used by the simulator functions.
 
-`(L:_var name_, _unit_)`
+The Lvar syntax consists of the L: type definition, followed by the variable name, a comma, followed by optional unit definition, all enclosed in parethesis.
 
-Wouldn't you like to create your own variables?  The MF WASM module allows the user to automatically create, read and write to L: type variables (“Lvars”) for his or her own use.  These user Lvars are typically used for precondition evaluation in internal control of Mobiflight configurations, but can also be used to store and retrieve values used in sim side custom events.  This technique is very similar to the use of user offsets in FSUIPC.  Here is a brief explanation of the steps you need to follow:
+`(L:var name, unit)`
+
+* **var name** It is case insensitive and can have spaces.  Examples: my_flaps_pos, My_Flaps_Pos, MY_flaps_POS all refer to the same variable.
+* **unit** For user-defined variables this is either "number" or "bool".  Units are case insensitive also, so BOOL and bool are the same.
+* Number unit is a real number that can have a decimal part. Example 3.1416.
+* Bool unit is a boolean type number that can only have values of either 0 or 1.  Useful for modeling switches.
+
+### Typical Uses
+
+**Alternating toggle (push-on, push-off)** Each call alternates the Lvar between 0 and 1.
+
+`(L:mf_Switch1,bool) ! (>L:mf_Switch1,bool)`
+
 
