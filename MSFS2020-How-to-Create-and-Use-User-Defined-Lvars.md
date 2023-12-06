@@ -18,14 +18,18 @@ The Lvar syntax consists of the L: type definition, followed by the variable nam
 
 ### Typical Uses
 
-**Alternating toggle (push-on, push-off)** Each call alternates the Lvar between 0 and 1.
+**Alternating toggle (push-on, push-off).** Each call alternates the Lvar between 0 and 1.
 
 `(L:mf_Switch1, bool) ! (>L:mf_Switch1, bool)`
 
-**Increase value by an increment** Each call increments the Lvar by a set increment.
+**Increase value by an increment.** Each call increments the Lvar by a set increment.
 
 `(L:mf_Brightness, Number) 5 + 0 max 100 min (>L:mf_Brightness, Number)`
 
-**Cycle value within a given range** Each call increments the value by 1, after reaching maximum, value wraps around back to initial value.
+**Increase value within a given range.** Each call increments the value by 1, after reaching maximum, value wraps around back to minimum value.
 
 `(L:mf_RotaryPos, Number) ++ 4 % (>L:mf_RotaryPos, Number)`
+
+**Decrease value within a given range.** Each call decreases the value by 1, after reaching minimum, value wraps around back to maximum value.  Note the code is actually adding 1 less than the maximum value and the modulus function results in one less.  No lower bound check is needed.
+
+`(L:mf_RotaryPos, Number) 3 + 4 % (>L:mf_RotaryPos, Number)`
