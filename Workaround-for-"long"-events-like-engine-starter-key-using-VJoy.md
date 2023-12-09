@@ -18,3 +18,5 @@ Then set the Action Type to "Virtual joystick input (vJoy)" and set it to send a
 
 Afterwards you can test this in VJoy Monitor tool:
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/2587818/67de86ba-d1b1-4f68-9ec3-b96430f2d6e7)
+
+At this point the switch works like any joystick button in Windows, so you can bind it to the starter key in x-plane.
