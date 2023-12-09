@@ -81,6 +81,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### X-Plane
 * [[Getting started with XPlane]]
+* [[Workaround-for-"long"-events-like-engine-starter-key-using-VJoy]]
 
 ### Mobiflight Liveries
 * [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
