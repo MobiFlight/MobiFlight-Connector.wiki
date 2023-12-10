@@ -1,3 +1,6 @@
+> [!NOTE]  
+> MobiFlight version 10 contains built-in support for blink modifier for outputs
+
 # How to Create a Blinking LED Using Mobiflight and WASM Module
 
 In this tutorial we will keep things simple by just configuring a LED that blinks with the Parking Brake status, nothing else.  This procedure assumes you already have a working installation of Mobiflight, the wasm module and at least one LED connected to your board and configured in Mobiflight Modules.  
