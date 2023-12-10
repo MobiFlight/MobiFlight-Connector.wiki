@@ -1,3 +1,6 @@
+> [!NOTE]  
+> MobiFlight version 10 contains built-in support for long press, and repeating events when holding a button down.
+
 ### Update: Double press has been added to this tutorial
 
 In addition to the Short and Long press configurations, a double (quick short) press has been added.  With this RPN configuration one button can be used to control three functions.  Because the programming is quite different for this case, we will present it as a separate section at the bottom of this document.
