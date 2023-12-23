@@ -1,7 +1,7 @@
 First of all, it is assumed that you have properbly installed PlatformIO under VSCode.
 If not, it is the right time to do this.
-Next fork the firmware reposority and create a new branch for your custom device.
-Once this is done, type `pio run` in the terminal window. This will download all existing Custom Devices into the folder `./CustomDevices` and compile each environment definded in the `platformio.ini`. This has to be done just ones. On each next compile this folder get's updated.
+Next fork the firmware repository and create a new branch for your custom device.
+Once this is done, type `pio run` in the terminal window. This will download all existing Custom Devices into the folder `./CustomDevices` and compile each environment defined in the `platformio.ini`. This has to be done just once. On each next compile this folder get's updated.
 Follow the next steps carefully!
 
 ## Preparing the firmware
