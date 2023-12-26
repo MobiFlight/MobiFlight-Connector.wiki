@@ -1,5 +1,12 @@
 MobiFlight can also work with your Joysticks and you can assign MobiFlight actions to buttons, axis and hat switches. For the Honeycomb Bravo you can also assign the lights as Output Configs.
 
+## Settings
+General joystick support can be enabled or disabled in `Extras -> Settings -> Peripherals`.
+
+If opening the settings dialog in enabled state, the detected joysticks are shown.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/84be7497-c985-40d5-a74c-5652e8891326)
+
 ## Inputs
 Joysticks are listed as individual "Modules" next to any connected MobiFlight Board in the Input Config Wizard.
 
@@ -30,9 +37,11 @@ With the latest MobiFlight version you can also use the built in LEDs and lights
 The Bravo lights behave similar to the regular MobiFlight outputs. Bravo lights only support `On` or `Off` and not PWM signals.
 
 If you have a Bravo Throttle connected before starting MobiFlight you can use it in your output configs:
+
 <img width="759" alt="image" src="https://user-images.githubusercontent.com/86157512/193905678-f072df2a-be27-43fb-8c04-e283931c9f1b.png">
 
 You can select the LED status lights from the list with meaningful names:
+
 <img width="470" alt="image" src="https://user-images.githubusercontent.com/86157512/193905741-544349d9-ddb3-4fb3-b43f-430ce8ea9ac4.png">
 
 Value greater than 0 are always converted to 1.
