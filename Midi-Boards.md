@@ -2,6 +2,7 @@
 
 # Content
 MobiFlight currently contains ready to use configurations for the following midi boards:
+- [Settings](#settings)
 - [Supported midi boards](#supported-midi-boards)
    - [Behringer X-TOUCH MINI](#behringer-x-touch-mini)
    - [Akai MPD218](#akai-mpd218)
@@ -14,6 +15,13 @@ MobiFlight currently contains ready to use configurations for the following midi
 > [!WARNING]  
 > For a not yet supported board, you need to create a new configuration file. Without a dedicated configuration file, only some basic buttons do work and user experience is limited. Follow those [instructions](#create-your-own-configuration-for-new-midi-board).
 ***
+
+# Settings
+General MIDI support can be enabled or disabled in `Extras -> Settings -> Peripherals`.
+
+If opening the settings dialog in enabled state, the detected MIDI devices are shown.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/e24f7127-e4f9-4b9f-b29a-09e521b3140d)
 
 # Supported midi boards
 The MobiFlight midi board configurations are based on the default firmware configurations of the boards. Some midi boards require some minor additional changes in their device configuration, usually to be done with a configuration software from the vendor. Follow the descriptions in the respective board chapter.
