@@ -255,17 +255,25 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 Contains the Config References section and the Modifiers section.
 
 ### Config References
- ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/b7c1f7e4-a39a-41e1-b090-f2daa95bdab9)
+ ![image](images/config-wizard/modify/config-wizard-modify-config-references.png)
 
-* Config References allow us to access the value of an output config to be used in another input or output config.  
-* The value of a config reference is linked to a placeholder character. This character link is only valid inside the input or output config where the Config Reference is made.  In other words, the same placeholder character can be used to reference different independent values, in separate Config Reference definitions.  There is no conflict.
-* This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. 
-* Predefined placeholders are 
-  * `$` - the current value of the config  
-  * `@` - analog input value 
-* For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula (like `i`, `f`, or `=` ) as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
+Config References allow us to access the value of an output config to be used in another input or output config. The following options are available:
 
-### Modifiers Section NEW FEATURE
+* **use** - when enabled, the config reference will be available for this config
+* **name** - the name of the reference based on its "description"-text
+* **as** - define the placeholder which will be substituted
+* **test value** - define the test value that shall be used when using the "test"-button. This can be any number or text.
+
+> [!TIP]
+> * The value of a config reference is linked to a placeholder character. This character link is only valid inside the input or output config where the Config Reference is made.  In other words, the same placeholder character can be used to reference different independent values, in separate Config Reference definitions.  There is no conflict.
+> * This character can be any ASCII character. Care must be taken when selecting this character which cannot be used as part of the formula in which the config reference is referenced. 
+> * Predefined placeholders are 
+>   * `$` - the current value of the config  
+>   * `@` - analog input value 
+>
+>   For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula (like `i`, `f`, or `=` ) as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
+
+### Modifiers Section
 
 Modifiers are used to change the value or appearance of the value received by an output config.  You can think of modifiers as a chain where each modifier is a link.  Each output from one modifier is passed to the next modifier as input in the chain.  If convenient, the a given modifier may be used more than once in the chain.
 
@@ -273,19 +281,19 @@ There are currently six modifiers available:
 1. Transform
 1. Compare
 1. Interpolation
-1. Blink NEW FEATURE
-1. Padding NEW FEATURE
-1. Substring NEW FEATURE
+1. Blink
+1. Padding
+1. Substring
 
 * **Transform Modifier**
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7483aa3d-a399-4c72-bd7c-68ea88a28926)
+  ![image](images/config-wizard/modify/transform.png)
 
   The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). This modifier is capable of handling string values.
 
 * **Compare Modifier** (Compare tab was deprecated and the function moved to the Modify tab)
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/891cb2b4-0cfe-46b9-a4f1-e6112b35b1de)
+  ![image](images/config-wizard/modify/comparison.png)
 
   The Compare modifier allows to define simple Comparison rules. By this you can change the value before using it for output. This is quite useful for a broad number of FSUIPC offset values.  It can handle string values.
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
@@ -301,25 +309,25 @@ Example:** The indication of the Flaps Position - the output that drives the LED
 
 * **Interpolation Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/d5f1ed72-ebdc-4600-ba1d-f9856eebad6f)
+  ![image](images/config-wizard/modify/interpolation.png)
 
   Create a conversion function between the input and output ranges, by defining two or more points.  Mobiflight will linearly interpolate any point in the output range given a value in the input range.  Non-linear relationships can be approximated by using multiple points of reference.
 
 * **Blink Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/33bc515e-046d-49e5-8084-e2c07ab619b9)
+  ![image](images/config-wizard/modify/blink.png)
 
   Intended for use with LED outputs, the Blink modifier will generate a repeating timed sequence of ON and OFF values following the time parameters defined as a Blink sequence. More complicated blink sequences can be created by adding two or more sequences together. 
 
 * **Padding Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/79dce26b-0935-4880-8942-1fe0ec55bd5e)
+  ![image](images/config-wizard/modify/padding.png)
 
   Intended for output formatting, the padding modifier will pad the specified character, to the right or left, to fill the number of characters in the specified field.
 
 * **Substring Modifier** 
 
-  ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/1e93aee0-d4f3-460c-af96-49733fbe6701)
+  ![image](images/config-wizard/modify/substring.png)
 
   This modifier will extract the specified characters (start and end position) from the input string.
 
