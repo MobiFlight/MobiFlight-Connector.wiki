@@ -301,8 +301,7 @@ Example:** The indication of the Flaps Position - the output that drives the LED
   Hint:**You can only define one comparison rule. It is not possible to define e.g. a lower and upper limit at the same time. **You must use the powerful feature of "Preconditions" for this. With Preconditions you can combine an unlimited number of such conditions.
 
 > [!TIP] 
-> **Tips & Tricks for comparisons**
->  The following possibilities are available for the fields "set it to" and "else set it to":
+> The following possibilities are available for the fields "set it to" and "else set it to":
 >    * You can leave the field empty to use the currently provided value.
 >    * You can also use `$` to reference the currently provided number.
 >    * If you want to blank a 7-segment display module, you can use "SPACES"
