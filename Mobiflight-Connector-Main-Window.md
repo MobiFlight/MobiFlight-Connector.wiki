@@ -248,9 +248,6 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 * **DatRef** - provide the path to the DataRef
 * **Transform** - like with other sim variables you can also transform the value using the expression syntax.
  
-### "Compare"-Tab 
-(has been deprecated as of Mobiflight 9.7.1.6 beta and moved to the Modify tab)
-
 ### Modify Tab
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/34c3c5dd-24e1-44bf-aa06-c31515ca51bb)
