@@ -45,7 +45,7 @@
 
 ## X-Plane
 * [[Getting started with XPlane]]
-* [[Workaround for hold-events like engine starter key using VJoy]]
+* [[Workaround for hold‐events like engine starter key using VJoy]]
 
 ## Workshops
 * [MobiFlight Workshop - Beginner](workshop-beginner)
