@@ -254,7 +254,7 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
 
 Contains the Config References section and the Modifiers section.
 
-### Config References
+#### Config References
  ![image](images/config-wizard/modify/config-wizard-modify-config-references.png)
 
 Config References allow us to access the value of an output config to be used in another input or output config. The following options are available:
@@ -273,7 +273,7 @@ Config References allow us to access the value of an output config to be used in
 >
 >   For example: In a simple formula such as `if($=0,1,0)` $ is the placeholder for the current value of the config, but it should be clear that although it is allowed, you **CANNOT** use any of the other characters in the formula (like `i`, `f`, or `=` ) as placeholders, as doing it will destroy the formula when the placeholders are substituted by their respective values.
 
-### Modifiers Section
+#### Modifiers Section
 
 Modifiers are used to change the value or appearance of the value received by an output config.  You can think of modifiers as a chain where each modifier is a link.  Each output from one modifier is passed to the next modifier as input in the chain.  If convenient, the a given modifier may be used more than once in the chain.
 
@@ -285,13 +285,13 @@ There are currently six modifiers available:
 1. Padding
 1. Substring
 
-* **Transform Modifier**
+##### Transform Modifier
 
   ![image](images/config-wizard/modify/transform.png)
 
   The Transformation modifier allows the use of an expression or formula (following ncalc syntax) to change the value of an output config. This expression may contain constants, placeholder characters, math or logical operators ( + - % & ) and ncalc functions (if, Min, Max, Round). This modifier is capable of handling string values.
 
-* **Compare Modifier** (Compare tab was deprecated and the function moved to the Modify tab)
+##### Compare Modifier
 
   ![image](images/config-wizard/modify/comparison.png)
 
@@ -299,33 +299,35 @@ There are currently six modifiers available:
 Example:** The indication of the Flaps Position - the output that drives the LED shall be 1 of the FSUIPC value is exactly 4096. In any other case it shall be 0 (off).
 
   Hint:**You can only define one comparison rule. It is not possible to define e.g. a lower and upper limit at the same time. **You must use the powerful feature of "Preconditions" for this. With Preconditions you can combine an unlimited number of such conditions.
-  * **Tips & Tricks for comparisons**
-  The following possibilities are available for the fields "set it to" and "else set it to":
-    * You can leave the field empty to use the currently provided value.
-    * You can also use "$" to reference the currently provided number.
-    * If you want to blank a 7-segment display module, you can use "SPACES"
-    * You can use characters as values for 7-segment displays, e.g. dashes "---"
-    * You can have complex calculations by using the supported <a href="en/documentation/software.html#Expression-Engine">expression engine syntax**</a>
 
-* **Interpolation Modifier** 
+> [!TIP] 
+> **Tips & Tricks for comparisons**
+>  The following possibilities are available for the fields "set it to" and "else set it to":
+>    * You can leave the field empty to use the currently provided value.
+>    * You can also use `$` to reference the currently provided number.
+>    * If you want to blank a 7-segment display module, you can use "SPACES"
+>    * You can use characters as values for 7-segment displays, e.g. dashes `"---"`
+>    * You can have complex calculations by using the supported [expression engine syntax](en/documentation/software.html#Expression-Engine)
+
+##### Interpolation Modifier
 
   ![image](images/config-wizard/modify/interpolation.png)
 
   Create a conversion function between the input and output ranges, by defining two or more points.  Mobiflight will linearly interpolate any point in the output range given a value in the input range.  Non-linear relationships can be approximated by using multiple points of reference.
 
-* **Blink Modifier** 
+##### Blink Modifier
 
   ![image](images/config-wizard/modify/blink.png)
 
   Intended for use with LED outputs, the Blink modifier will generate a repeating timed sequence of ON and OFF values following the time parameters defined as a Blink sequence. More complicated blink sequences can be created by adding two or more sequences together. 
 
-* **Padding Modifier** 
+##### Padding Modifier
 
   ![image](images/config-wizard/modify/padding.png)
 
   Intended for output formatting, the padding modifier will pad the specified character, to the right or left, to fill the number of characters in the specified field.
 
-* **Substring Modifier** 
+##### Substring Modifier
 
   ![image](images/config-wizard/modify/substring.png)
 
