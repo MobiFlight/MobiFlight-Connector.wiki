@@ -134,7 +134,7 @@ Found at the bottom left corner of the Mobiflight window.
 The settings dialog provides access to general and module specific configuration options.
 You can access the settings dialogue via the main menu "Extras" &gt; "Settings".
 
-### General Tab
+### "General" Tab
 ![image](images/settings/settings-general.png)
 
 The following options can be configured on the general settings tab:
@@ -155,17 +155,7 @@ The following options can be configured on the general settings tab:
 * **Config Execution Speed** - You can control the general execution of MobiFlight. The setting determines how often MobiFlight will execute your output configs. Slow is every 250ms, very fast is every 50ms. It is recommended to set this value to `Very Fast`.
 * **Test mode speed** - If you have a larger number of output config items then it makes sense to change this to a faster value. Default is slow (1 second per row).
 
-### Arcaze Modules - Tab
-![](images/settings/settings-arcaze-animated.gif)
-
-On the "Arcaze Modules"-Tab you can configure extension modules that you use on your aracze modules, like LED Driver v2 / v3 / v32 or Display Driver. If none is connected the Extension Type is called "<em>InternalIO</em>"
-* **Available Arcaze Modules**, a list with currently connected Arcaze modules, that you can configure.
-* **Module Settings** - In this section you provide the information about the extension modules. This is needed so that the extension modules are initialized correctly and everything works as expected.Click on the desired arcaze module in the list on the left and then choose from the following options:
-  * **Type** - InternalIO, DisplayDriver, LedDriver2 oder LedDriver3
-  * **Count** - the number of connected modules at the Arcaze-Board
-  * **Global Intensity** - The globale intensity of the LEDs, only available for Display Driver and LED Driver 3/32
-
-### MobiFlight Modules - Tab
+### "MobiFlight Modules" Tab
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/2ed78e33-28b8-4c71-9cb0-e435e008f864)
 
 On the "MobiFlight Modules"-Tab you can configure your mobiflight boards. You can:
@@ -189,6 +179,21 @@ Right clicking on a module icon brings up this context menu
 * **Reset Board** - Factory reset the board (loads blink sketch)
 * **Ignore COM port** - Specify which COM ports should not be scanned by Mobiflight
 
+### "Peripherals"-Tab
+![](images/settings/settings-peripherals.png)
+
+On the "Peripherals"-Tab you can see all **Joysticks** and **Midi-devices** that have been detected by MobiFlight. More options are planned for the future, e.g. deactivate support for a specific midi-device in case it conflicts with another application.
+
+### "Arcaze Modules" Tab
+![](images/settings/settings-arcaze-animated.gif)
+
+On the "Arcaze Modules"-Tab you can configure extension modules that you use on your aracze modules, like LED Driver v2 / v3 / v32 or Display Driver. If none is connected the Extension Type is called "<em>InternalIO</em>"
+* **Available Arcaze Modules**, a list with currently connected Arcaze modules, that you can configure.
+* **Module Settings** - In this section you provide the information about the extension modules. This is needed so that the extension modules are initialized correctly and everything works as expected.Click on the desired arcaze module in the list on the left and then choose from the following options:
+  * **Type** - InternalIO, DisplayDriver, LedDriver2 oder LedDriver3
+  * **Count** - the number of connected modules at the Arcaze-Board
+  * **Global Intensity** - The globale intensity of the LEDs, only available for Display Driver and LED Driver 3/32
+
 ## Config-Wizard
 
 The Config-Wizard let's you to edit your configuration items in a user friendly and convenient way by distributing different aspects of the configuration over different tabs.
@@ -198,7 +203,7 @@ You can open the Config Wizard with the following actions:
 * Double click on a configuration item (row) on any cell other than "Description"
 * Use space bar when the focus is set on "..."-Button - e.g. after using the tab-key.
 
-### "Sim Variable"-Tab
+### "Sim Variable" Tab
 ![](images/config-wizard/config-wizard-sim-variable-animated.gif)
 
 The "Sim Variable"-tab allows you to define how to read or access the data that you would like to use in your configuration. There are several options for reading data:
