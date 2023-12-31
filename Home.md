@@ -78,7 +78,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [MSFS2020 Hubhop online events and variables database](https://hubhop.mobiflight.com/#/)
 * [MSFS2020 Hubhop Tools - Potentiometer RPN code generator](https://hubhop.mobiflight.com/tools/)
 * [[MSFS2020 PMDG 737‐700 List of Events that require use of FSUIPC7]]
-* [MSFS2020 PMDG 737‐700 How to calibrate throttle idle and reverse thrust using interpolation](https://youtu.be/3vnOvA1uQZY?si=cejlK2NfqkQafSIK)
+* [MSFS2020 PMDG 737‐700 How to calibrate throttle idle and reverse thrust using interpolation](https://youtu.be/3vnOvA1uQZY?si=cejlK2NfqkQafSIK)<img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" />
 
 ### X-Plane
 * [[Getting started with XPlane]]
