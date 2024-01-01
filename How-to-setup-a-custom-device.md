@@ -76,14 +76,18 @@ For each `YourName.YourDevice.device.json` a list item with `"Type": "YourName_Y
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/55d15e50-39ee-4474-a251-61da51754320)
 
 
-## Setting up your custom firmware
+## Implement your custom firmware
+See all hints in the files. It is also a good idea to check how the examples are set up. The basic GNC255 custom device supports an 256x128 OLED, so just one custom class is supported. The custom device for the FCU and EFIS display from KAV simulation supports two different classes, so it's a good example how to set up two ore more supported devices.
 
-See all hints in the files. It is also a good idea to check how the examples are set up. The basic GNC255 custom device supports an 256x128 OLED, so just one custom class is supported. The custom device for the FCU and EFIS display from KAV simulation supports two different classes, so it's a good example how to set up two ore more supprted devices.
+## Further information
 
-## Overview how the json files are related
+### Special message
+There are some special messages with their respective IDs defined:
+* Stop message (`-1`) - The device should turn off on receiving this message. The message is sent by the Connector any time the MobiFlight execution stops (Stop-button) or the application is shutdown.
+# PowerSavingMode message (`-2`) - The device should go into a power saving mode (value=1) or wake up from it again (value=0).
 
+### Overview how the json files are related
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/0123829b-27c1-49ad-96d2-30a751da6e25)
 
-## Firmware version
-
+### Firmware version
 See the [additional hints](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Adding-a-custom-board-to-MobiFlight#step-2-setting-the-firmware-version) for setting up the firmware version.
