@@ -1,11 +1,16 @@
-First of all, it is assumed that you have properbly installed PlatformIO under VSCode.
-If not, it is the right time to do this.
-Next fork the firmware repository and create a new branch for your custom device.
-Once this is done, type `pio run` in the terminal window. This will download all existing Custom Devices into the folder `./CustomDevices` and compile each environment defined in the `platformio.ini`. This has to be done just once. On each next compile this folder get's updated.
+> [!NOTE]  
+> This article is for developers who would like to create their own custom device implementation. If you are interested in simply using custom devices, check out [this page](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-a-pre-build-custom-device)
+
+## Prerequisites
+* MobiFlight firmware development is done with [VSCode](https://code.visualstudio.com/) and the [PlatformIO](https://platformio.org) extension. 
+Make sure to install both.
+* **Fork **the [firmware repository](https://github.com/MobiFlight/MobiFlight-FirmwareSource)*
+* **Create a new branch** for your custom device.
+* **Open a terminal window** in VSCode and type `pio run`. This will download all existing Custom Devices into the folder `./CustomDevices` and compile each environment defined in the `platformio.ini`. This has to be done just once. On each next compile this folder get's updated.
+
 Follow the next steps carefully!
 
 ## Preparing the firmware
-
 1. A new folder under `/CustomDevices` is required. The foldername should be your (company)Name. This helps to have a better overview between multiple custom device from different users.
 2. Copy the `_template` folder into your newly created folder from step 1 and rename this folder to your device name.
 3. Do **not** rename `MFCustomDevice.cpp/.h` as these filenames are required from the existing code.
