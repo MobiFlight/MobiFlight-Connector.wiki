@@ -4,7 +4,7 @@
 ## Prerequisites
 * MobiFlight firmware development is done with [VSCode](https://code.visualstudio.com/) and the [PlatformIO](https://platformio.org) extension. 
 Make sure to install both.
-* **Fork **the [firmware repository](https://github.com/MobiFlight/MobiFlight-FirmwareSource)*
+* **Fork** the [firmware repository](https://github.com/MobiFlight/MobiFlight-FirmwareSource)*
 * **Create a new branch** for your custom device.
 * **Open a terminal window** in VSCode and type `pio run`. This will download all existing Custom Devices into the folder `./CustomDevices` and compile each environment defined in the `platformio.ini`. This has to be done just once. On each next compile this folder get's updated.
 
