@@ -22,7 +22,7 @@ Settings dialog is opened via `Extras -> Settings -> Peripherals`.
 - General MIDI support can be enabled/disabled. 
 - Single MIDI devices can be excluded by removing the checkmark in the active MIDI devices list. 
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/520c511e-362b-4267-874e-12a64818dc65)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/bd7cd0ed-a160-4d7c-bee6-7b3af5371a5b)
 
 # Supported midi boards
 The MobiFlight midi board configurations are based on the default firmware configurations of the boards. Some midi boards require some minor additional changes in their device configuration, usually to be done with a configuration software from the vendor. Follow the descriptions in the respective board chapter.
