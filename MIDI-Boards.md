@@ -1,13 +1,13 @@
 # Content
-MobiFlight currently contains ready to use configurations for the following midi boards:
+MobiFlight currently contains ready to use configurations for the following MIDI boards:
 - [Settings](#settings)
-- [Supported midi boards](#supported-midi-boards)
+- [Supported MIDI boards](#supported-midi-boards)
    - [Behringer X-TOUCH MINI](#behringer-x-touch-mini)
    - [Akai MPD218](#akai-mpd218)
    - [KORG nanoKONTROL2](#korg-nanokontrol2)
    - [Akai MPK MINI PLAY](#akai-mpk-mini-play)
    - [Intech EF44](#intech-ef44)
-- [Create your own configuration for a new midi board](#create-your-own-configuration-for-new-midi-board)
+- [Create your own configuration for a new MIDI board](#create-your-own-configuration-for-new-midi-board)
 
 ***
 > [!WARNING]  
@@ -22,8 +22,8 @@ Settings dialog is opened via `Extras -> Settings -> Peripherals`.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/bd7cd0ed-a160-4d7c-bee6-7b3af5371a5b)
 
-# Supported midi boards
-The MobiFlight midi board configurations are based on the default firmware configurations of the boards. Some midi boards require some minor additional changes in their device configuration, usually to be done with a configuration software from the vendor. Follow the descriptions in the respective board chapter.
+# Supported MIDI boards
+The MobiFlight MIDI board configurations are based on the default firmware configurations of the boards. Some MIDI boards require some minor additional changes in their device configuration, usually to be done with a configuration software from the vendor. Follow the descriptions in the respective board chapter.
 
 As an alternative, MobiFlight ships ready to use firmware board configurations, which might be loaded in the board editors. They are installed to the following directory: ```yourInstallationDir\MidiBoards\BoardEditorConfigs```. Use at your own risk.
 
@@ -111,15 +111,15 @@ Save [[EF44 Profile]] to a json file like "Mobiflight-SessionProfile.json" and l
 
 ***
 
-# Create your own configuration for new midi board
+# Create your own configuration for new MIDI board
 
-Main midi messages are CC (Control Change) and NoteOn/NoteOff. Each message consists of a channel number, id and a value. Without a configuration file all Note and CC messages are mapped to Button press. To examine the default mapping, activate logging in MobiFlight via `File->Settings->Logging:Enabled.` Each message shows in a pattern like CHANNEL_ID. For example CC 1_50 is a Control Change message with id 50 and channel number 1.
+Main MIDI messages are CC (Control Change) and NoteOn/NoteOff. Each message consists of a channel number, id and a value. Without a configuration file all Note and CC messages are mapped to Button press. To examine the default mapping, activate logging in MobiFlight via `File->Settings->Logging:Enabled.` Each message shows in a pattern like CHANNEL_ID. For example CC 1_50 is a Control Change message with id 50 and channel number 1.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/1cf2491c-313d-4c17-b70e-aa0f83db4157)
 
 For more detailed examinations use MidiMonitor and MidiMessageSender in [SimpleMidiLib](https://github.com/Koseng/SimpleMidiLib/releases).
 
-To fully support a new midi board, create a new configuration file in the MidiBoards subdirectory in the MobiFlight installation folder, similar to `mpd218.midiboard.json`. The "InstanceName" attribute must match the identification string of the midi board. Documentation of the parameters is in `mfmidiboard.schema.json`. A nice editor with json schema support is Visual Studio Code. 
+To fully support a new MIDI board, create a new configuration file in the MidiBoards subdirectory in the MobiFlight installation folder, similar to `mpd218.midiboard.json`. The "InstanceName" attribute must match the identification string of the MIDI board. Documentation of the parameters is in `mfmidiboard.schema.json`. A nice editor with json schema support is Visual Studio Code. 
 
 For support, or if you created a new configuration which shall be included, contact the developers in the MobiFlight [Discord](https://discord.gg/U28QeEJpBV). 
 
