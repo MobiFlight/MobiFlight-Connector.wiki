@@ -1,5 +1,3 @@
-> DISCLAIMER: Midi support will be available starting with MobiFlight V10
-
 # Content
 MobiFlight currently contains ready to use configurations for the following midi boards:
 - [Settings](#settings)
