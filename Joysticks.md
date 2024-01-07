@@ -1,11 +1,12 @@
 MobiFlight can also work with your Joysticks and you can assign MobiFlight actions to buttons, axis and hat switches. For the Honeycomb Bravo you can also assign the lights as Output Configs.
 
 ## Settings
-General joystick support can be enabled or disabled in `Extras -> Settings -> Peripherals`.
+Settings dialog is opened via `Extras -> Settings -> Peripherals`. 
 
-If opening the settings dialog in enabled state, the detected joysticks are shown.
+- General joystick support can be enabled/disabled. 
+- Single joysticks can be excluded by removing the checkmark in the active joysticks list. 
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/84be7497-c985-40d5-a74c-5652e8891326)
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/14fb6208-da73-4b2f-93db-2b452c2b7f9a)
 
 ## Inputs
 Joysticks are listed as individual "Modules" next to any connected MobiFlight Board in the Input Config Wizard.
