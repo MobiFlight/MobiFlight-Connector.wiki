@@ -91,7 +91,7 @@ The code checks to see if MyPumpsOn is 1 (button was pressed), if false, nothing
 
 This technique can be used to introduce a delay in any procedure you wish to execute in the simulator, without stopping the simulator's normal execution.  Just as another example, turning a light on 3 seconds after a switch is pressed.
 
-### 7. Passing a Parameter Down Without Having to Recall a Variable
+### 6. Passing a Parameter Down Without Having to Recall a Variable
 In this tip, we can make more efficient code by not having to recall the same variable more than once.  There are two ways to do this.
 
 **Method A - Using s0 and l0 RPN instructions.** These are the store in register and load from register instructions. The number 0 after the instruction refers to the register number to be used.  There are ten registers numbered 0 to 9. This example code below if for the Runway Lights of the FBW A320 turn on event.
@@ -112,52 +112,7 @@ The value to be stored and loaded can be a constant as in these examples or from
 
 This code is used on a button to toggle the sim pause function.  The user defined boolean Lvar is reversed with the ! operator and duplicated in the stack.  The first copy is used to store the reversed value back in the same variable (toggle action).  The second copy is passed down and used in evaluating the if statement.  If true, set the pause ON.  If false, set the pause OFF.
 
-### 8. Simulating Short and Long Button Presses
-This RPN trick is a more complex variation of the time based event tips given above. Some airplanes have controls with two different functions for a short versus a long press of a button.  At the time of this writing, Mobiflight 9.0.0 does not have this function, although it is planned for a future release.  Meanwhile, here is a way to hack this functionality.  It is not pretty, but it works.
-
-In this example, to keep things simple, we will have a short press event that toggles one variable and a long press event that repeats the execution of the code every half second, while the button is held pressed.  
-
-We begin by defining an input config for a button that will initiate the short or long press.  Create the input config and name it "Short Long Press".  We will define all the actions of the short press using the button input config, as shown next.
-
-For the ON PRESS event:
-
-`1 (>L:myBtn,bool) (E:SIMULATION TIME,second) 0.25 + d (>L:myTshort) (>L:myTlong)`
-
-This short code sets a user Lvar to 1, which is the flag that indicates that the short or long press in ON (the button is pressed). Then we read the current simulation time, add 0.25 seconds to it and store it in another user Lvar: myTshort.  The 0.25 seconds is the minimum amount of time the button must remain pressed, in order to trigger the long press event.  It is added to the current time to store the time limit for the short press.  You can adjust this to your liking, but 0.25 seems to work fairly well in my tests. A second variable named myTlong is also set with the same time value for use in the long press event.
-
-For the ON RELEASE event:
-
-`(E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }`
-
-`0 (>L:myBtn) 0 (>L:myTshort) 0 (>L:myTlong) 0 (>L:myLongPress) `
-
-This code is executed when the button is released, indicating the end of the short or long press event.  We will include here the code to handle the short press.  The short press is executed only if the button has been pressed for less than 0.25 seconds.  Since myStrTm has the time limit of the short press, if at the time the button is release, the time is less than the limit, it was a short press.  So, the code executes the short press command.  In this example, we are only toggling a user Lvar named "myShortPress" from 0 to 1 and back, but you could trigger any event setting Lvars, H: or K: events.  Since this ON RELEASE event is the end of the short or long press event, we reset all the variables used back to 0 and the code is ready for the next button press. 
-
-The long press is handled in an output config because we need to repeatedly check the time beyond the 0.25 second limit, which cannot be done from an input config. During the entire time of the long press myBtn will have a value of 1.  Create an output config and name it "Long Press".  We will put some code in the Variable field.
-
-`(L:myBtn) (E:SIMULATION TIME,second) (L:myTlong) > and if{ `
-
-`(L:myTlong) 0.5 + (>L:myTlong) (L:myLongPress) ++ (>L:myLongPress) } (L:myLongPress)`
-
-The first part of this code checks that myBtn is 1 (button is pressed) and the current time is greater than myTlong.  Remember myTlong contains the time limit of the long press, so any time greater means the button has been held for more than the time limit for the long press.  So we have a long press.  If true, then we execute the long press code.  If false, the button is not pressed, so we do nothing and just skip to the end.
-
-The second part of this code is the actual long press event.  First the myTlong is increased by 0.5 seconds and stored in myTlong.  This is the time limit for the next repetition long press event.  In this example we use 0.5 seconds as the repetition time.  You can adjust it to whatever suits your application.  Do not use values lower than 0.2 seconds (5 repetitions per second) so that the repetition time is comfortably larger than the simulator cycle time. To keep this example simple, the long press event is just increasing a variable by 1, as many times as the event is repeated, while the button is held down. The event shown only increases a variable, but any event can also be executed: setting Lvars, H: or K: events.
-
-In case that the long press event is meant to be run only once (no repetitions while button is pressed) then the output config is not necessary.  You can simply add an "els{" clause to the code in the ON RELEASE event.
-
-Example of the input config ON RELEASE code for a once through short and long press:
-
-`(E:SIMULATION TIME,second) (L:myTshort) < if{ (L:myShortPress,bool) ! (>L:myShortPress) }`
-
-`els{ (L:myLongPress) ++ (>L:myLongPress) }`
-
-`0 (>L:myBtn) 0 (>L:myTshort) 0 (>L:myTlong) 0 (>L:myLongPress) `
-
-The code is almost the same as the one presented in the input config above.  The only difference is the addition of the els clause that only runs if the time limit for the short press is exceeded.  To check that the code works, set up output config to read all the variables used: myBtn, myTshort, myTlong, myShortPress and myLongPress.
-
-Long and short presses could be used also to simulate the push and pull functions of certain encoders like in the A320 airplane.  The encoder button could be used to select COM or NAV with short press and Mhz and Khz with a long press.  On a simple button, short press could be used to select from a menu, and the long press to return. The possibilities are wide open. 
-
-### 9. Using analog input to map arbitrary discrete values to a K: event
+### 7. Using analog input to map arbitrary discrete values to a K: event
 
 In this tip we configure a potentiometer (analog input) to send arbitrary discrete values to the simulator, depending on the reading from the potentiometer.  I assume you already know how to connect a potentiometer to the arduino and how to create an analog input configuration in the MFConnector app.  If not, check this wiki tutorial:
 
@@ -187,5 +142,3 @@ Note that the values for the K: event are arbitrary and non-linear.  The followi
 The first five values are the arbitrary values to be sent in reverse order, followed by the number of elements (5 in this case), followed by an expression that evaluates to a range of 0 to 5 ( `@ 1023 / 5 *` ), followed by the "case" keyword and lastly, the setting for the K: event.  In the `case` statement the value of the expression determines which arbitrary value from the list is selected to be returned.  If the value of the expression is greater than 0 but less than 1, the first value is selected, if greater than 1 but less than 2, the second value is selected and so forth.  
 
 Please note that the values that are selected can be any value and in any order, not necessarily in order of magnitude.  This allows for much flexibility in deciding what is returned to the simulator event.
-
-
