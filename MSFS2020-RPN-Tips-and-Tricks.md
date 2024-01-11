@@ -71,12 +71,7 @@ Other airplanes in MSFS2020, like the FBW A320, require a throttle value in the 
 
 `@ 18 - 32767 1020 18 - / * 16383 - -16383 max 16383 min (>K:THROTTLE_SET) `
 
-### 5. Blinking LED
-This is another tip using the Output config Variable field to execute code.  In this case, we use an E: variable used to keep time in the sim: (E:SIMULATION TIME, seconds).  With this it is possible to set an Lvar that triggers a special event that unfolds over time.  A simple example can be to set up a blinking led, but this has been covered in another wiki already.  Here is the link to that page.
-
-[https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration](https://github.com/MobiFlight/MobiFlight-Connector/wiki/MSFS2020-How-to-Create-a-Blinking-LED-configuration)
-
-### 6. Running An Event Sequence with Pauses
+### 5. Running An Event Sequence with Pauses
 Another variation on the use of the SIMULATION TIME variable is running a sequence of events with a pause or delay.  As example, turning on two fuel pumps with 5 seconds delay each.
 
 Start by configuring a button in your panel to toggle a user Lvar:
