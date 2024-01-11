@@ -33,7 +33,7 @@ Output config code:
 
 This code will check if the airplane touches the ground and the spoilers are armed, if true, then the spoilers are immediately deployed.  Once the spoilers are deployed, the code also turns off the armed mode automatically, so you cannot redeploy the spoilers.
 
-**WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this feature and it is limited to a maximum of 1024 characters.  Exceeding this maximum length will most likely cause malfunctions in Mobiflight.  If for any reason you need to have code that exceeds 1024 characters, you can simply create additional output configs with more code.**
+**WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this feature and it is limited to a maximum of 1024 characters.  Exceeding this maximum length will most likely cause malfunctions in Mobiflight.  If for any reason you need to have code that exceeds 1024 characters, you should break the code into multiple output configs.**
 
 ### 3. Potentiometer simple calibration.  
 Mobiflight supports analog input (potentiometers) since 2022. However, there is currently no direct function in the MF Connector or in the firmware to calibrate the range given by a particular potentiometer. The Arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range or you may be using only a part of the potentiometer range of rotation, but still want this limited range to operate the sim function in its full range.  
