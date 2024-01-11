@@ -10,8 +10,9 @@ Due to Github file naming restrictions, the file extension was changed to txt.  
 
 Input configs
 
-Eight buttons are used for input.
+Eight buttons are used for input. The hardware side is basically eight buttons and 2x four digit 7 segment displays.  I have also provided a seconds counter that can be used with a stepper moving the chrono unit second hand.  The button input events will also control the sim chrono unit, but unfortunately due to the extensive use of custom lvars for the external unit modes, using the onscreen buttons will cause the external unit and buttons to be out of sync.
 
 Output configs
 
+The file also contains the 38 output configs to control all the different possible modes of this Chrono unit and correctly display them to their respective fields.
 
