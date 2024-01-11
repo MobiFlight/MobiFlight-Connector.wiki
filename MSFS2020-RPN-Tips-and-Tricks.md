@@ -1,5 +1,7 @@
 ## RPN TIPS AND TRICKS
-This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. For these case examples, the code presented should be put into the Custom Input box of the Input Config Wizard.
+This page is work in progress, intended to contain an unsorted list of snippets of RPN code to solve different little problems.  The techniques used here can most likely be used in other instances to solve other situations. For these case examples, the code presented should be put into the Preset Code box of the Input or Output Config Wizard, as the case may be.
+
+Please be aware that Mobiflight itself does not execute any RPN code nor knows any of the syntax.  This is all sent "as is" to MSFS2020 where the Gauge Calculator function evaluates the code on the simulator side.
 
 ### 1. Changing the units on a variable to suit the K: Transponder Set event.  
 The K event for setting the Xpndr or Squawk code is (>K:XPNDR_SET) and it expects to receive this code in units "BCO16".  How do you convert a four digit decimal code to BCO16?  Easy.  Have MSFS do the conversion for you by using an Lvar as intermediate storage, 
@@ -31,10 +33,16 @@ Output config code:
 
 This code will check if the airplane touches the ground and the spoilers are armed, if true, then the spoilers are immediately deployed.  Once the spoilers are deployed, the code also turns off the armed mode automatically, so you cannot redeploy the spoilers.
 
-**WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this feature and it is limited to a maximum of 1024 characters.  Exceeding this maximum length will most likely cause malfunctions in Mobiflight**
+**WARNING: the use of the Output config Variable field to run RPN scripts is not the designed purpose of this feature and it is limited to a maximum of 1024 characters.  Exceeding this maximum length will most likely cause malfunctions in Mobiflight.  If your any reason you need to have code that exceeds 1024 characters, you can simply create additional output configs with more code.**
 
 ### 3. Potentiometer simple calibration.  
-Mobiflight recently included support for Analog Input (potentiometers). However, there is currently no facility in the MF Connector or in the firmware to calibrate the range given by your particular potentiometer. The Arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range or you may be using only a part of the potentiometer range of rotation.  In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
+Mobiflight supports analog input (potentiometers) since 2022. However, there is currently no direct function in the MF Connector or in the firmware to calibrate the range given by a particular potentiometer. The Arduino mega can read values for an analog potentiometer in the range 0-1023, based on the voltage detected in the assigned pin.  Each potentiometer can be slightly different and return different values in this range or you may be using only a part of the potentiometer range of rotation, but still want this limited range to operate the sim function in its full range.  
+
+The Hubhop database website provides a tool designed to automate the potentiometer parameters and generate pseudo RPN code that can be copied to Mobiflight input configs.  The following explanation is for the math involved in calibrating the potentiometer range and translate that into the sim expected input range.  
+
+You can find the Hubhop potentiometer tool at [https://hubhop.mobiflight.com/tools/](https://hubhop.mobiflight.com/tools/)
+
+In this example let's assume your pot reads a minimum value of 18 and a maximum value of 1020.  This code will map these readings into a range of 0 to 1023.  You enter this in your analog input config wizard, Custom Input box.
 
 `@ 18 - 1023 1020 18 - / * 0 max 1023 min [here goes the rest of the code]`
 
