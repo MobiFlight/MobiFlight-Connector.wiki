@@ -25,6 +25,7 @@
 * [[Example Servo motor]]
 * [[Controlling LEDs with an output shift register]]
 * [[Adding lots of buttons with an input shift register]]
+* [[Beginner's-guide-to-input-multiplexers]]
 * [[Tutorial Easy Driver and x.27 or x.40 Stepper Motor]]
 * [[Tutorial for Airbus VS display via 7-Segment LED Module]]
 * [[Example Analog Input Potentiometer]]
