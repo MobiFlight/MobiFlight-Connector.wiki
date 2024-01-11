@@ -53,7 +53,13 @@ The code presented above only remaps the 18 to 1020 minimum and maximum range of
    Of course, you will need to determine and use the appropriate values for your potentiometer, which can be quite different.  For example, if you only use part of the potentiometer movement in your panel, your readings could be limited say from 203 to 850.
 
 ### 4. Adjusting the Potentiometer Readings to a Different Range.
-Many events in MSFS require an input range different from what a potentiometer normally reads in arduino.  For example flaps spoilers require an input in the range of 0 to 16383.  Since the normal range of readings in a potentiometer is 0 to 1023, we need to adjust these readings before sending them to the appropriate simulator event.  The simplest way is direct multiplication or division by an appropriate factor.  In the spoilers example I mentioned, the appropriate factor would be the maximum value of the input range divided by the maximum value of the potentiometer reading, i.e. 16383/1023 = 16.0147.  Accordingly, the simplest code to do this, assuming no additional range corrections are needed is as follows:
+Many events in MSFS require an input range different from what a potentiometer normally reads in arduino.  For example flaps spoilers require an input in the range of 0 to 16383.  Since the normal range of readings in a potentiometer is 0 to 1023, we need to adjust these readings before sending them to the appropriate simulator event.  The simplest way is direct multiplication or division by an appropriate factor.  
+
+The Hubhop database website provides a tool designed to automate the potentiometer parameters and generate pseudo RPN code that can be copied to Mobiflight input configs.  The following explanation is for the math involved in calibrating the potentiometer range and translate that into the sim expected input range.  
+
+You can find the Hubhop potentiometer tool at [https://hubhop.mobiflight.com/tools/](https://hubhop.mobiflight.com/tools/)
+
+In the spoilers example I mentioned, the appropriate factor would be the maximum value of the input range divided by the maximum value of the potentiometer reading, i.e. 16383/1023 = 16.0147.  Accordingly, the simplest code to do this, assuming no additional range corrections are needed is as follows:
 
 `@ 16.0147 * 0 max 16383 min (>K:SPOILERS_SET)`
 
