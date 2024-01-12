@@ -96,7 +96,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [MobiFlight Workshop - Beginner](workshop-beginner)
 * [MobiFlight Workshop - Advanced](workshop-advanced)
 
-## Community Boards & Devices
+### Community Boards & Devices
 * [[Adding a custom board to MobiFlight]]
 * [[Using a pre-build custom device]]
 * [[How to setup a custom device]]
