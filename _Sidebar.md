@@ -53,14 +53,16 @@
 * [MobiFlight Workshop - Beginner](workshop-beginner)
 * [MobiFlight Workshop - Advanced](workshop-advanced)
 
+## Community Boards & Devices
+* [[Adding a custom board to MobiFlight]]
+* [[Using a pre-build custom device]]
+* [[How to setup a custom device]]
+
 ## Additional Information
 * [[FAQ]]
 * [[Developer Guide]]
 * [[MSFS2020 SimConnect]]
 * [[How board detection and firmware flashing works]]
-* [[Adding a custom board to MobiFlight]]
-* [[Using a pre-build custom device]]
-* [[How to setup a custom device]]
 * [[Licenses]]
 
 ### Firmware
