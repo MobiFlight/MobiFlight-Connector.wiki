@@ -30,7 +30,7 @@ Repeat step 1 four more times, updating the name to and device to reflect the sw
 
 Your input config tab should look like this:
 
-<img width="621" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/17017ba5-249e-4316-8f04-562308c596d2">
+<img width="502" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/70c8b43b-7327-45ba-93fb-95894ff3b87e">
 
 ## Step 3: Create an input config for a left turn of the right knob when ALT mode is active
 
