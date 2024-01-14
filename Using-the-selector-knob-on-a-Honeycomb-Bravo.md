@@ -80,7 +80,7 @@ There's no need to actually display it on any output device: this basic output c
 
 <img width="503" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/9e3577b7-e3fc-44c7-9d21-cc24571263d9">
 
-Step 7: Using the config with your flight simulator
+## Step 7: Using the config with your flight simulator
 
 After `Run` mode is enabled in MobiFlight **you will need to rotate the left knob one position**. There is no way for MobiFlight to know what position the left knob is in when you start so moving it once will ensure MobiFlight knows where it is set.
 
