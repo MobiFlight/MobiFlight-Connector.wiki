@@ -66,6 +66,10 @@ Repeat everything in step 3, except select `Encoder - Right` from the `Device` d
 
 Repeat everything in step 3 and 4 except when configuring the precondition use the appropriate number from the table in step 2. For example, if you are creating the increment and decrement configs for `CRS` you would use `4` for the precondition value. Make sure to name the configs appropriately as well (e.g. `Right knob - CRS decrement`).
 
+When you are done your input config tab should look like this:
+
+<img width="757" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/8a9cebbc-0247-47d3-aaa0-70ae5717b5b5">
+
 Step 6: Create an output config for the selector (optional)
 
 To assist with debugging it can be helpful to have an output config that references the `Selector` variable. To do this create an output config that looks like this:
@@ -75,4 +79,12 @@ To assist with debugging it can be helpful to have an output config that referen
 There's no need to actually display it on any output device: this basic output config will show the value in the main Mobiflight window:
 
 <img width="503" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/9e3577b7-e3fc-44c7-9d21-cc24571263d9">
+
+Step 7: Using the config with your flight simulator
+
+After `Run` mode is enabled in MobiFlight **you will need to rotate the left knob one position**. There is no way for MobiFlight to know what position the left knob is in when you start so moving it once will ensure MobiFlight knows where it is set.
+
+From there you can see in the input config list which configuration is active. All disabled configs will have a red `!` next to them, while the two active configs won't. Here's an example of what the input config list looks like when the left knob was turned to the `HDG` position;
+
+<img width="749" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/fa5848bd-9e42-4738-956e-2aaa9f3096a6">
 
