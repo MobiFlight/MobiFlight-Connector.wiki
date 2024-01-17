@@ -99,7 +99,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### Community Boards & Devices
 * [[Adding a custom board to MobiFlight]]
-* [[Using a pre-build custom device]]
+* [[User guide - Community Board and Custom Devices]]
 * [[How to setup a custom device]]
 
 ### Additional information
