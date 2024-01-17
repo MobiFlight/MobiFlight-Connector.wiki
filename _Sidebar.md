@@ -56,7 +56,7 @@
 
 ## Community Boards & Devices
 * [[Adding a custom board to MobiFlight]]
-* [[User guide - Community Board and Custom Devices]]
+* [User guide - Community Board and Custom Devices](User-guide-‐-Community-Board-and-Custom-Devices)
 * [[How to setup a custom device]]
 
 ## Additional Information
