@@ -10,7 +10,9 @@ For Max7219 7-segment modules, there is an onboard register that Mobiflight uses
 
 ### Mobiflight Input Configuration
 
-A typical Mobiflight input config for a MF variable might be this simple formula in the value field to set the value in the range 0-100:
+*Potentiometer*
+
+A typical Mobiflight analog input config for a MF variable might be this simple formula in the value field to set the value in the range 0-100:
 
 `@/10.23`
 
