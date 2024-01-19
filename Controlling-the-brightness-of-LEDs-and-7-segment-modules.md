@@ -10,6 +10,12 @@ A potentiometer or encoder cab be used to set the value of either a Mobiflight V
 
 Bear in mind this can be an Lvar or Dataref just as well.
 
+In the case of an encoder, a typical input config formula for a MF variable would look like this for Left and Right.
+
+`Max($-5,0)`
+
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ffee952f-928b-4b7a-98c5-7d80210d570d)
+
+`Min($+5,100)`
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fbda8dc5-a727-4eef-bde6-c507efb7a022)
