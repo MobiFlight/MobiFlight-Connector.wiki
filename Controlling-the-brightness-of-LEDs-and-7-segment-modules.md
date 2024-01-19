@@ -2,7 +2,15 @@ The brightness of LEDs and 7-segment modules can be controlled inside Mobiflight
 
 ### The Basic Technique
 
-A potentiometer or encoder cab be used to set the value of either a Mobiflight Variable or a simulator Lvar in MSFS2020, or maybe a dataref in Xplane12.  In many cases this value ranges from 0 to 100.  A typical Mobiflight input config for a MF variable might be this simple formula in the value field to set the value in the range 0-100:
+A potentiometer or encoder can be used to set the value of either a Mobiflight Variable or a simulator Lvar in MSFS2020, or maybe a dataref in Xplane12.  In many cases this value ranges from 0 to 100.  This value is then used to represent the brightness level for either LEDs or 7-segment displays.  
+
+In the case of LEDs, they need to each be connected to a PWM capable Arduino pin.  See the appropriate Arduino board pinout diagram to determine which pins are capable sending a PWM signal.  This PWM signal can vary from 0 (off) to 255 (full bright).
+
+For Max7219 7-segment modules, there is an onboard register that Mobiflight uses to controls the brightness of the LEDs, that can vary from 0 (off) to 15 (full bright).
+
+###Mobiflight Input Configuration
+
+A typical Mobiflight input config for a MF variable might be this simple formula in the value field to set the value in the range 0-100:
 
 `@/10.23`
 
