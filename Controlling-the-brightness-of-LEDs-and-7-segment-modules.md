@@ -22,7 +22,7 @@ Bear in mind this can be an Lvar or Dataref just as well.
 
 *Encoder*
 
-In the case of an encoder, a typical input config formula for a MF variable would look like this for Left and Right.
+In the case of an encoder, a typical input config formula for a MF variable would look like this for Left and Right.  The result will again be a value in the range 0 to 100.
 
 Left turn: `Max($-5,0)`
 
