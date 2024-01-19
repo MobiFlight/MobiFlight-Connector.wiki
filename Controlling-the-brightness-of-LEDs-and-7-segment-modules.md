@@ -20,7 +20,7 @@ A typical Mobiflight analog input config for a MF variable might be this simple 
 
 Bear in mind this can be an Lvar or Dataref just as well.
 
-*Encoder
+*Encoder*
 
 In the case of an encoder, a typical input config formula for a MF variable would look like this for Left and Right.
 
