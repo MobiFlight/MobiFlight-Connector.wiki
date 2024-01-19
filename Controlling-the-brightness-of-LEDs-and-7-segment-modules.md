@@ -8,7 +8,7 @@ In the case of LEDs, they need to each be connected to a PWM capable Arduino pin
 
 For Max7219 7-segment modules, there is an onboard register that Mobiflight uses to controls the brightness of the LEDs, that can vary from 0 (off) to 15 (full bright).
 
-###Mobiflight Input Configuration
+### Mobiflight Input Configuration
 
 A typical Mobiflight input config for a MF variable might be this simple formula in the value field to set the value in the range 0-100:
 
