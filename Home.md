@@ -62,6 +62,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 * [[Using the selector knob on a Honeycomb Bravo]]
+* [[Controlling the brightness of LEDs and 7-segment modules]]
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
