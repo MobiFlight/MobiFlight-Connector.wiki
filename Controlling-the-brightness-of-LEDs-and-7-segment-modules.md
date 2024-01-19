@@ -1,3 +1,5 @@
+*THIS IS WORK IN PROGRESS*
+
 The brightness of LEDs and 7-segment modules can be controlled inside Mobiflight.  In this tutorial we will cover how to do this.  However, we will not get into any details about wiring potentiometer, encoders, LEDs or 7-segment modules, as those topics are covered in other tutorials.  It is assumed all hardware has been properly connected and tested.
 
 ### The Basic Technique
