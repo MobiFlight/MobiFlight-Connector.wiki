@@ -32,3 +32,7 @@ Right turn: `Min($+5,100)`
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fbda8dc5-a727-4eef-bde6-c507efb7a022)
 
+Note the use of the Min and Max functions to limit the upper and lower bounds (0-100).
+
+### Mobiflight Output Configuration
+
