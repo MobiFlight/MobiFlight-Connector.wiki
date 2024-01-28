@@ -10,6 +10,9 @@ Make sure to install both.
 
 Follow the next steps carefully!
 
+> [!NOTE]
+> If your `pio run` fails, it is most likely due to the 260 characters filename limitation on Windows. Open `git bash` with administrative rights and set the following git config: `git config --system core.longpaths true` and re-run `pio run`. 
+
 ## Preparing the firmware
 1. A new folder under `/CustomDevices` is required. The foldername should be your (company)Name. This helps to have a better overview between multiple custom device from different users.
 2. Copy the `_template` folder into your newly created folder from step 1 and rename this folder to your device name.
