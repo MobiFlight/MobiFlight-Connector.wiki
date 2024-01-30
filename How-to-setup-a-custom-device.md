@@ -21,20 +21,20 @@ Follow the next steps carefully!
 5. Rename `MyCustomDevice_platformio.ini` to a name which fits to your custom device (see step 3) but keep `_platformio.ini`, e.g. `YourChangedName_platformio.ini`
 6. Change the include path's from `MyCustomClass.cpp` and `MFCustomDevice.h` from `#include MyCustomClass.h` to `#include YourChangedName.h`
 7. Adapt the `YourChangedName_platformio.ini`:
-   1. Decide which board should be supported. The _template is set up for the Mega and Pico. Is one of them is not needed, delete this part which is called in the following _environment_.
-   2. rename each required environment from `[env:mobiflight_template_mega]` to your custom device. It should be like `[env:YourName_YourCustomDevice_board]`
-   3. change `-I./CustomDevices/_template` under `build_flags` to your choosed folder name for all environments.
-   4. change `+<../CustomDevices/_template>` under `build_src_filter` to your choosed folder name for all environments.
-   5. change `'-DMOBIFLIGHT_TYPE="Mobiflight Template Mega"'` to your needs. It should be like `'-DMOBIFLIGHT_TYPE="YourName_YourDevice_board"'`. This is important and this must match with "MobiFlightType" within the .json files (see below)
+   1. Decide which board should be supported. The _template is set up for the Mega and Pico. If one of them is not needed, delete the part which is called in the following _environment_.
+   2. Rename each required environment from `[env:mobiflight_template_mega]` to your custom device. It should be like `[env:YourName_YourCustomDevice_board]`
+   3. Change `-I./CustomDevices/_template` under `build_flags` to your chosen folder name for all environments.
+   4. Change `+<../CustomDevices/_template>` under `build_src_filter` to your chosen folder name for all environments.
+   5. Change `'-DMOBIFLIGHT_TYPE="Mobiflight Template Mega"'` to your needs. It should be like `'-DMOBIFLIGHT_TYPE="YourName_YourDevice_board"'`. This is important and this must match with "MobiFlightType" within the .json files (see below)
 8. Adapt the `platformio.ini`:
-   1. add your `YourChangedName_platformio.ini` under `extra_configs =` with the complete path, like `./CustomDevices/YourFolderName/YourDeviceNameFolder/YourChangedName_platformio.ini`
+   1. Add your `YourChangedName_platformio.ini` under `extra_configs =` with the complete path, like `./CustomDevices/YourFolderName/YourDeviceNameFolder/YourChangedName_platformio.ini`
 
 If you are done, it should look like this:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/58bf29c7-11df-47e9-a045-99ca731d917c)
 
 Now it's time to test all these settings. Open a teminal window in PlatformIO and type `pio run`. This will compile all environments defined in `platformio.ini` including your newly defined environments. If everything is setup correct, no failure should be reported.
-If you want only to compile your new environment, type `pio run -e YourName_YourCustomDevice_board` (see 7.ii).
+If you only want to compile your new environment, type `pio run -e YourName_YourCustomDevice_board` (see 7.ii).
 
 ## Setting up the connector files
 
@@ -44,15 +44,15 @@ To get your new defined board recognized from the connector, for each supported 
 * change `"FirmwareBaseName": "mobiflight_template_raspberrypico"` to your defined environment, see point 6.
 * change `"FriendlyName": "Mobiflight Template Mega"` to your needs. This will show up as name of the board in the Mobiflight Modules. This can be get overwritten within this dialog.
 * change `"MobiFlightType": "Mobiflight Template Mega"` to the type you have defined in the `YourChangedName_platformio.ini` under 6.V. This **must** match the Type you have defined under 6.V. Otherwise the connector will not find your custom board!
-* change `"CustomDeviceType": ["MOBIFLIGHT_TEMPLATE","MOBIFLIGHT_TEMPLATE"]` to your custom device type(s). If only one type is supported, delete the second entry. These definitions are used to filter the list of custom devices which are under `/devices` are available, so only custom devices can be added which fit to the custom firmware. This/these entry(ies) must match `"Type": "MOBIFLIGHT_TEMPLATE"` within the `.device.json` file.
+* change `"CustomDeviceType": ["MOBIFLIGHT_TEMPLATE","MOBIFLIGHT_TEMPLATE"]` to your custom device type(s). If only one type is supported, delete the second entry. These definitions are used to filter the list of custom devices which are under `/devices`, so only custom devices can be added which fit to the custom firmware. This/these entry(ies) must match `"Type": "MOBIFLIGHT_TEMPLATE"` within the `.device.json` file.
 (* delete/adapt the list of pins if required. E.g. if you have setup an OLED with hardware SPI connection, the pins are predefined by the processor. So these pins would be deleted in this board.json file and would not be in the list of required pins in your device.json file (see below).) -> TBD
 
 ### custom.device.json files
 For each custom device which will be supported a device.json file has to be setup. For the first one rename `mobiflight.template.device.json` to e.g. `YourName.YourDevice.device.json` and change the entries to your needs:
-1. `"Type": "MOBIFLIGHT_TEMPLATE"` must match one of the definitions from `"CustomDeviceType": ["MOBIFLIGHT_TEMPLATE","MOBIFLIGHT_TEMPLATE"]` (only two ore more entires if you support two or more custom devices) within the board.json file you have set up. This information is part of of the complete definition of the custom device which is strored in the EEPROM. Additionally check this in your code within `MFCustomDevice.cpp` to prevent that a wrong custom device gets loaded which is not supported from your software. See the example in `MFCustomDevice.cpp` which got copied in the steps before.
-Within MFCustomDevice.cpp is an example, how to read this information from the EEPROM.
+1. `"Type": "MOBIFLIGHT_TEMPLATE"` must match one of the definitions from `"CustomDeviceType": ["MOBIFLIGHT_TEMPLATE","MOBIFLIGHT_TEMPLATE"]` (only two or more entires if you support two or more custom devices) within the board.json file you have set up. This information is part of the complete definition of the custom device which is stored in the EEPROM. Additionally check this in your code within `MFCustomDevice.cpp` to prevent a wrong custom device getting loaded and not supported by your software. See the example in `MFCustomDevice.cpp` which got copied in the steps before.
+You can find an exemple on how to read this information from the EEPROM in MFCustomDevice.cpp.
 2. Define all pins you require for your device. These pins with the hints will show up in the dialog from the UI if you add a custom device to your configuration. Within MFCustomDevice.cpp the pins will be read from the EEPROM for your further use. There is an example in this file how to do this.
-3. Define all messages you need for your custom device. These messages can be choosen within the output ConfigWizard under the display tab to choose which value will be sent to which message type. The description entry will also show up to give additional hints what the user should choose.
+3. Define all messages you need for your custom device. These messages can be chosen within the output ConfigWizard under the display tab to choose which value will be sent to which message type. The description entry will also show up to give additional hints what the user should choose.
 4. Rename "Label": "Mobiflight's template", to your needs. This label will show up if you add a custom device within the connector
 
 ### All .json files
@@ -63,7 +63,7 @@ If you are done, it should look like this:
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/3d4446dc-e774-4c0c-bda4-7320ec66d242)
 
 ### Testing
-Now it's a good point to test everything you have set up. The existing firmware itself will do nothing, but you can check if your new custom board will show up under the Mobiflight Modules dialog if flashing the firmware to your new board. Additionally you can check if your custom device could be choosed and gets uploaded to your board.
+Now it's a good point to test everything you have set up. The existing firmware itself will do nothing, but you can check if your new custom board shows up under the Mobiflight Modules dialog when flashing the firmware to your new board. Additionally you can check if your custom device can be selected and  uploaded to your board.
 A new Mega w/o firmware is connected:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/7167ecb9-c254-400c-88be-fc5ef5b103b3)
@@ -74,7 +74,7 @@ After this step you should be able to add a custom device.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/59f292f7-cbb1-4570-b0be-c5a933958e9e)
 
-For each `YourName.YourDevice.device.json` a list item with `"Type": "YourName_YourDevice"` should show up. Choose one of them and check if all pins will show up. If you have more than one custom device defined test this with all of them.
+For each `YourName.YourDevice.device.json` a list item with `"Type": "YourName_YourDevice"` should show up. Choose one of them and check if all pins show up. If you have more than one custom device defined test this with all of them.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/3263285/55d15e50-39ee-4474-a251-61da51754320)
 
