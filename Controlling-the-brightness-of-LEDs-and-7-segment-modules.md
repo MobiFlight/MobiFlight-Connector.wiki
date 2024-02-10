@@ -6,7 +6,9 @@ The brightness of LEDs and 7-segment modules can be controlled inside Mobiflight
 
 A potentiometer or encoder can be used to set the value of either a Mobiflight Variable or a simulator Lvar in MSFS2020, or maybe a dataref in Xplane12.  In many cases this value ranges from 0 to 100, which we will use as example in this tutorial.  It can really be set to any arbitrary range.  This value is then used to represent the brightness level for either LEDs or 7-segment displays.  This value can also be used to synchronize the lights brightness in the simulator and your hardware panel.
 
-In the case of LEDs, they need to each be connected to a PWM (Pulse Width Modulation) capable Arduino pin.  See the appropriate Arduino board pinout diagram to determine which pins are capable sending a PWM signal.  This PWM signal can vary from 0 (off) to 255 (full bright).
+In the case of LEDs, they need to each be connected to a PWM (Pulse Width Modulation) capable Arduino pin.  This PWM signal can vary from 0 (off) to 255 (full bright). Mobiflight can control the PWM function available from some of the Arduino board pins.  Please refer to your specific board pinout diagram to determine which pins have this capability.  In a Uno board, for example, PWM capable pins are: 3, 5, 6, 9, 10 and 11.
+
+![High-Res-Arduino-UNO-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c19912ae-39ca-4d5a-b683-da7b09f6063e)
 
 For Max7219 7-segment modules, there is an onboard register that Mobiflight uses to control the brightness of the LEDs, that can vary from 0 (off) to 15 (full bright).
 
@@ -41,7 +43,5 @@ Note the use of the Min and Max functions to limit the upper and lower bounds (0
 We showed how the input with either a potentiometer or encoder can be modeled into a value range 0 to 100.  This is a typical range used in the simulator for controlling panel and other lights brightness.  
 
 ### LEDs
-We mentioned earlier that LEDs brightness can be controlled by connecting them to PWM capable pins.  Mobiflight can control the PWM function available from some of the Arduino board pins.  Please refer to your specific board pinout diagram to determine which pins have this capability.  In a Uno board, for example, PWM capable pins are: 3, 5, 6, 9, 10 and 11.
 
-![High-Res-Arduino-UNO-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c19912ae-39ca-4d5a-b683-da7b09f6063e)
 
