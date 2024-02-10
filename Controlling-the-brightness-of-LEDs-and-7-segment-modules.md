@@ -41,7 +41,7 @@ Note the use of the Min and Max functions to limit the upper and lower bounds (0
 We showed how the input with either a potentiometer or encoder can be modeled into a value range 0 to 100.  This is a typical range used in the simulator for controlling panel and other lights brightness.  
 
 ### LEDs
-We mentioned earlier that LEDs brightness can be controlled using the PWM function available from some of the Arduino board pins.  Please refer to your specific board pinout diagram to determine which pins have this capability.  In a Uno board, for example, PWM capable pins are: 3, 5, 6, 10 and 11.
+We mentioned earlier that LEDs brightness can be controlled by connecting them to PWM capable pins.  Mobiflight can control the PWM function available from some of the Arduino board pins.  Please refer to your specific board pinout diagram to determine which pins have this capability.  In a Uno board, for example, PWM capable pins are: 3, 5, 6, 9, 10 and 11.
 
 ![High-Res-Arduino-UNO-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c19912ae-39ca-4d5a-b683-da7b09f6063e)
 
