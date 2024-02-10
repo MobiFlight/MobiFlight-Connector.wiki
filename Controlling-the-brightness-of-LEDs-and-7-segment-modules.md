@@ -8,7 +8,7 @@ A potentiometer or encoder can be used to set the value of either a Mobiflight V
 
 In the case of LEDs, they need to each be connected to a PWM capable Arduino pin.  See the appropriate Arduino board pinout diagram to determine which pins are capable sending a PWM signal.  This PWM signal can vary from 0 (off) to 255 (full bright).
 
-For Max7219 7-segment modules, there is an onboard register that Mobiflight uses to controls the brightness of the LEDs, that can vary from 0 (off) to 15 (full bright).
+For Max7219 7-segment modules, there is an onboard register that Mobiflight uses to control the brightness of the LEDs, that can vary from 0 (off) to 15 (full bright).
 
 ### Mobiflight Input Configuration
 
@@ -37,4 +37,11 @@ Right turn: `Min($+5,100)`
 Note the use of the Min and Max functions to limit the upper and lower bounds (0-100).
 
 ### Mobiflight Output Configuration
+
+We showed how the input with either a potentiometer or encoder can be modeled into a value range 0 to 100.  This is a typical range used in the simulator for controlling panel and other lights brightness.  
+
+LEDs
+We mentioned earlier that LEDs brightness can be controlled using the PWM function available from some of the Arduino board pins.  Please refer to your specific board pinout diagram to determine which pins have this capability.  In a Mega board, for example, PWM capable pins are: 
+
+![High-Res-Arduino-UNO-Pinout](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c19912ae-39ca-4d5a-b683-da7b09f6063e)
 
