@@ -24,19 +24,22 @@ Upload your new config to the board and exit Mobiflight Modules by pressing OK.
 
 ## MobiFlight configuration
 Add new input on MobiFlight and edit it.<BR />
-![](https://connectoo.fr/mf/tuto-pot4.png)
-![](https://connectoo.fr/mf/tuto-pot5.png)
+
 <BR />
-On this example i will store the value to New MF variables, named "test" has a number.<BR />
-The value of the potentiometer is between 0 and 1023, and you need to use "@" to get the potentiometer value.<BR />
+In this example we will store the value to a new MF variables, named "test" as a number.<BR />
+The value of the potentiometer is between 0 and 1023, and you need to use the "@" placeholder to get the potentiometer value.<BR />
+
 ## Create an output to test
-![](https://connectoo.fr/mf/tuto-pot6.png)
-![](https://connectoo.fr/mf/tuto-pot7.png)
+
 <BR />
 Choose "Mobiflight Variable", and set the name "test" has a number.<BR />
+
 ## Testing that your potentiometer works
+
 Activate Mobiflight logging mode in Extras Menu, Settings.  A new log window will open in the lower part of the Mobiflight main window.  Without pressing Run, move the potentiometer knob.  All the potentiometer movements should be registered indicating your potentiometer is ready for configuration with any simulator events.  If you can't see the movements, then you probably need to check your wiring and make sure the pin used in the arduino is an analog capable pin<BR />
-![](https://connectoo.fr/mf/tuto-pot8.png)<BR/>
+
+
+
 Now you can "RUN", and turn the potentiometer, the output value store to "test" should change from 0 to 1023.  If you are not using the full rotation range of your potentiometer, the actual operating range may be a subset of the full range.  Often times, potentiometers may not go to zero turned down to minimum but stay at around 13-20 as the minimum.  You will need to know what the actual operating range is later on, when configuring the input config in Mobiflight, so please take note of the actual operating range as seen in the Mobiflight log entries.
 
 
