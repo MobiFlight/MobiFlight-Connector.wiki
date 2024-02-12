@@ -12,6 +12,7 @@ MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This all
 On this example, the picture is for a Uno board, but any supported board will work.<BR/>
 ![](https://connectoo.fr/mf/tuto-pot2.png)
 Create the device config in Mobiflight Modules.  Define the analog pin you connected the potentiometer, as per the wiring diagram above.
+
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1e2c4f6-e5d7-4d09-b73e-09d447e48097)
 
 ## MobiFlight configuration
