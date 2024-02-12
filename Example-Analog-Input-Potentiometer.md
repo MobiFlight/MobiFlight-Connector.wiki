@@ -55,11 +55,7 @@ Taking the FBW A320 as example (because it is simple):
 
 The sim variable that stores the pedestal panel knob light potentiometer value is `(A:LIGHT POTENTIOMETER:76, percent)` 
 
-We create an output for this variable:
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/e89470f1-894e-4cf6-804d-2adf21321127)
-
-Since the variable has a range of 0 to 100, we add a Transform modifier in the Modify tab and multiply the value times 2.55.  This will result in the output having a range of 0 to 255 (the PWN function range). 
+We create an output for this variable.  Since the variable has a range of 0 to 100, we add a Transform modifier in the Modify tab and multiply the value times 2.55.  This will result in the output having a range of 0 to 255 (the PWN function range). 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/47a39046-937d-461e-8903-8c9affdff7c9)
 
