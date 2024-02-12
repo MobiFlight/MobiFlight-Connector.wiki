@@ -58,5 +58,9 @@ Analog input can also be used to connect multiple buttons or multiple position r
 
 ![hmOLe](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/bf056fe2-40db-47d1-9f38-1358cdd4480c)
 
+A similar approach can be used with a multiple position rotary switch.  Here is an example for a five position rotary using the cascading resistors technique.
+
+![22c43006b21c67c569fbd8340c1ae7b7e9264a53](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/02ea64ef-6be3-4502-99cc-18aa34299b04)
+
 The analog input config in Mobiflight can then be used to separate the values into different actions as required.
 
