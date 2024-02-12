@@ -54,4 +54,9 @@ Now that we have a working potentiometer that we can read, let's use it to contr
 
 ## Using analog input for multiple buttons or rotary switches
 
-Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be achieved by soldering 1K ohm resistors in a cascading series, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight.
+Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be achieved by soldering resistors in a cascading series, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight. 
+
+![hmOLe](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/bf056fe2-40db-47d1-9f38-1358cdd4480c)
+
+The analog input config in Mobiflight can then be used to separate the values into different actions as required.
+
