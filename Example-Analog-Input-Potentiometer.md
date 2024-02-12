@@ -4,9 +4,10 @@ WORK IN PROGRESS - SORRY
 MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This allows us to use potentiometers to send axis type inputs to the simulator like flaps, elevator, rudder, aileron, trims, throttle, sound volume controls, lighting brightness controls, etc.
 
 ## Schematic
-![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
-![image](https://user-images.githubusercontent.com/86563553/220971937-8bf6431c-0260-403e-b5b8-74eba02e13ef.png)
 
+![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
+
+![image](https://user-images.githubusercontent.com/86563553/220971937-8bf6431c-0260-403e-b5b8-74eba02e13ef.png)
 
 ## Device configuration
 On this example, the picture is for a Uno board, but any supported board will work.<BR/>
