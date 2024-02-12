@@ -47,7 +47,17 @@ Congratulations, Mobiflight can read your potentiometer and display its value as
 
 ## Configuring a dimmer using PWM (Pulse Width Modulation)
 
-Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.  Light potentiometers in MSFS normally take values in the range 0 to 100.  Go back to the input config and change its Action to MSFS2020 instead of a Mobiflight Variable.  
+Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.  Light potentiometers in MSFS normally take values in the range 0 to 100.  Go back to the input config and change its Action to MSFS2020 instead of a Mobiflight Variable.  You can select a preset from the drop down menus.
+
+Taking the FBW A320 as example (because it is simple):
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/b89bf141-b4dd-4d05-9e52-2ab1744ee043)
+
+The sim variable that stores the pedestal panel knob light potentiometer value is `(A:LIGHT POTENTIOMETER:76, percent)` 
+
+We create an output for this variable:
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/e89470f1-894e-4cf6-804d-2adf21321127)
 
 
 
