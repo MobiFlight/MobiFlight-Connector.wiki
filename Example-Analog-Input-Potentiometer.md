@@ -10,19 +10,6 @@ Potentiometers only require one Arduino analog pin, making their use for knobs m
 
 ![image](https://user-images.githubusercontent.com/86563553/220971937-8bf6431c-0260-403e-b5b8-74eba02e13ef.png)
 
-## Using analog input for multiple buttons or rotary switches
-
-Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be achieved by soldering resistors in a cascading series, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight. 
-
-![hmOLe](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/bf056fe2-40db-47d1-9f38-1358cdd4480c)
-
-A similar approach can be used with a multiple position rotary switch.  Here is an example for a five position rotary using the cascading resistors technique.
-
-![22c43006b21c67c569fbd8340c1ae7b7e9264a53](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/02ea64ef-6be3-4502-99cc-18aa34299b04)
-
-The analog input config in Mobiflight can then be used to separate the values into different actions as required.
-
-
 ## Device configuration
 On this example, the picture is for a Uno board, but any supported board will work.
 
@@ -60,8 +47,18 @@ Congratulations, Mobiflight can read your potentiometer and display its value as
 
 ## Configuring a dimmer using PWM (Pulse Width Modulation)
 
-Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.  Light potentiometers in MSFS normally take values in the range 0 to 100.  Go back to the input config and change its Action to MSFS2020 instead of a Mobiflight Variable.  Moreover, Mobiflight can control the PWM function of Arduino pins that have this capability.
+Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.  Light potentiometers in MSFS normally take values in the range 0 to 100.  Go back to the input config and change its Action to MSFS2020 instead of a Mobiflight Variable.  
 
 
 
+## Using analog input for multiple buttons or rotary switches
 
+Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be a good alternative if you are running out of Arduino pins. The technique is creating a cascading series of resistors, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight with each different button being pressed. 
+
+![hmOLe](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/bf056fe2-40db-47d1-9f38-1358cdd4480c)
+
+A similar approach can be used with a multiple position rotary switch.  Here is an example for a five position rotary using the cascading resistors technique.
+
+![22c43006b21c67c569fbd8340c1ae7b7e9264a53](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/02ea64ef-6be3-4502-99cc-18aa34299b04)
+
+The analog input config in Mobiflight can then be used to separate the values into different actions as required.  One way of doing this could be to create an input config for the analog input saved to a Mobiflight variable.  Then using the Mobiflight variable value as criteria for triggering two or more output driven input via the Display tab input action.  Another way can be to create one RPN script that can take the analog value input and through a cascade of if statements, decide which discrete action should be taken.
