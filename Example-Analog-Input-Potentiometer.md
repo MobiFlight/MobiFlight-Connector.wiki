@@ -4,6 +4,7 @@ WORK IN PROGRESS - SORRY
 MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This allows us to use potentiometers to send axis type inputs to the simulator like flaps, elevator, rudder, aileron, trims, throttle, sound volume controls, lighting brightness controls, etc.
 
 ## Schematic
+Potentiometers only require one Arduino analog pin, making their use for knobs more economical than say digital encoders that require two digital pins. 
 
 ![image](https://user-images.githubusercontent.com/86563553/220961244-9f572d05-429f-48a6-80d6-7dd0a0bbc887.png)
 
@@ -51,4 +52,6 @@ Now that we have a working potentiometer that we can read, let's use it to contr
 
 
 
+## Using analog input for multiple buttons or rotary switches
 
+Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be achieved by soldering 1K ohm resistors in a cascading series, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight.
