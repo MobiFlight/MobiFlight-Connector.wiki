@@ -17,7 +17,7 @@ Pin Setting: Define the analog pin you connected the potentiometer, as per the w
 
 Sensitivity: This sets the minimum threshold for a change in the potentiometer reading to be considered as a new reading.  Set this initially to about 5.  You may need to adjust later, if you find your potentiometer is too sensitive.  
 
-Upload your new config to the board.
+Upload your new config to the board and exit Mobiflight Modules by pressing OK.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1e2c4f6-e5d7-4d09-b73e-09d447e48097)
 
