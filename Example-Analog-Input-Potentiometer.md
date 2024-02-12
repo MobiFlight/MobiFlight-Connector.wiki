@@ -59,7 +59,15 @@ We create an output for this variable:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/e89470f1-894e-4cf6-804d-2adf21321127)
 
+Since the variable has a range of 0 to 100, we add a Transform modifier in the Modify tab and multiply the value times 2.55.  This will result in the output having a range of 0 to 255 (the PWN function range). 
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/47a39046-937d-461e-8903-8c9affdff7c9)
+
+In the Display tab we now select the LED for this output and activate the PWM Mode by checking on the click box.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/86c8e558-3dbf-4f2c-8267-bc046adb4be9)
+
+That's it.  The led should now dim as you move the potentiometer in sync with the simulator.
 
 ## Using analog input for multiple buttons or rotary switches
 
