@@ -10,8 +10,8 @@ MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This all
 ![image](https://user-images.githubusercontent.com/86563553/220971937-8bf6431c-0260-403e-b5b8-74eba02e13ef.png)
 
 ## Device configuration
-On this example, the picture is for a Uno board, but any supported board will work.<BR/>
-![](https://connectoo.fr/mf/tuto-pot2.png)
+On this example, the picture is for a Uno board, but any supported board will work.
+
 Create the device config in Mobiflight Modules.  
 
 Pin Setting: Define the analog pin you connected the potentiometer, as per the wiring diagram above.
@@ -22,25 +22,23 @@ Upload your new config to the board and exit Mobiflight Modules by pressing OK.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/f1e2c4f6-e5d7-4d09-b73e-09d447e48097)
 
-## MobiFlight configuration
-Add new input on MobiFlight and edit it.<BR />
-
-<BR />
-In this example we will store the value to a new MF variables, named "test" as a number.<BR />
-The value of the potentiometer is between 0 and 1023, and you need to use the "@" placeholder to get the potentiometer value.<BR />
-
-## Create an output to test
-
-<BR />
-Choose "Mobiflight Variable", and set the name "test" has a number.<BR />
-
 ## Testing that your potentiometer works
 
-Activate Mobiflight logging mode in Extras Menu, Settings.  A new log window will open in the lower part of the Mobiflight main window.  Without pressing Run, move the potentiometer knob.  All the potentiometer movements should be registered indicating your potentiometer is ready for configuration with any simulator events.  If you can't see the movements, then you probably need to check your wiring and make sure the pin used in the arduino is an analog capable pin<BR />
+Activate Mobiflight logging mode in Extras Menu, Settings.  A new log window will open in the lower part of the Mobiflight main window.  Without pressing Run, move the potentiometer knob.  All the potentiometer movements should be registered indicating your potentiometer is ready for configuration with any simulator events.  If you can't see the movements, then you probably need to check your wiring and make sure the pin used in the Arduino is an analog capable pin.
 
+## MobiFlight configuration
+Add new input on MobiFlight and edit it. In this example we will store the value to a new MF variables, named "MyPoti" as a number.<BR />
+The value of the potentiometer is between 0 and 1023, and you need to use the "@" placeholder to get the potentiometer value.<BR />
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c96bec2f-c881-4547-a363-f08277d5ae45)
 
-Now you can "RUN", and turn the potentiometer, the output value store to "test" should change from 0 to 1023.  If you are not using the full rotation range of your potentiometer, the actual operating range may be a subset of the full range.  Often times, potentiometers may not go to zero turned down to minimum but stay at around 13-20 as the minimum.  You will need to know what the actual operating range is later on, when configuring the input config in Mobiflight, so please take note of the actual operating range as seen in the Mobiflight log entries.
+## Create an output config for MyPoti
+
+Choose "Mobiflight Variable", and set the name "MyPoti" has a number.<BR />
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/1feb3233-9cf6-4ece-9c5c-5a79655ce372)
+
+Now you can press "RUN", and turn the potentiometer, the output value store to "test" should change from 0 to 1023.  If you are not using the full rotation range of your potentiometer, the actual operating range may be a subset of the full range.  Often times, potentiometers may not go to zero turned down to minimum but stay at around 13-20 as the minimum.  You will need to know what the actual operating range is later on, when configuring the input config in Mobiflight, so please take note of the actual operating range as seen in the Mobiflight log entries.
 
 
 
