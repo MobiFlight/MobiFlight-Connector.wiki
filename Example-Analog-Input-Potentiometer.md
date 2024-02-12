@@ -46,4 +46,9 @@ Congratulations, Mobiflight can read your potentiometer and display its value as
 
 ## Configuring a dimmer using PWM
 
-Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.
+Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.  Light potentiometers in MSFS normally take values in the range 0 to 100.  Go back to the input config and change its Action to MSFS2020 instead of a Mobiflight Variable.
+
+
+
+
+
