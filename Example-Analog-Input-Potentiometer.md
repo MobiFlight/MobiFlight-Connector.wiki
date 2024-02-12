@@ -38,7 +38,12 @@ Choose "Mobiflight Variable", and set the name "MyPoti" has a number.<BR />
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/1feb3233-9cf6-4ece-9c5c-5a79655ce372)
 
-Now you can press "RUN", and turn the potentiometer, the output value store to "test" should change from 0 to 1023.  If you are not using the full rotation range of your potentiometer, the actual operating range may be a subset of the full range.  Often times, potentiometers may not go to zero turned down to minimum but stay at around 13-20 as the minimum.  You will need to know what the actual operating range is later on, when configuring the input config in Mobiflight, so please take note of the actual operating range as seen in the Mobiflight log entries.
+Now you can press "RUN", and turn the potentiometer, Mobiflight will show the value of the output config you created in the output list, output value column.  The output value store in "MyPoti" should change from 0 to 1023.  If you are not using the full rotation range of your potentiometer, the actual operating range may be a subset of the full range.  Often times, potentiometers may not go to zero turned down to minimum but stay at around 13-20 as the minimum.  You will need to know what the actual operating range is later on, when configuring the input config in Mobiflight, so please take note of the actual operating range as seen in the Mobiflight log entries.
 
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/3ad4496d-abb3-490e-8795-daf50650bdc5)
 
+Congratulations, Mobiflight can read your potentiometer and display its value as an output.
 
+## Configuring a dimmer using PWM
+
+Now that we have a working potentiometer that we can read, let's use it to control a panel light dimmer in the MSFS2020 simulator.
