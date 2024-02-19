@@ -4,7 +4,7 @@ If you like flying general aviation airplanes you might like to have a magneto-/
 
 There are 12 position rotary knobs with the name _RS26_. They are delivered with a small ring which can be used to limit the rotary to e.g. 5 positions which is needed for a starter switch: off, right mag, left mag, both mags, start.
 
-Various platforms may offer these switches: [AliExpress](https://de.aliexpress.com/item/1005006273856670.html?src=google&aff_fcid=c7cf11da980243098b8b5cca912593a8-1708360352676-02836-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=c7cf11da980243098b8b5cca912593a8-1708360352676-02836-UneMJZVf&terminal_id=30499c95cb8c424ba6c84ffc56adcd0c&afSmartRedirect=y&gatewayAdapt=glo2deu), Ebay, Amazon and many other.
+Various platforms may offer these switches: [AliExpress](https://de.aliexpress.com/item/1005006273856670.html?src=google&aff_fcid=c7cf11da980243098b8b5cca912593a8-1708360352676-02836-UneMJZVf&aff_fsk=UneMJZVf&aff_platform=aaf&sk=UneMJZVf&aff_trace_key=c7cf11da980243098b8b5cca912593a8-1708360352676-02836-UneMJZVf&terminal_id=30499c95cb8c424ba6c84ffc56adcd0c&afSmartRedirect=y&gatewayAdapt=glo2deu), Ebay, Amazon and many other. I selected a _1 pole 12_ variant.
 
 Take of the nut and the small ring with a little bent marker. Turn the rotary full counter clockwise. Place it that the little marker will be put into the hole numbered with a _5_. Attach the nut to prevent the limiter from hopping out of its position. Now the rotary will only have 5 positions.
 
