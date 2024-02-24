@@ -455,4 +455,4 @@ You don't have to assign for every event individual actions but you can.
 ### Action Types
 Once you have selected your input device you can specify a action type for one of it's events (see above for the different device types and there events).
 
-[See a detailed explanation of all input actions types.](Input-Actions.md)
+[See a detailed explanation of all input actions types.](Input-Actions)
