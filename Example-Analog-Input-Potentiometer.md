@@ -81,6 +81,8 @@ A similar approach can be used with a multiple position rotary switch.  Here is 
 
 The analog input config in Mobiflight can then be used to separate the values into different actions as required.  One way of doing this could be to create an input config for the analog input saved to a Mobiflight variable.  Then using the Mobiflight variable value as criteria for triggering two or more output driven input via the Display tab input action.  Another way can be to create one RPN script that can take the analog value input and through a cascade of if statements, decide which discrete action should be taken.
 
+##Code example using RPN##
+
 Here is an example of an existing preset for a potentiometer with discrete events separated in individual ranges, using RPN for MSFS2020 (this is for the PMDG 737 flaps lever) [here](https://hubhop.mobiflight.com/preset/?simType=msfs2020&id=033590ac-e7a6-415e-a7ed-ccb2ebcbcf79).
 
 ```
@@ -96,4 +98,4 @@ l0 98 < if{ 714801 (>K:ROTOR_BRAKE) quit }
 714901 (>K:ROTOR_BRAKE)
 ```
 
-This example is intended for a potentiometer connected to a lever, but it would work just as well using a resistor ladder with 9 individual buttons for each position.
+This example is intended for a potentiometer connected to a lever, but it would work just as well using a resistor ladder with 9 individual buttons for each position.  Note that the analog pin value is read with @ and converted to a scale 0 to 100.  This value is then used in a cascading if statements that check which range is true and execute a specific event instruction for that range.
