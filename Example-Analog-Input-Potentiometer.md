@@ -85,19 +85,19 @@ The analog input config in Mobiflight can then be used to separate the values in
 
 This is for the first case, using Mobiflight output configs to separate the value from the potentiometer into separate output driven input events.
 
-Step 1. Read and store the analog input pin from the resistor ladder into a MF variable. Call it say "Analog Buttons"
+1. Read and store the analog input pin from the resistor ladder into a MF variable. Call it say "Analog Buttons"
 
-Step 2. Create an output for this MF variable.
+1. Create an output for this MF variable.
 
-Step 3. Create one output for each button press.
+1. Create one output for each button press.
 
-Step 4. In each output for button press, specify the MF variable output as config reference with placeholder #.
+1. In each output for button press, specify the MF variable output as config reference with placeholder #.
 
-Step 5. Use a Transform to check the value of "Analog Buttons" is in the target range.  Make sure there is no overlap in the ranges.
+1. Use a Transform to check the value of "Analog Buttons" is in the target range.  Make sure there is no overlap in the ranges.
 
-Step 6. Use the Display tab of the output config, Input Action, On Press, to trigger an input event if the Transform is true (value=1).
+1. Use the Display tab of the output config, Input Action, On Press, to trigger an input event if the Transform is true (value=1).
 
-Step 7. Repeat steps 3 to 6 for as many buttons as you have in the resistor ladder.
+1. Repeat steps 3 to 6 for as many buttons as you have in the resistor ladder.
 
 **Code example using RPN (only for MSFS2020)**
 
