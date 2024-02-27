@@ -79,7 +79,9 @@ A similar approach can be used with a multiple position rotary switch.  Here is 
 
 ![22c43006b21c67c569fbd8340c1ae7b7e9264a53](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/02ea64ef-6be3-4502-99cc-18aa34299b04)
 
-The analog input config in Mobiflight can then be used to separate the values into different actions as required.  One way of doing this could be to create an input config for the analog input saved to a Mobiflight variable.  Then using the Mobiflight variable value as criteria for triggering two or more output driven input via the Display tab input action.  Another way can be to create one RPN script that can take the analog value input and through a cascade of if statements, decide which discrete action should be taken.
+The analog input config in Mobiflight can then be used to separate the values into different actions as required.  One way of doing this could be to create an input config for the analog input saved to a Mobiflight variable.  Then using the Mobiflight variable value as criteria for triggering two or more output driven input via the Display tab input action.  Another way can be to create one RPN script that can take the analog value input and through a cascade of if statements, decide which discrete action should be taken.  
+
+You should, of course, know what the analog port value is for each button or rotary switch position, by checking the Mobiflight log mode.
 
 **Example using output configs**
 
@@ -94,6 +96,8 @@ This is for the first case, using Mobiflight output configs to separate the valu
 1. In each output for button press, specify the MF variable output as config reference with placeholder #.
 
 1. Use a Transform to check the value of "Analog Buttons" is in the target range.  Make sure there is no overlap in the ranges.
+
+   `if(#>50 and #<59, 1, 0)`
 
 1. Use the Display tab of the output config, Input Action, On Press, to trigger an input event if the Transform is true (value=1).
 
