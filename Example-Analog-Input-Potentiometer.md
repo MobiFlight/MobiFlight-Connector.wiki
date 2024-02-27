@@ -53,17 +53,17 @@ Taking the FBW A320 as example (because it is simple):
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/b89bf141-b4dd-4d05-9e52-2ab1744ee043)
 
-The sim variable that stores the pedestal panel knob light potentiometer value is `(A:LIGHT POTENTIOMETER:76, percent)` 
+The sim variable that stores the pedestal panel knob light potentiometer value is `(A:LIGHT POTENTIOMETER:76, percent)`.  Please note that the normal potentiometer value from your board in the range 0 to 1023 is divided by 10.23 to result in the desired range of 0 to 100.  This result is sent to the simulator and then stored in the A: variable mentioned.
 
-We create an output for this variable. 
+We should now create an output for this variable. 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/47a39046-937d-461e-8903-8c9affdff7c9)
 
-Since the variable has a range of 0 to 100, we add a Transform modifier in the Modify tab and multiply the value times 2.55.  This will result in the output having a range of 0 to 255 (the PWN function range). 
+Since the A: variable has a range of 0 to 100, but the range to control brightness with PWM has a range 0 to 255, we add a Transform modifier in the Modify tab and multiply the value times 2.55.  This will result in the output config having a value in the desired range of 0 to 255 (the PWN function range). 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6db6eda9-186c-4349-8bcc-f5b4d3085088)
 
-In the Display tab we now select the LED for this output and activate the PWM Mode by checking on the click box.
+In the Display tab we now select the LED for this output and activate the PWM Mode by checking on the appropriate click box.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/86c8e558-3dbf-4f2c-8267-bc046adb4be9)
 
@@ -71,7 +71,7 @@ That's it.  The led should now dim as you move the potentiometer in sync with th
 
 ## Using analog input for multiple buttons or rotary switches
 
-Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be a good alternative if you are running out of Arduino pins. The technique is creating a cascading series of resistors, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight with each different button being pressed. 
+Analog input can also be used to connect multiple buttons or multiple position rotary switches very efficiently, as only one analog pin is required. This can be a good alternative if you are running out of Arduino pins and just need a few buttons more.  The technique is creating a cascading series of resistors, such that each button or rotary position has an additional resistor in series, thus resulting in a different analog value being received by Mobiflight with each different button being pressed. Mobiflight does not directly support this as button presses, but a workaround is not too difficult to do.
 
 ![hmOLe](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/bf056fe2-40db-47d1-9f38-1358cdd4480c)
 
