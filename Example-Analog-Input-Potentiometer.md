@@ -81,9 +81,27 @@ A similar approach can be used with a multiple position rotary switch.  Here is 
 
 The analog input config in Mobiflight can then be used to separate the values into different actions as required.  One way of doing this could be to create an input config for the analog input saved to a Mobiflight variable.  Then using the Mobiflight variable value as criteria for triggering two or more output driven input via the Display tab input action.  Another way can be to create one RPN script that can take the analog value input and through a cascade of if statements, decide which discrete action should be taken.
 
-##Code example using RPN##
+**Example using output configs**
 
-Here is an example of an existing preset for a potentiometer with discrete events separated in individual ranges, using RPN for MSFS2020 (this is for the PMDG 737 flaps lever) [here](https://hubhop.mobiflight.com/preset/?simType=msfs2020&id=033590ac-e7a6-415e-a7ed-ccb2ebcbcf79).
+This is for the first case, using Mobiflight output configs to separate the value from the potentiometer into separate output driven input events.
+
+Step 1. Read and store the analog input pin from the resistor ladder into a MF variable. Call it say "Analog Buttons"
+
+Step 2. Create an output for this MF variable.
+
+Step 3. Create one output for each button press.
+
+Step 4. In each output for button press, specify the MF variable output as config reference with placeholder #.
+
+Step 5. Use a Transform to check the value of "Analog Buttons" is in the target range.  Make sure there is no overlap in the ranges.
+
+Step 6. Use the Display tab of the output config, Input Action, On Press, to trigger an input event if the Transform is true (value=1).
+
+Step 7. Repeat steps 3 to 6 for as many buttons as you have in the resistor ladder.
+
+**Code example using RPN (only for MSFS2020)**
+
+For the second way mentioned, where only one input config is required, here is an example of an existing preset for a potentiometer with discrete events separated in individual ranges, using RPN for MSFS2020 (this is for the PMDG 737 flaps lever) [here](https://hubhop.mobiflight.com/preset/?simType=msfs2020&id=033590ac-e7a6-415e-a7ed-ccb2ebcbcf79).
 
 ```
 @ 20 - 10.03 / near 0 max 100 min s0 
