@@ -37,6 +37,7 @@
 * [[Playing sounds by sending keystrokes to AutoHotKey]]
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Using an adjustable 12 position switch as a GA starter]]
+* [[Brightness of LCD displays with I2C]]
 
 ## MSFS2020
 * [[MSFS2020 RPN Tips and Tricks]]
