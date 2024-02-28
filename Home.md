@@ -64,6 +64,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Controlling the brightness of LEDs and 7-segment modules]]
 * [[Using an adjustable 12 position switch as a GA starter]]
+* [[Brightness of LCD displays with I2C]]
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
