@@ -8,13 +8,15 @@ This picture shows how it is typically wired to an Arduino board.
 
 ![437716e999b9ce3906f37ad736cd6f979b4d2cf9](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/71846298-2fbe-4c8e-94a6-5d71b3637425)
 
-2. **ON-OFF-ON DPDT with six terminal**. Very similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.  Wiring is done in the same way as the SPDT 3-position switch above.  The other half of the six terminals go unused.  In Mobiflight you don't really need the double pole feature, as the wiring is normally done to only two Arduino pins.
+2. **ON-OFF-ON DPDT with six terminal**. Very similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.  The wiring is done in the same way as the SPDT 3-position switch above.  The other half of the six terminals go unused.  In Mobiflight you don't really need the double pole feature, as the wiring is normally done to only two Arduino pins.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ed095c9f-f77c-4788-8f3e-c7a7de66e0d5)
 
 3. **ON-ON-ON DPDT with six terminals.**  Commonly used in electric guitar pickups wiring.  This type of switch is less used type in Mobiflight, but it can be used nonetheless. 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fd507ebf-b9ea-4c04-8ce7-3181ca04c404)
+
+The recommended configuration for this switch to work as ON-ON-ON is to connect terminals 3 and 5 together, as shown in the diagram below.  GND is to be connected in terminal 2, while the three ON positions will be at terminals 6, 4 and 1 that will go to Arduino pins respectively.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/50021945-02e9-47c1-895b-794ec1d8f66b)
 
