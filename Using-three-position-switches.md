@@ -1,13 +1,18 @@
 Three position switches are common in flight simulation.  You can see them used in an aircraft for landing lights switches, panel lights brightness switches, APU Start switches and many other places.  There are several different types of three position switches that can be used in Mobiflight.  
 
-1. **ON-OFF-ON SPDT with three terminals**.  This is by far, the most common type used.  The two terminals end terminals are connected to the middle terminal depending on whether the switch is in up or down position, with nothing connected while the switch is in the middle position.
+1. **ON-OFF-ON SPDT with three terminals**.  This is by far, the most common and simple type to use.  The two end terminals are connected to the middle common terminal depending on whether the switch is in up or down position, with nothing connected while the switch is in the middle position.  
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4fa5545c-368e-4e84-b86f-beb2611ecb9f)
 
-2. **ON-OFF-ON DPDT with six terminal**. Similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.
+![437716e999b9ce3906f37ad736cd6f979b4d2cf9](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/71846298-2fbe-4c8e-94a6-5d71b3637425)
+
+2. **ON-OFF-ON DPDT with six terminal**. Very similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.  Wiring is done in the same way as the SPDT 3-position switch above.  The other half of the six terminals go unused.  In Mobiflight you don't really need the double pole feature, as the wiring is normally done to only two Arduino pins.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ed095c9f-f77c-4788-8f3e-c7a7de66e0d5)
 
-3. **ON-ON-ON DPDT with six terminals.**  Commonly used in guitar wiring. 
+3. **ON-ON-ON DPDT with six terminals.**  Commonly used in electric guitar pickups wiring.  This type of switch is less used type in Mobiflight, but it can be used nonetheless. 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fd507ebf-b9ea-4c04-8ce7-3181ca04c404)
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/50021945-02e9-47c1-895b-794ec1d8f66b)
+
