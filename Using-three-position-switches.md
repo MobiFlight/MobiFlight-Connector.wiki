@@ -16,7 +16,11 @@ This picture shows how it is typically wired to an Arduino board.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/fd507ebf-b9ea-4c04-8ce7-3181ca04c404)
 
-The recommended configuration for this switch to work as ON-ON-ON is to connect terminals 3 and 5 together, as shown in the diagram below.  GND is to be connected in terminal 2, while the three ON positions will be at terminals 6, 4 and 1 that will go to Arduino pins respectively.
+The recommended configuration for this switch to operate as ON-ON-ON is to connect terminals 3 and 5 together, as shown in the diagram below.  GND is to be connected in terminal 2, while the three ON positions will be at terminals 6, 4 and 1 that will go to Arduino pins respectively.  
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/50021945-02e9-47c1-895b-794ec1d8f66b)
+
+In Mobiflight, you will configure one input config (On Press) for each of the three positions.
+
+It is also possible to use the ON-ON-ON switch as an ON-OFF-ON switch simply by ignoring the middle position and choose to not connect terminal 4 to an Arduino pin.  The input configuration would be the same as the first type, using the On Release config of both the Up and Down input configs to model the middle position, thus saving one Arduino pin. 
 
