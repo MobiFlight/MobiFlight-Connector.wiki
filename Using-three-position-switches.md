@@ -4,6 +4,8 @@ Three position switches are common in flight simulation.  You can see them used 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/4fa5545c-368e-4e84-b86f-beb2611ecb9f)
 
+This picture shows how it is typically wired to an Arduino board.
+
 ![437716e999b9ce3906f37ad736cd6f979b4d2cf9](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/71846298-2fbe-4c8e-94a6-5d71b3637425)
 
 2. **ON-OFF-ON DPDT with six terminal**. Very similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.  Wiring is done in the same way as the SPDT 3-position switch above.  The other half of the six terminals go unused.  In Mobiflight you don't really need the double pole feature, as the wiring is normally done to only two Arduino pins.
