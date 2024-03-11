@@ -52,4 +52,4 @@ MobiFlight relies on a couple of publicly available libraries. We started to for
 
 Check the https://github.com/MobiFlight/MobiFlight-FirmwareSource/blob/main/platformio.ini for the latest list of dependencies.
 
-See [[How to develop a new output device]]
+[See how to develop your own custom devices/boards.](https://github.com/MobiFlight/CommunityTemplate)
