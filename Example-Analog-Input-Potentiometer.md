@@ -120,4 +120,6 @@ l0 98 < if{ 714801 (>K:ROTOR_BRAKE) quit }
 714901 (>K:ROTOR_BRAKE)
 ```
 
-This example is intended for a potentiometer connected to a lever, but it would work just as well using a resistor ladder with 9 individual buttons for each position.  Note that the analog pin value is read with @ and converted to a scale 0 to 100.  This value is then used in a cascading if statements that check which range is true and execute a specific event instruction for that range.
+This example is intended for a potentiometer connected to a lever, but it would work just as well using a resistor ladder with 9 individual buttons for each position.  Note that the analog pin value is read with @ and converted to a scale 0 to 100.  This conversion is done just as a convenience for easier visualization of where in the range an event is located.  The direct potentiometer values can be used, just as well.  This value is then used in a cascading if statements that check for the first range value that is true and execute a specific event instruction for that range.  
+
+Also note that only the upper bound of each range is checked.  There is no need to check for lower bound of each range because the previous if statement already did that.
