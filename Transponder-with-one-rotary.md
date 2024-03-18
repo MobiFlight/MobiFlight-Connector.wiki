@@ -18,7 +18,7 @@ You will need:
 * 1 LCD display with I2C interface
 * 1 Rotary encoder
 * Cables
-* 1 Breadboard to supply GND and VCC
+* (maybe) 1 Breadboard to supply GND and VCC from Arduino to encoder and LCD
 
 ## Needed skills
 
@@ -151,4 +151,38 @@ The result should look like that:
 
 # Switching of the display
 
-... to be done ...
+To have control on the brightness of the background, we have to change some cables and the MF *Output configs*.
+
+## Change the cables
+
+Like shown on top of the page in the section *The Wiring* or in this article ([[Brightness of LCD displays with I2C]]), take of the jumper from the I2C. Connect the indicated pin to a pin of your Arduino which is capable of PWM (pulse width modulation).
+
+## Changing the module configuration
+
+Go to the *MobiFlight Modules*, select your device and add an device of type *LED / Output*. Select the chosen PWM pin. Upload the configuration to your device. I set the name to `DisplayBrightness`
+
+![SampleTransponder-modules-pwm](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/56403937-9ab6-4501-a527-1cfc968aa11a)
+
+## Adding output brightness
+
+Change to the *Output configs* tab. Create a new row with name `transponderOn`. 
+
+### Display tab
+
+Select the *LED / Output* element from your module configuration. Set the checkmark for the PWM mode.
+
+![SampleTransponder-output-lcd-display](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/4469e4d8-c9e1-4644-9a03-bf7bf40ed640)
+
+### Modify tab
+
+To change an on/off value of 0 or 1 to a brightness value, *Add Modifier* of type *Transform* and enter the formula `$*127`. If this is to dark or to bright, change the 127 by a higher or a lower number.
+
+![SampleTransponder-output-pwm-modify](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/282506d4-d2a5-4daa-8445-a76554fff198)
+
+### Sim Variable tab
+
+As a simple sample we will add the state of the *Master Battery* as indicator to switch on or off the display. Select the *Variable Type* of *SimConnect (MSFS2020)* but don't choose a preset. Tick the mark for *Show Preset Code* and enter the code `(A:ELECTRICAL MASTER BATTERY, Bool) 1 ==`.
+
+This will read out the state of the *Master Battery* as 0 (off) or 1 (on). The *Modifier* changes this to a value of 0 (0 * 127 = 0) or 127 (1 * 127 = 127). Because the I2C background pin is connected to this PWM pin, you will change the brightness of the background.
+
+If you stop the configuration, MF will set the value to 0 and shutting off the background light.
