@@ -136,7 +136,7 @@ What does this code do? The `#` is the reference to our `selectedDigit`. A value
 * `# 0 ==` compare the `selectedDigit` with 0.
 * `if{ (>K:XPNDR_1000_DEC) }` If the value *is* 0, execute the action decrementing the thousands.
 
-The other lines are doing similar stuff for the hundreds, tenths and ones.
+The other lines are doing similar stuff for the hundreds, tenths and ones. The result is, that only the selected digit of the transponder code will be changed.
 
 Click on the *Copy* button of the *On Left* tab, change to the *On Right* tab and click *Paste*. This will copy the configuration to the *On Right*. Change the code to use *increments* of the transponder digits:
 
@@ -186,3 +186,35 @@ As a simple sample we will add the state of the *Master Battery* as indicator to
 This will read out the state of the *Master Battery* as 0 (off) or 1 (on). The *Modifier* changes this to a value of 0 (0 * 127 = 0) or 127 (1 * 127 = 127). Because the I2C background pin is connected to this PWM pin, you will change the brightness of the background.
 
 If you stop the configuration, MF will set the value to 0 and shutting off the background light.
+
+![SampleTransponder-output-pwm-simvariable](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/5340b88e-3051-4371-9a9d-aa4d1855464a)
+
+# Fine tuning
+
+When you have a running simulator in the background and the *Master Battery* is switched off you might see that the background display is off, but the LCD still shows the text. We will change that.
+
+## Old LCD display line
+
+Open the *Output config* line for the LCD display. Change to the *Preconditio* tab. Select the topmost *Precondition* and enter these values:
+* Use type of *Config item*
+* Choose config *transponderOn* (the one created some steps above*
+* If current value is *!=* (for is unequal) and *0* meaning, this should be shown, if the transponderOn value is not zero.
+
+## New (off) LCD display line
+
+Create a new configuration line, name it *transponder-off* and edit the line. The *Sim Variable* and *Modify* pages will be empty. 
+
+On the *Display* page select the LCD display, clear the text area and enter a single space. This will prevent MF from adding default text to the display.
+
+![SampleTransponder-output-lcdoff-display](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/158c87a4-c9d6-4666-9ba9-79b93b596251)
+
+Change to the *Precondition* page. Change the precondition as above, but with 
+* If current value is *=* (equal to) *0*
+
+This will activate this line only, when the *Master Battery* is off.
+
+![SampleTransponder-output-lcdoff-precondition](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/99dc9efc-a664-4fe7-917b-f9803ed06e0b)
+
+## Finished
+
+When you now switch off and on the *Master Battery* of the airplane, the display shoud be turned on and off accordingly.
