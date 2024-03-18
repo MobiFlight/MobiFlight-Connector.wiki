@@ -66,6 +66,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Using an adjustable 12 position switch as a GA starter]]
 * [[Brightness of LCD displays with I2C]]
 * [[Using three-position switches]]
+* [[Transponder with one rotary]]
 
 ### MSFS2020
 * [How To Assign Honeycomb Bravo Buttons To The FBW A320 (by JPGame)](https://jp-game.com/honeycomb-bravo-throttle-and-fbw-a320-button-assignments/)
