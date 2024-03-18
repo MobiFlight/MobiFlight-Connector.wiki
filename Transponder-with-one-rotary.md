@@ -1,0 +1,110 @@
+_This page is work in progress._
+
+# Goal
+
+We will create a device to control a transponder using an LCD display and one single encoder. We'll have a look into
+* Mobiflight variables
+* References
+* PWM to control the LCD background brightness for auto-shutoff
+* Preconditions
+* Modifiers
+
+Our goal is to use the button of the encoder to switch the transponder digit to be modified by the rotary. When the device isn't connected to a running sim the background of the LCD will be off.
+
+## Needed hardware
+
+You will need:
+* 1 compatible device for MF, eg. Arduino Mega 2560 or similar
+* 1 LCD display with I2C interface
+* 1 Rotary encoder
+* Cables
+* 1 Breadboard to supply GND and VCC
+
+## Needed skills
+
+You should be familar with the basics of MF like adding hardware to a _MobiFlight Module_. You should know the difference between the _Output configs_ and the _Input configs_ of MF.
+
+# The wiring
+
+Wire the hardware similar to this drawing. At the moment, the wire between the I2C interface and a PWM enabled pin should be omitted, the jumper should be kept on the LED pins. This way the LCD will be lit for the moment. Later we connect the I2C interface to a PWM pin to control the brightness from MF.
+
+Take care to use the I2C pins suitable for you micro controller.
+
+![SampleTransponder_Breadboard](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/d174a4ad-5dee-4a72-a3e7-6043fc7fdf67)
+
+# Selecting the digit to change
+
+To change the digit to be set when turning the encoder we will add a *Input config* for the encoder button. I named the configuration `selectedDigit` and assinged the encoder push. The *On Press* action is of type *MobiFlight - Variable*, the variable type is *Number*. The name can be chosen as you like by entering into the box, I chose `selectedDigit` as variable name.
+
+The *Value* is set to the formula `($+1) % 4`. $ equals to the value of the variable which is initially 0. It adds 1 to this value. The result is divided by 4 but only the remainder is assigned back to the variable `selectedDigit`. Sample:
+* 0 -> adding 1 = 1 -> dividing by 4 is 0, remainder 1
+* 1 -> adding 1 = 2 -> dividing by 4 is 0, remainder 2
+* 2 -> adding 1 = 3 -> dividing by 4 is 0, remainder 3
+* 3 -> adding 1 = 4 -> dividing by 4 is 1, remainder 0
+
+Using this formula we can switch the variable from 0 to 3 and then begin at 0 again.
+
+![SampleTransponder-input-button](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/3b5c1084-e60d-4c5e-a9e7-f309e6d2a20a)
+
+# Preparing the output
+
+We change to the *Output configs* tab. There we will create some outputs.
+
+## Providing the variable
+
+Create a new configuration. This will only be used to output the variable. We will need this line later. Only select the created variable `selectedDigit` on the *Sim Variable* tab. Everything else won't be changed, no *Modify*, no *Display*, no *Precondition*.
+
+![SampleTransponder-output-selectedDigit](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/4f79f0f3-c852-4edf-81ff-6874e3b00a27)
+
+## Changing the variable to a string
+
+We want to change the numbers 0 to 3 to a string which will indicate the selected digit we're about to change. This will be a string like `--^-` to indicate the 10th to be changed.
+
+Create a new configuration named `selectedDigitString`, use a *MobiFlight Variable* and again select `selectedDigit` and keep the type *Number*. Change to the *Modify* tab and *Add Modifier* of type *Transformation*. Enter this formula:
+
+`if($=0,'^---',if($=1,'-^--',if($=2,'--^-','---^')))`
+
+This is a nested condition. It will change the numbers to strings:
+* 0 to `^---`
+* 1 to `-^--`
+* 2 to `--^-`
+* everything else to `---^`
+
+This will be used to highlight the selected digit on the display.
+
+![SampleTransponder-output-digitString-Modify](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/3241bc75-01d4-4508-ac35-428e3ec943e2)
+
+## Interlude
+
+Run he configuration. When pressing the encoder button you should see now the two *output configs* changing. One line from 0 to 3 and back to 0. The other line should have a moving `^` surrounded by some `-` signs.
+
+![SampleTransponder-outptTab-01](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/c352f4a5-68e7-4c6e-99b5-1179223aa641)
+
+## Displaying Transponder and digit
+
+Now we add another line to configure the output.
+
+### Sim Variable tab
+
+Search a configuration for the transponder code. For the MSFS this will be the preset `TRANSPONDER CODE`, for the index enter a 1. The tab should look like that:
+
+![SampleTransponder-output-lcd-simvariable](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/144d29b4-58b8-4aa0-a3d8-b6e82f561da4)
+
+### Modify tab
+
+First we will *Add Reference* for the string representation `selectedDigitString`. Now we can access the value of the string representation of the selected digit here. Each reference will get a symbol that can be used on the *Display* tab and in formulas to access the reference value. As default, the first added reference will have the symbol `#`.
+
+Next add a *Modifier*. This will be applied to the selected value from the *Sim Variable* tab. The "issue" with the transpoder code is, that a value like `0001` will be displayed as `   1` on the LCD. To change this we *Add Modifier* of type *Padding*. Click on the text and set *Character* to `0`, *Length* to `4` and *Direction* to `Left`. Using this modification, the value `1` will be displayed as `0001` like needed.
+
+![SampleTransponder-output-lcd-modify](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/862362d1-84fd-455b-951f-06c5200f6499)
+
+### Display tab
+
+Now we put it all together. Select your configured *LcdDisplay* as *Display Type*.
+
+Enter this text into the *Text* field:
+```XPDR  $$$$
+      ####```
+
+The `$` signs will be replaced by the padded transponder code. The `#` will contain the indicator for the selected digit. When the configuration is running you'll see the indicator changing every time you press the encoder button.
+
