@@ -76,7 +76,7 @@ This will be used to highlight the selected digit on the display.
 
 ## Interlude
 
-Run he configuration. When pressing the encoder button you should see now the two *output configs* changing. One line from 0 to 3 and back to 0. The other line should have a moving `^` surrounded by some `-` signs.
+Run the configuration. When pressing the encoder button you should see now the two *output configs* changing. One line from 0 to 3 and back to 0. The other line should have a moving `^` surrounded by some `-` signs.
 
 ![SampleTransponder-outptTab-01](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/c352f4a5-68e7-4c6e-99b5-1179223aa641)
 
@@ -103,8 +103,52 @@ Next add a *Modifier*. This will be applied to the selected value from the *Sim 
 Now we put it all together. Select your configured *LcdDisplay* as *Display Type*.
 
 Enter this text into the *Text* field:
-```XPDR  $$$$
-      ####```
 
-The `$` signs will be replaced by the padded transponder code. The `#` will contain the indicator for the selected digit. When the configuration is running you'll see the indicator changing every time you press the encoder button.
+    XPDR  $$$$
+          ####
 
+The `$` signs will be replaced by the padded transponder code. The `#` will contain the indicator for the selected digit. 
+
+When the configuration is running you'll see the indicator changing every time you press the encoder button. When you have a running simulator you should see the transponder code too. When changing the code inside the cockpit, you should see the code changing on the LCD display too.
+
+# Changing the transponder code
+
+Head over to the *Input configs* tab and create a new configuration. Select the *Encoder* on the *Input* tab.
+
+![SampleTransponder-input-encoder-input](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/63fd24d8-3e74-4669-9eb0-29feb977d882)
+
+Change over to the *Config References* tab. Add the *selectedDigit* as a reference like done for the Input. This will give us access to the selected digit her on the input.
+
+![SampleTransponder-input-encoder-configref](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/08866a48-5096-4202-bd47-f81123e9ceba)
+
+Change back to the *Input* tab. We'll start on the *On Left* tab. For the MSFS we don't need a preset. Just tick the *Show Preset Code* box. Enter this code into the box:
+
+    # 0 == if{ (>K:XPNDR_1000_DEC) }
+    # 1 == if{ (>K:XPNDR_100_DEC) }
+    # 2 == if{ (>K:XPNDR_10_DEC) }
+    # 3 == if{ (>K:XPNDR_1_DEC) }
+
+The result should look like that:
+
+![SampleTransponder-input-encoder-input-onleft](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/de150cba-ebf6-4343-beb6-1c5d6e053fde)
+
+What does this code do? The `#` is the reference to our `selectedDigit`. A value of 0 indicates that we want to change the thousands digit. The code does mean:
+* `# 0 ==` compare the `selectedDigit` with 0.
+* `if{ (>K:XPNDR_1000_DEC) }` If the value *is* 0, execute the action decrementing the thousands.
+
+The other lines are doing similar stuff for the hundreds, tenths and ones.
+
+Click on the *Copy* button of the *On Left* tab, change to the *On Right* tab and click *Paste*. This will copy the configuration to the *On Right*. Change the code to use *increments* of the transponder digits:
+
+    # 0 == if{ (>K:XPNDR_1000_INC) }
+    # 1 == if{ (>K:XPNDR_100_INC) }
+    # 2 == if{ (>K:XPNDR_10_INC) }
+    # 3 == if{ (>K:XPNDR_1_INC) }
+
+The result should look like that:
+
+![SampleTransponder-input-encoder-input-onright](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/18b4a641-0865-4623-8956-7cfd40c7c761)
+
+# Switching of the display
+
+... to be done ...
