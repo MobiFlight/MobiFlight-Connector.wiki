@@ -38,6 +38,7 @@
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Using an adjustable 12 position switch as a GA starter]]
 * [[Brightness of LCD displays with I2C]]
+* [[Using three-position switches]]
 * [[Transponder with one Rotary]]
 
 ## MSFS2020
