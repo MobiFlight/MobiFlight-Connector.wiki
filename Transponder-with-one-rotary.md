@@ -109,6 +109,8 @@ Enter this text into the *Text* field:
 
 The `$` signs will be replaced by the padded transponder code. The `#` will contain the indicator for the selected digit. 
 
+![SampleTransponder-output-lcd-display](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/938bb120-1dd4-469d-86d1-d63c75e2200e)
+
 When the configuration is running you'll see the indicator changing every time you press the encoder button. When you have a running simulator you should see the transponder code too. When changing the code inside the cockpit, you should see the code changing on the LCD display too.
 
 # Changing the transponder code
