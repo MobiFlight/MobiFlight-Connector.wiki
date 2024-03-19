@@ -58,9 +58,26 @@ Create a new configuration. This will only be used to output the variable. We wi
 
 ## Changing the variable to a string
 
-We want to change the numbers 0 to 3 to a string which will indicate the selected digit we're about to change. This will be a string like `--^-` to indicate the 10th to be changed.
+We want to change the numbers 0 to 3 to a string which will indicate the selected digit we're about to change. This will be a string like `--^-` to indicate the 10th to be changed. I will show two different method to change the number into a string.
 
-Create a new configuration named `selectedDigitString`, use a *MobiFlight Variable* and again select `selectedDigit` and keep the type *Number*. Change to the *Modify* tab and *Add Modifier* of type *Transformation*. Enter this formula:
+For both methods: Create a new configuration named `selectedDigitString`, use a *MobiFlight Variable* and again select `selectedDigit` and keep the type *Number*. Change to the *Modify* tab and ...
+
+### Method 1: Comparison Modifier
+
+The first method to change the number into a string is to use 4 *Comparison Modifiers*. Change to the *Modify* tab and *Add Modifier* of type *Compare* four times.
+
+Select each line by clicking on the `Compare:` text. The value in the *set it to* field has to be surrounded by single quotes: ' The *else, set it to* field will always be empty. When empty, the evaluation will continue with the next *Comparison* line.
+
+* `=` `0` set it to `'^---'`
+* `=` `1` set it to `'-^--'`
+* `=` `2` set it to `'--^-'`
+* `=` `3` set it to `'---^'`
+
+![SampleTransponder-output-digitString-ModifyComparison](https://github.com/MobiFlight/MobiFlight-Connector/assets/6040809/2a946d72-6b5b-4d62-aecc-134a01689b67)
+
+### Method 2: Transformation Modifier
+
+The second way is to use a *Transformation* Modifier and a *Ncalc* formula. Change to the *Modify* tab and *Add Modifier* of type *Transformation*. Enter this formula:
 
 `if($=0,'^---',if($=1,'-^--',if($=2,'--^-','---^')))`
 
