@@ -7,6 +7,7 @@
 * [[Modules Reset to factory default]]
 
 ## User Interface
+* [[Providing logs from MobiFlight]]
 * [[MobiFlight Connector How does it work]]
 * [[Mobiflight Connector Main Window]]
 * [[Flash module with MobiFlight firmware]]
