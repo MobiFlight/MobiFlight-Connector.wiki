@@ -8,6 +8,8 @@ This picture shows how it is typically wired to an Arduino board.
 
 ![437716e999b9ce3906f37ad736cd6f979b4d2cf9](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/71846298-2fbe-4c8e-94a6-5d71b3637425)
 
+The three position switch is configured as two buttons, where the two extreme positions (up and down) are the On Press events.  The middle position is modeled as the On Release event of both button configs. 
+
 2. **ON-OFF-ON DPDT with six terminal**. Very similar to the above but with double the terminals.  It works like two SPDT switches actuated by the same lever.  The wiring is done in the same way as the SPDT 3-position switch above.  The other half of the six terminals go unused.  In Mobiflight you don't really need the double pole feature, as the wiring is normally done to only two Arduino pins.
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/ed095c9f-f77c-4788-8f3e-c7a7de66e0d5)
