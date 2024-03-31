@@ -1,7 +1,7 @@
 First some basics to buttons.
 1) A human pressed button is closed for a minimum time of ~100ms, one is not able to press and release much faster.
 2) A delay of ~100ms between pressing a button and processing it's state will not be recognized by the user.
-3) Buttons debounce, they will close and open within severall us, sometimes up to ms.
+3) Buttons debounce, they will close and open within severall µs, sometimes up to ms.
 4) Pressing a button is as important as release a button.
 
 According 1) you have a lot of time to detect a status change of a button, and according 2) the user will not recognize this. After a signal change you have to be aware that multiple signal changes will occur, so debouncing is required. An "easy" solution is to check the buttons ~10ms for a signal change (there are also other methods also for heavy bouncing buttons or very old buttons), according 3) you will be for most buttons after there debouncing state and therefore you will get only one signal change. Doing it this way there is no difference between pressing or releasing, this fullfills 4).
