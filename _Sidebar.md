@@ -50,6 +50,10 @@
 * [[MSFS2020 How to Create a Blinking LED configuration]]
 * [[MSFS2020 User Defined WASM Module Events Best Practices]]
 * [[MSFS2020 Developer Mode, Model Behavior dialog and Console window]]
+* [[MSFS2020 PMDG 737‐700 List of Events that require use of FSUIPC7]]
+* [MSFS2020 PMDG 737‐700 Calibrate throttle idle and reverse thrust using interpolation (Valkyrie)](https://youtu.be/3vnOvA1uQZY?si=cejlK2NfqkQafSIK)<img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" />
+* [[MSFS2020 PMDG 737-700 Chrono unit functions implemented in Mobiflight]]
+* [Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight](Configuring-PMDG-737-Parking-Brake-Lever-Auto-Release-with-a-Servo-in-Mobiflight)
 
 ## X-Plane
 * [[Getting started with XPlane]]
