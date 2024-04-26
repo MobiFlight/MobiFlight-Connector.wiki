@@ -51,7 +51,13 @@ There is just one issue - our trim valuye is already neatly contained within the
 
 `@ (>K:RUDDER_TRIM_SET)`
 
-And everything should work. Let's test, and see how it goes.
+And everything should work. Let's test!
+
+## Variations 
+
+So it worked great, except that in the MSFS2020 Asobo Beechraft Baron the rudder trim seems to move left when the value increases, and right when it decreases, so my encoder works backwards. This can be solved by swapping around the OnLeft and OnRight events for example.
+
+And if you want to increment faster or slower, just adjust the code in the OnLEft and OnRight events to add and subtract 2 or 4 for example instead of 1.
 
 
 
