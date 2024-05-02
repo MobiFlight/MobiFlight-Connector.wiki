@@ -10,11 +10,11 @@ Want to build the file yourself and understand how it works? Here's how to do it
 2. Set the module to `Bravo Throttle Quadrant` and the device to `Mode - ALT`
 3. For the `On Press` event select `MobiFlight - Variable` for the `Action Type`
 4. Set the variable name to `Selector`
-5. Set the value to `1`
+5. Set the value to `0`
 
 The input config should look like this:
 
-<img width="500" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/2623e319-f77c-4499-8f83-eacec3a23850">
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/0897caf7-b37e-4dcd-9580-16596a0428c3)
 
 ## Step 2: Create input configurations for the other selector knob positions
 
@@ -22,15 +22,15 @@ Repeat step 1 four more times, updating the name to and device to reflect the sw
 
 |Input name|Device|Variable value|
 |-|-|-
-|Selector - ALT|Mode - ALT|1|
-|Selector - VS|Mode - VS|2|
-|Selector - HDG|Mode - HDG|3|
-|Selector - CRS|Mode - CRS|4|
-|Selector - IAS|Mode - IAS|5|
+|Selector - ALT|Mode - ALT|0|
+|Selector - VS|Mode - VS|1|
+|Selector - HDG|Mode - HDG|2|
+|Selector - CRS|Mode - CRS|3|
+|Selector - IAS|Mode - IAS|4|
 
 Your input config tab should look like this:
 
-<img width="502" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/70c8b43b-7327-45ba-93fb-95894ff3b87e">
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/7083a22b-9f66-4922-8244-efed9f9688d9)
 
 ## Step 3: Create an input config for a left turn of the right knob when ALT mode is active
 
@@ -40,11 +40,11 @@ Your input config tab should look like this:
 2. On the `Precondition` tab click on `<none>` in the precondition list
 3. Set the `Use type of` dropdown to `MobiFlight Variable`
 4. Set the `Choose variable` dropdown to `Selector
-5. Set the value to 1
+5. Set the value to 0
 
 The precondition tab should look like this:
 
-<img width="335" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/204f44e7-2c18-423e-bd24-27b0f052c41b">
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/ae62bf3c-7c8d-41ae-bbc6-5e1da49b4900)
 
 ## Add the input device
 
@@ -56,19 +56,18 @@ The precondition tab should look like this:
 
 The input tab should look like this, with whatever action type configured you decide to use:
 
-<img width="332" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/682de2f6-77d3-4aff-b2ae-cb1d8d5fe1b5">
-
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/5aff937c-00f6-4c5d-860a-fb05a1b71513)
 ## Step 4: Create an input config for a right turn of the right knob when ALT mode is active
 
 Repeat everything in step 3, except select `Encoder - Right` from the `Device` dropdown and name the input `Right knob - ALT increment`.
 
 ## Step 5: Create the increment and decrement configs for the other four knob positions
 
-Repeat everything in step 3 and 4 except when configuring the precondition use the appropriate number from the table in step 2. For example, if you are creating the increment and decrement configs for `CRS` you would use `4` for the precondition value. Make sure to name the configs appropriately as well (e.g. `Right knob - CRS decrement`).
+Repeat everything in step 3 and 4 except when configuring the precondition use the appropriate number from the table in step 2. For example, if you are creating the increment and decrement configs for `CRS` you would use `3` for the precondition value. Make sure to name the configs appropriately as well (e.g. `Right knob - CRS decrement`).
 
 When you are done your input config tab should look like this:
 
-<img width="757" alt="image" src="https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/8a9cebbc-0247-47d3-aaa0-70ae5717b5b5">
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/a2a413a8-69fd-4794-801e-a28188d75d76)
 
 Step 6: Create an output config for the selector (optional)
 
