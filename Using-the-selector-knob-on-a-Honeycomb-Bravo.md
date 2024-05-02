@@ -1,6 +1,8 @@
 The Honeycomb Bravo's autopilot inputs rely on a selector knob to indicate what autopilot feature the right knob controls. MobiFlight pre-conditions can be used to configure the appropriate events for the right knob based on the selector knob position. 
 
-[A sample file that implements this is available](https://raw.githubusercontent.com/neilenns/mobiflightPCBs/main/MobiFlight%20configurations/Honeycomb%20Bravo%20selector%20knob%20example.mcc). It provides all the input configs necessary to make this work, however you'll have to edit all the `Right knob` inputs to specify what events you actually want to have happen when the knob is turned.
+[A sample file that implements this is available](https://raw.githubusercontent.com/neilenns/mobiflightPCBs/main/MobiFlight%20configurations/Honeycomb%20Bravo%20selector%20knob%20example.mcc). It provides all the input configs necessary to make this work, however you'll have to edit all the `knob` inputs to specify what events you actually want to have happen when the knob is turned.
+
+This same technique can be used to do things like display different radios on a 7-segment display based on a knob position, or to use a single encoder with a toggle button to change different radio frequencies.
 
 Want to build the file yourself and understand how it works? Here's how to do it.
 
