@@ -1,0 +1,32 @@
+# Verifying the WASM module installation and locating the MSFS2020 community folder
+
+If MobiFlight isn't showing a green checkmark for the WASM module here are two things to do to verify it is installed correctly.
+
+## Verifying the WASM module installation
+
+1. Run Microsoft Flight Simulator 2020
+2. Select _Options_ from the main screen
+3. Select _General Options_
+4. Select _Developers_ and set the _Developer Mode_ setting to _On_
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/07d4ac8a-5087-4699-bf23-1294c35e8829)
+
+5. From the _Tools_ menu select _Packages_
+6. Type `mobiflight` into the search filter box
+
+You should see one result:
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/220051ab-29aa-4804-8df5-4ce8f5b077c0)
+
+If you do not see the `mobiflight_event_module` package then the WASM module isn't installed in MSFS2020 community folder. Try reinstalling it by closing MSFS2020, going to BLAH in MobiFlight, then running MSFS2020 again.
+
+## Locating the MSFS2020 community folder
+
+1. Ensure _Developer Mode_ is on by following steps 1-4 in the previous section.
+2. From the _Tools_ menu select _Virtual File System_
+3. Expand the _Package Folders_ section
+4. Click the _Open Community Folder_ button
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/4c917f0d-4d2e-4c8e-b790-dd5390536794)
+
+This will open the community folder in File Explorer. If you were asked in Discord to provide the path to the community folder copy the path from File Explorer and paste it into the Discord thread.
