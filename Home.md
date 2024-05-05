@@ -13,6 +13,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [MobiFlight Connector installation](MobiFlight-Connector-Installation) &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [Overview of supported boards](Modules)
 * [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware)
+* [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
 
 ### MobiFlight Connector - User Interface
 * [Mobiflight Connector Main Window](Mobiflight-Connector-Main-Window)
