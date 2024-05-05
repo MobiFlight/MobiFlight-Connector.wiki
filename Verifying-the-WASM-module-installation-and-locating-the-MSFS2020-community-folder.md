@@ -18,7 +18,9 @@ You should see one result:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/220051ab-29aa-4804-8df5-4ce8f5b077c0)
 
-If you do not see the `mobiflight_event_module` package then the WASM module isn't installed in MSFS2020 community folder. Try reinstalling it by closing MSFS2020, going to BLAH in MobiFlight, then running MSFS2020 again.
+If you do not see the `mobiflight_event_module` package then the WASM module isn't installed in MSFS2020 community folder. Try reinstalling it by closing MSFS2020, running MobiFlight, selecting _Extras_ > _MSFS2020_ > _Install WASM module_, then running MSFS2020 again.
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/654c9fa1-1ed3-41c8-baa2-92d455fb41ff)
 
 ## Locating the MSFS2020 community folder
 
