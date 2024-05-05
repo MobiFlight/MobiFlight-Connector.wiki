@@ -5,6 +5,7 @@
 * [[MobiFlight Connector Files Structure]]
 * [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
+* [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
 
 ## User Interface
 * [[Providing logs from MobiFlight]]
