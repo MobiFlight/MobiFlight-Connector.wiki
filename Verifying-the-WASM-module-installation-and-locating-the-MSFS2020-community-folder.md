@@ -30,3 +30,7 @@ If you do not see the `mobiflight_event_module` package then the WASM module isn
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/4c917f0d-4d2e-4c8e-b790-dd5390536794)
 
 This will open the community folder in File Explorer. If you were asked in Discord to provide the path to the community folder copy the path from File Explorer and paste it into the Discord thread.
+
+## Disabling developer mode
+
+After doing either of the above steps you can disable developer mode by following steps 1-4 from the first section, but setting _Developer Mode_ to _Off_ in step 4.
