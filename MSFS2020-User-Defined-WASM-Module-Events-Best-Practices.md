@@ -13,13 +13,13 @@ I have decided to update and rewrite this document in view that three years have
 
 *** EVENTS.TXT USE IS DEPRECATED *** All code can be input directly to the newer Input and Output code boxes in Mobiflight.
 
-7. **Variables and in-sim events (not wasm module events) names are enclosed in parenthesis.**  No space after the opening, nor space before the closing parenthesis.  A variable will have a type (like A:, L:, H:, I:, M:, O:, etc), followed by the variable name, followed by an optional index (:1), followed by a comma, and followed by the optional units (percent, percent over 100, second, feet, mhz, khz, number, enum, bool, etc.).  As an example:
+2. **Variables and in-sim events (not wasm module events) names are enclosed in parenthesis.**  No space after the opening, nor space before the closing parenthesis.  A variable will have a type (like A:, L:, H:, I:, M:, O:, etc), followed by the variable name, followed by an optional index (:1), followed by a comma, and followed by the optional units (percent, percent over 100, second, feet, mhz, khz, number, enum, bool, etc.).  As an example:
 
      `(A:ENGINE ANTI ICE:1, Bool)`
 
      is an A type variable (or “Avar”, short for Airplane variable), whose name is ENGINE ANTI ICE, it is being accessed with an index of 1, and the variable is a Boolean (only takes 0 and 1 values).  The space after the comma is optional.
 
-8. **Do note that event and script names are not case sensitive**.  The event names may contain any combination of letters and numbers, including spaces and underscores.  The letters in the name are not case sensitive, but the variable types are required to be in upper case.  So, for example: 
+3. **Do note that event and script names are not case sensitive**.  The event names may contain any combination of letters and numbers, including spaces and underscores.  The letters in the name are not case sensitive, but the variable types are required to be in upper case.  So, for example: 
 
      `0 (>L:MYVARIABLE_NAME)`
 
@@ -33,7 +33,7 @@ I have decided to update and rewrite this document in view that three years have
 
      will normally be shown the same way in our documented scripts.  Also, the units are not case sensitive: bool, Bool, and BOOL are all equivalent.
 
-9. **Do note the meaning of the > sign after the opening parenthesis.**  This means to write a value to this variable or in the case of events, execute this event.  Be careful when transcribing code, as it is very easy to miss entering the > and later it is very hard to spot the error.  Examples follow:
+4. **Do note the meaning of the > sign after the opening parenthesis.**  This means to write a value to this variable or in the case of events, execute this event.  Be careful when transcribing code, as it is very easy to miss entering the > and later it is very hard to spot the error.  Examples follow:
 
      `(L:my_var) ++ (>L:my_var)`	read my_var, increase value by 1, store in same variable
 
@@ -43,15 +43,15 @@ I have decided to update and rewrite this document in view that three years have
 
      `1000 (>K:AP_ALT_VAR_INC)`		use parameter 1000 to execute autopilot altitude increase
 
-10. **Do use unique names.**  USE OF EVENTS.TXT IS DEPRECATED. The Hubhop events database has a unique GUID for each event, so event name labels are just as a reference and althought it is highly desirable to have unique names, it is not a technical requirement any more. To prevent unintended duplicate names, it is suggested to prefix all your events with the target airplane, for example
+5. **Do use unique names.**  USE OF EVENTS.TXT IS DEPRECATED. The Hubhop events database has a unique GUID for each event, so event name labels are just as a reference and althought it is highly desirable to have unique names, it is not a technical requirement any more. To prevent unintended duplicate names, it is suggested to prefix all your events with the target airplane, for example
 
      `CJ4_AUTOPILOT_MASTER_ON`  or  `TBM930_PULSE_SWITCH_ON`  
 
-11. **Do use names that can be understood by others.**  The computer doesn’t care, but we do.  Using "A32NX_AP_MASTER_ON" is much better than "A32NX_B2355", although both are valid names.  Use shorter names and abbreviations when reasonable, without becoming too cryptic.  Don’t include unnecessary words in your names.  Nobody likes very long event names.  Assume other people will need to understand and use your event.
+6. **Do use names that can be understood by others.**  The computer doesn’t care, but we do.  Using "A32NX_AP_MASTER_ON" is much better than "A32NX_B2355", although both are valid names.  Use shorter names and abbreviations when reasonable, without becoming too cryptic.  Don’t include unnecessary words in your names.  Nobody likes very long event names.  Assume other people will need to understand and use your event.
 
-13. **Do pay close attention to the spaces in the code.**  This is important.  The code parser is very unforgiving.  There is no space after the if and els clauses.  There is no space after the opening and before the closing parenthesis in a variable name.  There MUST be at least one space between two variables or between any other elements in a script.
+7. **Do pay close attention to the spaces in the code.**  This is important.  The code parser is very unforgiving.  There is no space after the if and els clauses.  There is no space after the opening and before the closing parenthesis in a variable name.  There MUST be at least one space between two variables or between any other elements in a script.
 
-14. **New InputEvents tab in Model Behaviors.**  Since MSFS2020 version 1.18.13, a redesign of the Model Behaviors window was made.  Among the new features, there is a tab called **"InputEvents"** that shows all the registered events for a particular airplane, with the code related to each event.  When selecting one event in this page, there is an option to "Add to control panel" which opens a new box to the right with the event details. Variations of the same event are presented in tabs: Init, Value, Inc, Dec and Set.  The code presented in these boxes can be selected with the mouse and copy/pasted to a code editor.  This makes it far easier to extract, edit and test events. Many more functions are available from this tab, but are beyond the scope of this writing.
+8. **New InputEvents tab in Model Behaviors.**  Since MSFS2020 version 1.18.13, a redesign of the Model Behaviors window was made.  Among the new features, there is a tab called **"InputEvents"** that shows all the registered events for a particular airplane, with the code related to each event.  When selecting one event in this page, there is an option to "Add to control panel" which opens a new box to the right with the event details. Variations of the same event are presented in tabs: Init, Value, Inc, Dec and Set.  The code presented in these boxes can be selected with the mouse and copy/pasted to a code editor.  This makes it far easier to extract, edit and test events. Many more functions are available from this tab, but are beyond the scope of this writing.
 
 ### CONCLUSION
 
