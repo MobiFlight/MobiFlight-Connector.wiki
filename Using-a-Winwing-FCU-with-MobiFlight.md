@@ -14,6 +14,4 @@ If the following troubleshooting steps don't help start a [Discord](https://disc
 
 * Got a yellow warning indicator for modules in the bottom left status bar of MobiFlight? Ignore it, that warning only applies to Arduino devices.
 * Simulator not responding to your inputs on the Winwing FCU? Make sure to press `Run` or enable `AutoRun` in the MobiFlight toolbar.
-* Trying to use an existing profile and getting prompted about a missing device? Follow the steps in this animated image and then save the profile:
-
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/93c472a4-6d80-4885-96b3-a476f282b492)
+* Trying to use an existing profile and getting prompted about a missing device? Follow the steps in the animated image on the page you downloaded the profile from, then save your profile.
