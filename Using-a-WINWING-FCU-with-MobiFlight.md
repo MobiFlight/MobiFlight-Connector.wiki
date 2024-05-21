@@ -1,6 +1,6 @@
 # Using a WINWING FCU with MobiFlight
 
-1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html)
+1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  You will need Mobiflight Beta 10.2.2.1 or later versions.
 2. Enable beta versions by going to `Extras` in the menu, selecting `Settings`, and checking the box next to `Yes, I would like to receive beta version upgrades`
 3. Restart MobiFlight to get prompted to install the beta version. Install it.
 
