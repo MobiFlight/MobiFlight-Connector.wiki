@@ -10,12 +10,10 @@ Need a profile for your plane? [Check flightsim.to for profiles that work with m
 
 ## Troubleshooting
 
-Got a yellow warning indicator for modules in the bottom left status bar of MobiFlight? Ignore it, that warning only applies to Arduino devices.
+If the following troubleshooting steps don't help start a [Discord](https://discord.gg/QjCQXSQs5K) support thread in the #mobiflight, #msfs2020, or #xplane channel.
 
-Trying to use an existing profile and getting prompted about a missing device? Follow the steps in this animated image and then save the profile:
+* Got a yellow warning indicator for modules in the bottom left status bar of MobiFlight? Ignore it, that warning only applies to Arduino devices.
+* Simulator not responding to your inputs on the Winwing FCU? Make sure to press `Run` or enable `AutoRun` in the MobiFlight toolbar.
+* Trying to use an existing profile and getting prompted about a missing device? Follow the steps in this animated image and then save the profile:
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/93c472a4-6d80-4885-96b3-a476f282b492)
-
-Simulator not responding to your inputs on the Winwing FCU? Make sure to press `Run` or enable `AutoRun` in the MobiFlight toolbar.
-
-Still having trouble? Start a thread in the #mobiflight, #msfs2020, or #xplane channels in the [MobiFlight Discord](https://discord.gg/QjCQXSQs5K).
