@@ -6,7 +6,23 @@
 
 That's it! MobiFlight will show the Winwing FCU as a device when you create new input or output configs.
 
-Need a profile for your plane? [Check flightsim.to for profiles that work with many popular MSFS2020 planes](https://flightsim.to/discover/winwing%20mobiflight). Want to learn how to make your own profiles? [Watch the MobiFlight getting started video on YouTube](https://www.youtube.com/watch?v=pS8KGfYRNrY), just skip the part about configuring an Arduino device. Your WINWING will automatically show up when making a new input or output config.
+## Using existing profiles
+
+Need a profile for your plane? [Check flightsim.to for profiles that work with many popular MSFS2020 planes](https://flightsim.to/discover/winwing%20mobiflight).
+
+The first time you open one of the profiles in MobiFlight you will need you assign your WINWING FCU to the existing configuration. MobiFlight will show you a dialog like this when the profile is opened:
+
+![A screenshot of a warning from MobiFlight saying a joystick in the config is referenced but not connected.](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/7cbc6a46-10d8-478f-a687-94ab1f844867)
+
+Press OK on the dialog. You will then get a dialog like this:
+
+![A screenshot of the MobiFlight orphaned serials dialog showing a WINWING device in the orphaned list and a WINWING device in the connected module dropdown.](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/36e19444-9e33-4c8f-8987-06194e74b366)
+
+Click on the WINWING device in the upper list, then select your WINWING device from the dropdown next to the Assign button. Then click Assign and save your updated config file.
+
+## Making your own profiles
+
+Want to learn how to make your own profiles? [Watch the MobiFlight getting started video on YouTube](https://www.youtube.com/watch?v=pS8KGfYRNrY), just skip the part about configuring an Arduino device. Your WINWING will automatically show up when making a new input or output config.
 
 ## Troubleshooting
 
@@ -14,4 +30,5 @@ If the following troubleshooting steps don't help start a [Discord](https://disc
 
 * Got a yellow warning indicator for modules in the bottom left status bar of MobiFlight? Ignore it, that warning only applies to Arduino devices.
 * Simulator not responding to your inputs on the WINWING FCU? Make sure to press `Run` or enable `AutoRun` in the MobiFlight toolbar.
+* Simulator still not responding after selecting `Run` or `AutoRun`? Make sure you followed the steps to assign your WINWING device to the profile you downloaded.
 * Trying to use an existing profile and getting prompted about a missing device? Follow the steps in the animated image on the page you downloaded the profile from, then save your profile.
