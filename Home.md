@@ -35,6 +35,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Mobiflight Connector BETA version installation](Mobiflight-Connector-BETA-version-installation)
 
 ### Examples and tutorials
+* [Getting Started 2023 Youtube video by Sebastian](https://www.youtube.com/watch?v=pS8KGfYRNrY&t=94s&ab_channel=MobiFlight)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/
 * [Examples Output LEDs](Examples-Output-LEDs)
 * [Cockpit lights logic for warning lights, power and lights test function](Cockpit-lights-logic-for-warning-lights,-power-and-lights-test-function)
 * [Examples Input Switch](Examples-Input-Switch)
