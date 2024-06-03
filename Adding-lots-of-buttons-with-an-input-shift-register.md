@@ -11,7 +11,7 @@ The chip is available anywhere you buy electronics, including [Amazon](https://w
 
 # Making the connections
 
-Connect the 74HC165 to your Arduino and the buttons as follows:
+Connect the 74HC165 to your Arduino and the buttons as follows. The resistors are required on every input pin, even if you aren't attaching a button to that pin:
 
 <img width="956" alt="Untitled" src="https://user-images.githubusercontent.com/9524118/158711557-d9f76041-65cb-4fae-bbd5-60cbef7a9224.png">
 
