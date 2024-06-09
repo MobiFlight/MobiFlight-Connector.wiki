@@ -1,2 +1,2 @@
 Mobiflight Rocks!!
-Yes it does! Ecellent documentation. Thank you.
+Yes it does! Excellent documentation. Thank you.
