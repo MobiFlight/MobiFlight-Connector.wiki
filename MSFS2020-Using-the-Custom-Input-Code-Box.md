@@ -1,4 +1,4 @@
-# # **This tutorial is now obsolete. To add custom code select the _Microsoft Flight Simulator 2020_ event type and then check the _Show Preset Code_ box to get a text field to enter your custom code.** 
+**This tutorial is now obsolete. To add custom code select the _Microsoft Flight Simulator 2020_ event type and then check the _Show Preset Code_ box to get a text field to enter your custom code.** 
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/605cfefd-33d4-4190-bd38-b6d272d665cc)
 
