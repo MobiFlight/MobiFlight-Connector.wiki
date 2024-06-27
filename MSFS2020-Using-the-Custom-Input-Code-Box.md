@@ -1,3 +1,5 @@
+**This tutorial is now obsolete. To add custom code select the Microsoft Flight Simulator 2020 event type and then check the Show Preset Code box to get a text field to enter your custom code.** 
+
 ### Custom Input Code Box
 
 Beginning with Mobiflight version 8.2.0.7 (Beta), a new Action Type was introduced in the Inputs Config Wizard: **"Custom Input"**. This feature provides a code box where the user is free to define whatever code he wishes to run in the simulator.  This is a very powerful tool that allows us to basically specify any valid RPN code for input execution, in combination with config references and preconditions.  
