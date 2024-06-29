@@ -11,6 +11,7 @@ The following arduino modules are currently supported:
 * [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) or compatible board
 * [Arduino Nano](https://docs.arduino.cc/hardware/nano) or compatible board
 * [Arduino Pro Micro](https://shop.mobiflight.com/product/arduino-pro-micro-micro-usb) or compatible board
+* Raspberry Pi Pico (RP2040 chip) or compatible board
 
 > Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.
 ### Experimental modules
