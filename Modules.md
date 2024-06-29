@@ -6,11 +6,11 @@ There is a wide range of Arduino module types available on the market, but not a
 
 The following arduino modules are currently supported:
 
-* [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) or compatible board
-* [Arduino Mega Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-1) or compatible board
-* [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) or compatible board
-* [Arduino Nano](https://docs.arduino.cc/hardware/nano) or compatible board
-* [Arduino Pro Micro](https://www.sparkfun.com/products/12640) or compatible board
+* [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) (AT2560 chip) or compatible board
+* [Arduino Mega Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-1) (AT2560 chip) or compatible board
+* [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) (AT328P chip) or compatible board
+* [Arduino Nano](https://docs.arduino.cc/hardware/nano) (AT328P chip) or compatible board
+* [Arduino Pro Micro](https://www.sparkfun.com/products/12640) (AT 16U4 chip) or compatible board
 * [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) (RP2040 chip) or compatible board
 
 > Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.
