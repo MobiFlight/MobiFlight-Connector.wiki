@@ -30,7 +30,9 @@ Let's start with the button for "1".  Name this configuration "ATC Btn 1".  In t
 
 KEY 1
 
-`(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }`
+```
+(L:XPNDR_clr) 0 > if{ 1 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_1) }
+```
 
 ![image](https://user-images.githubusercontent.com/86563553/156931490-681b646d-efc5-4c4b-b26d-2f06516ef46f.png)
 
@@ -44,31 +46,45 @@ Following is the list of code to be entered in the Custom Input box for each sub
 
 KEY 2 
 
-`(L:XPNDR_clr) 0 > if{ 2 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_2) }`
+```
+(L:XPNDR_clr) 0 > if{ 2 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_2) }
+```
 
 KEY 3 
 
-`(L:XPNDR_clr) 0 > if{ 3 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_3) }`
+```
+(L:XPNDR_clr) 0 > if{ 3 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_3) }
+```
 
 KEY 4 
 
-`(L:XPNDR_clr) 0 > if{ 4 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_4) }`
+```
+(L:XPNDR_clr) 0 > if{ 4 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_4) }
+```
 
 KEY 5 
 
-`(L:XPNDR_clr) 0 > if{ 5 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_5) }`
+```
+(L:XPNDR_clr) 0 > if{ 5 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_5) }
+```
 
 KEY 6 
 
-`(L:XPNDR_clr) 0 > if{ 6 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_6) }`
+```
+(L:XPNDR_clr) 0 > if{ 6 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_6) }
+```
 
 KEY 7 
 
-`(L:XPNDR_clr) 0 > if{ 7 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_7) }`
+```
+(L:XPNDR_clr) 0 > if{ 7 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_7) }
+```
 
 KEY 0 
 
-`(L:XPNDR_clr) 0 > if{ 0 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_0) }`
+```
+(L:XPNDR_clr) 0 > if{ 0 (>L:XPNDR_key) 1 (>L:XPNDR_act,bool) (>H:A320_Neo_ATC_BTN_0) }
+```
 
 ### The CLR Key
 
@@ -80,7 +96,8 @@ KEY CLR
 
 ```
 (L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)
-l1 0 == if{ (A:TRANSPONDER CODE:1,number) } els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } 
+l1 0 == if{ (A:TRANSPONDER CODE:1,number) } 
+  els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } }
 els{ 0 (>L:XPNDR_temp) 0 (>L:XPNDR_pos) } 
 (>H:A320_Neo_ATC_BTN_CLR) 
 (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)
@@ -105,7 +122,16 @@ Most of the action takes place in several output configurations as detailed belo
 OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER
 
 ```
-(L:XPNDR_act,bool) if{ 0 (>L:XPNDR_act) (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } (L:XPNDR_temp)
+(L:XPNDR_act,bool) if{ 
+  0 (>L:XPNDR_act) (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) 
+  (L:XPNDR_clr) 2 == if{ 
+    1 (>L:XPNDR_clr) } 
+    (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) 
+    (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) 
+    l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 
+      0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 
+      0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } 
+(L:XPNDR_temp)
 ```
 
 ![image](https://user-images.githubusercontent.com/86563553/156931727-9271e748-9666-400b-83e0-01b851e7c844.png)
