@@ -124,13 +124,12 @@ OUTPUT CONFIG 1 - NUM KEY PRESS HANDLER
 ```
 (L:XPNDR_act,bool) if{ 
   0 (>L:XPNDR_act) (E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout) 
-  (L:XPNDR_clr) 2 == if{ 
-    1 (>L:XPNDR_clr) } 
-    (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) 
-    (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) 
-    l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 
-      0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 
-      0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } 
+  (L:XPNDR_clr) 2 == if{ 1 (>L:XPNDR_clr) } 
+  (L:XPNDR_key) (L:XPNDR_temp,number) 10 * + (>L:XPNDR_temp,number) 
+  (L:XPNDR_pos) ++ 4 min s0 (>L:XPNDR_pos) 
+  l0 4 == if{ (L:XPNDR_temp,bco16) (>K:XPNDR_SET) 
+    0 (>L:XPNDR_timeout) 0 (>L:XPNDR_temp,number) 
+    0 (>L:XPNDR_pos) 0 (>L:XPNDR_clr) } } 
 (L:XPNDR_temp)
 ```
 
