@@ -78,11 +78,13 @@ Create the button configuration in the same way we did for the number buttons.  
 
 KEY CLR
 
-`(L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)`
-`l1 0 == if{ (A:TRANSPONDER CODE:1,number) } els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } `
-`els{ 0 (>L:XPNDR_temp) 0 (>L:XPNDR_pos) } `
-`(>H:A320_Neo_ATC_BTN_CLR) `
-`(E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)`
+```
+(L:XPNDR_clr) s1 2 < if{ (L:XPNDR_pos) -- s0 0 < if{ 3 } els{ l0 } (>L:XPNDR_pos)
+l1 0 == if{ (A:TRANSPONDER CODE:1,number) } els{ (L:XPNDR_temp) } 10 div (>L:XPNDR_temp) 2 (>L:XPNDR_clr) } 
+els{ 0 (>L:XPNDR_temp) 0 (>L:XPNDR_pos) } 
+(>H:A320_Neo_ATC_BTN_CLR) 
+(E:SIMULATION TIME,second) 7 + (>L:XPNDR_timeout)
+```
 
 ![image](https://user-images.githubusercontent.com/86563553/156931643-6cab4a19-2a8d-4039-aa57-a50b750c0be0.png)
 
