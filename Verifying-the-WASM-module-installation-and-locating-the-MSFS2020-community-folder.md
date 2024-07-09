@@ -37,9 +37,10 @@ This will open the community folder in File Explorer. If you were asked in Disco
 
 If necessary, you can manually install the WASM module by copying it from the MobiFlight install location to the community folder:
 
-1. Open the MobiFlight install folder in Windows Explorer. It is typically located at `%localappdata%\MobiFlight\MobiFlight Connector\MSFS2020-module`.
-2. Copy the `mobiflight-event-module` folder
-3. Paste it into your community folder (the folder opened in the previous section)
+1. Close Microsoft Flight Simulator 2020.
+2. Open the MobiFlight install folder in Windows Explorer. It is typically located at `%localappdata%\MobiFlight\MobiFlight Connector\MSFS2020-module`.
+3. Copy the `mobiflight-event-module` folder
+4. Paste it into your community folder (the folder opened in the previous section)
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/dc8478f4-f427-4256-b840-8e5d30fb34e7)
 
