@@ -33,6 +33,16 @@ If you do not see the `mobiflight_event_module` package then the WASM module isn
 
 This will open the community folder in File Explorer. If you were asked in Discord to provide the path to the community folder copy the path from File Explorer and paste it into the Discord thread.
 
+## Manually installing the WASM module
+
+If necessary, you can manually install the WASM module by copying it from the MobiFlight install location to the community folder:
+
+1. Open the MobiFlight install folder in Windows Explorer. It is typically located at `%localappdata%\MobiFlight\MobiFlight Connector\MSFS2020-module`.
+2. Copy the `mobiflight-event-module` folder
+3. Paste it into your community folder (the folder opened in the previous section)
+
+![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/dc8478f4-f427-4256-b840-8e5d30fb34e7)
+
 ## Disabling developer mode
 
 After doing either of the above steps you can disable developer mode by following steps 1-4 from the first section, but setting _Developer Mode_ to _Off_ in step 4.
