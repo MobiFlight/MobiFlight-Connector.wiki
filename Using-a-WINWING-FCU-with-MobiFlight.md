@@ -32,3 +32,4 @@ If the following troubleshooting steps don't help start a [Discord](https://disc
 * Simulator not responding to your inputs on the WINWING FCU? Make sure to press `Run` or enable `AutoRun` in the MobiFlight toolbar.
 * Simulator still not responding after selecting `Run` or `AutoRun`? Make sure you [followed the steps to assign your WINWING device to the profile you downloaded](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-a-WINWING-FCU-with-MobiFlight#using-existing-profiles).
 * Trying to use an existing profile and getting prompted about a missing device? Follow the steps in the animated image on the page you downloaded the profile from, then save your profile.
+* Not seeing the WINWING FCU in the dropdown of the orphaned joysticks dialog? This means MobiFlight can't see your WINWING FCU. Make sure it has the latest firmware installed and that you don't have SIMAPP PRO isn't running. Also try rebooting your computer.
