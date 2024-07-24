@@ -18,7 +18,7 @@ Press OK on the dialog. You will then get a dialog like this:
 
 ![A screenshot of the MobiFlight orphaned serials dialog showing a WINWING device in the orphaned list and a WINWING device in the connected module dropdown.](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/36e19444-9e33-4c8f-8987-06194e74b366)
 
-Click on the WINWING device in the upper list, then select your WINWING device from the dropdown next to the Assign button. Then click Assign and save your updated config file.
+Click on the WINWING device in the upper list, then select your WINWING device from the dropdown next to the Assign button. Then click Assign and **save your updated config file**.
 
 ## Making your own profiles
 
