@@ -1,0 +1,31 @@
+Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing.
+
+Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
+
+### Current available profiles. Last update 31.07.2024.
+
+#### MSFS
+* Fenix A320
+* FlyByWire A320
+* Headwind A330
+* Horizon A32x mods
+* iniBuilds A320
+* iniBuilds A310
+* iniBuilds A300
+* PMDG 777
+* PMDG 737
+* Asobo Working Title 787
+* TFDI MD11
+* Generic G1000
+* Aerosoft CRJ
+* ATR42 & ATR72
+
+#### X-Plane
+* Toliss A319, A320, A321, A340
+* LR and X-Works A3xx
+* FlightFactor B767 and B757
+* FlightFactor B777v2
+* FlightFactor A350
+* Hot Start Challenger 650
+* Rotate MD-11F
+* Zibo 738 
