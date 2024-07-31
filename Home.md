@@ -118,3 +118,4 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[MSFS2020 SimConnect]]
 * [[How board detection and firmware flashing works]]
 * [[Licenses]]
+* [[Winwing current MobiFlight profiles overview]]
