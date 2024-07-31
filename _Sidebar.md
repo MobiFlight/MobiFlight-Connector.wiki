@@ -77,6 +77,7 @@
 * [[MSFS2020 SimConnect]]
 * [[How board detection and firmware flashing works]]
 * [[Licenses]]
+* [[Winwing current MobiFlight profiles overview]]
 
 ### Firmware
 * [[Memory Consumption]]
