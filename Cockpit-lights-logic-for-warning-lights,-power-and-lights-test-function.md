@@ -1,6 +1,6 @@
 An aircraft warning light reacts to two things (or well, three): electrical power, the actual thing it is a warning for, like "Engine 1 is on fire", and in many cases a *lights test* button that is useful during the preflight checks to see that all warning lights are working.
 
-For obvious reasons the warning light test button cannot set the engine on fire for real, so that the fire warning light can be checked, so there is a separate, parallel logic using a different simulator variable just for the test case.
+For obvious reasons the warning light test button cannot set the engine on fire for real, so that the fire warning light can be checked, so there is often a separate, parallel logic using a different simulator variable just for the test case.
 
 ## Additional checks
 
