@@ -8,7 +8,7 @@ We need to do the same logic in MobiFlight: Use variables or the light test butt
 
 The "lights test" might be a simvar in your particular aircraft (like a L-var), or if you are not sure, or want to do it from scratch for generic use, you can use a *MobiFlight variable* instead, so it is just internal to our own use and does not get shared with the simulator.
 
-![image](https://user-images.githubusercontent.com/2587818/198747789-69ed2b81-ba59-46b5-bed7-97da1f07b67a.png)
+![image](https://github.com/user-attachments/assets/32cf5cb1-41d7-4576-99e2-627f67ea9597)
 
 ## Config References
 
