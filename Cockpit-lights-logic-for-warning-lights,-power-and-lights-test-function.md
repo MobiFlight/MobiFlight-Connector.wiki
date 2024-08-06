@@ -24,8 +24,8 @@ Use these two things as additional *config references* for your warning light, y
 
 **Now, the image above has a lot to unpack**, but pay attention to two things:
 
- * Transform field with the cryptic code we will explain next, and
- * the Config references and their symbols A and B.
+ * the Config references and their symbols A and B, and
+ * _Transform Modifier_ with the cryptic code we will explain next
 
 The config references are on the bottom: _panel is powered_ and _light test_. Those are given two symbols, they are by default special characters like ! and # but they can be changed, and I find A and B to be more clear in the example. Just remember the symbols cannot be characters that are used in other function names etc in the Transform, like if you use Round() you should not use "R" as a reference name. 
 
