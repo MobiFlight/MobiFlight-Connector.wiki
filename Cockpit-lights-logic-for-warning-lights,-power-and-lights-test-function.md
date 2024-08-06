@@ -14,7 +14,7 @@ The "lights test" might be a simvar in your particular aircraft (like a L-var), 
 
 While the actual config refers to a simvar like our "ENGINE IS ON FIRE!!", _config references_ lets you bring in additional things you can compare and check your simvar against.
 
-#### "Dumb" outputs are actually smart
+#### Output configuration without a LED becomes handy
 
 While outputs usually are tied to actual leds or displays, it's often also useful to just configure some simulator variables as "outputs" but just leave the LED / display hardware unconfigured. They will still work for our purposes. You can see their state in the "Flight Sim value" column, and they should be either 0 or 1 depending on the state of panel power, and whether the "lights test" button is pressed. And by using those configs from other configs, you can create more complicated schemes for things like electricity and so on.
 
