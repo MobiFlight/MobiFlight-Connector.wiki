@@ -16,7 +16,7 @@ Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, y
 
 2. Overhead Electrical panel Meter Display bottom line: Offset 0x64C9 char(13)
 
-3. MCP VS Display: Offset 0x65D0 int(2)
+3. MCP VS Display: Offset 0x65D0 int(2). Update. Not needed as of June 2024. LVAR WAS FIXED. 
 
 4. Pressurzation system FLT ALT display: Offset 0x656C char(6)
 
