@@ -1,6 +1,25 @@
 # Using VKB controllers with MobiFlight
 
-Since there is no official beta yet, you need to download and install [an unofficial build](https://github.com/cbrauers/MobiFlight-Connector/releases/tag/10.3.0-VKB-2) for now. Once an official beta or release build is available, you can use the standard update channels to access VKB device support.
+VKB controller support is currently in beta. To get the current beta version, follow these steps:
+
+1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  You will need Mobiflight Beta 10.3.0.1 or later versions.
+2. Enable beta versions by going to `Extras` in the menu, selecting `Settings`, and checking the box next to `Yes, I would like to receive beta version upgrades`
+3. Restart MobiFlight to get prompted to install the beta version. Install it.
+
+## TL;DR Quick Start
+
+If you have a standard VKB combo (e.g. any STECS version sold on the store, any GNX combo sold on the store, any single GNX module upgraded with HID controller), your LEDs are ready to go as soon as you are on the correct version of MobiFlight.
+
+To enable responsive encoders, make sure you are running firmware 2.18.5 or later on your VKB controller. You can get the firmware images and update tools at https://www.vkbcontrollers.com/pages/downloads
+
+Once your firmware is up to date, you can activate encoder support in VKBDevCfg by checking the "Virtual BUS over USB" box on the Global/External page and using the Set action to write the change to your device:
+![Visual enstructions for enabling encoders](https://github.com/user-attachments/assets/606f904c-ef38-41a2-bde3-573b474dbfbf)
+
+On the next start of MobiFlight Connector, responsive encoders should be available.
+
+## Sample config
+
+If you have a FSM.GA module with a GNX-HID controller installed, a great way to get started is with [this config file](https://flightsim.to/file/79589/vkb-fsm-ga-mobiflight-profile) by UntoldForce that turns the FSM.GA into a fully functional autopilot panel in Microsoft Flight Simulator (2020). Please make sure no in-game bindings are active and assign the orphaned FSM.GA to your own FSM.GA in MobiFlight Connector. No other VKB device benefits as much from responsive encoder support.
 
 ## Fundamentals
 
