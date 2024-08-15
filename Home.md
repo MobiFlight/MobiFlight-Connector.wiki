@@ -71,7 +71,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 ### Other topics
 * [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
-* [USB power delivery considerations](USB-power-supply-considerations)
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Controlling the brightness of LEDs and 7-segment modules]]
 * [[Using an adjustable 12 position switch as a GA starter]]
@@ -110,6 +109,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [MSFS2020 Get your free Mobiflight themed CJ4 livery here](https://github.com/MobiFlight/MobiFlight-Connector/files/8633515/cj4-livery-mobiflight.zip)
 
 ### Technical info
+* [USB power delivery considerations](USB-power-supply-considerations)
 * [[Generics about Multiplexers in MobiFlight]]
 * [[A very quick guide to ordering PCBs online on JLCPCB]]
 
