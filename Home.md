@@ -28,6 +28,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Disabling specific COM ports](disabling-specific-com-ports)
 * [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
 * [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
+* [Modules Reset to factory default](Modules-Reset-to-factory-default)
 
 ### Tips & tricks
 * [Providing-logs-from-MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Providing-logs-from-MobiFlight)
@@ -70,7 +71,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
 * [USB power delivery considerations](USB-power-supply-considerations)
-* [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Controlling the brightness of LEDs and 7-segment modules]]
 * [[Using an adjustable 12 position switch as a GA starter]]
