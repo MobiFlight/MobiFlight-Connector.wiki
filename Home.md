@@ -46,15 +46,11 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Example Landing Gear Lights with SimConnect Events](Example-Landing-Gear-Lights-with-SimConnect-Events)
 * [Example Encoder with SimConnect Events](Example-Encoder-with-SimConnect-Events)
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [Cockpit lights logic for warning lights, power and lights test function](Cockpit-lights-logic-for-warning-lights,-power-and-lights-test-function)
 
 ### 7-Segment Displays
 * [Example 7 segment display](Example-7-segment-display)
 * [Tutorial Setting up 7-segment LED modules with SimConnect Events](Tutorial-Setting-up-7-segment-LED-modules-with-SimConnect-Events)
-
-
-* [Cockpit lights logic for warning lights, power and lights test function](Cockpit-lights-logic-for-warning-lights,-power-and-lights-test-function)
-
-
 
 ### Stepper and Servo motors
 * [Tutorial Easy Driver and x.27 or x.40 Stepper Motor](Tutorial-Easy-Driver-and-x.27-or-x.40-Stepper-Motor)
