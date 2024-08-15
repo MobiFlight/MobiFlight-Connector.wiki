@@ -33,7 +33,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 ### Tips & tricks
 * [Providing-logs-from-MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Providing-logs-from-MobiFlight)
 * [Supported Module is not recognized correctly](Module-Not-Recognized)
-* [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
 * [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
 
