@@ -36,16 +36,17 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
 * [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
 
-### Examples and tutorials
-## Basic stuff
+## Examples and tutorials
+### Basic stuff
 * [Getting Started 2023 Youtube video (Sebastian)](https://www.youtube.com/watch?v=pS8KGfYRNrY&t=94s&ab_channel=MobiFlight)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [Examples Output LEDs](Examples-Output-LEDs)
 * [Examples Input Switch](Examples-Input-Switch)
+* [[Using three-position switches]]
 * [Example Landing Gear Lights with SimConnect Events](Example-Landing-Gear-Lights-with-SimConnect-Events)
 * [Example Encoder with SimConnect Events](Example-Encoder-with-SimConnect-Events)
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 
-## 7-Segment Displays
+### 7-Segment Displays
 * [Example 7 segment display](Example-7-segment-display)
 * [Tutorial Setting up 7-segment LED modules with SimConnect Events](Tutorial-Setting-up-7-segment-LED-modules-with-SimConnect-Events)
 
@@ -53,7 +54,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 * [Controlling LEDs with an output shift register](Controlling-LEDs-with-an-output-shift-register)
 
-## Stepper and Servo motors
+### Stepper and Servo motors
 * [Tutorial Easy Driver and x.27 or x.40 Stepper Motor](Tutorial-Easy-Driver-and-x.27-or-x.40-Stepper-Motor)
 * [How to Directly Drive x.27 or x.40 Stepper Motors](How-to-Directly-Drive-x.27-or-x.40-Stepper-Motors)
 * [Using the TB6600 stepper motor driver in MobiFlight](Using-the-TB6600-stepper-motor-driver-in-MobiFlight)
@@ -70,12 +71,12 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Using an LCD display with Mobiflight (Helimech)](https://www.youtube.com/watch?v=DuJetX3nACA&ab_channel=HeliMech)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
 * [Using Third Party Arduino Based Hardware with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Using-third-party-Arduino-based-hardware-with-MobiFlight)
 
-## Multiplexers and Shift Registers
+### Multiplexers and Shift Registers
 * [Beginner's guide to input multiplexers](Beginner's-guide-to-input-multiplexers)
 * [Key Matrix with standard MobiFlight and Multiplexers](Key-Matrix-with-standard-MobiFlight-and-Multiplexers)
 * [Controlling LEDs with an output shift register](Controlling-LEDs-with-an-output-shift-register)
 
-
+### Other topics
 * [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
 * [USB power delivery considerations](USB-power-supply-considerations)
@@ -84,7 +85,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Controlling the brightness of LEDs and 7-segment modules]]
 * [[Using an adjustable 12 position switch as a GA starter]]
 * [[Brightness of LCD displays with I2C]]
-* [[Using three-position switches]]
+
 * [[Transponder with one rotary]]
 
 ### MSFS2020
