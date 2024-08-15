@@ -11,6 +11,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 
 ### Installation
 * [MobiFlight Connector installation](MobiFlight-Connector-Installation) &nbsp; <a href="https://www.youtube.com/watch?v=QClMNh4FV58"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
+* [Mobiflight Connector BETA version installation](Mobiflight-Connector-BETA-version-installation)
 * [Overview of supported boards](Modules)
 * [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware)
 * [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
@@ -25,6 +26,8 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Sim Variables (for Output)](Sim-Variables-(for-Output))
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
+* [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
+* [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 
 ### Tips & tricks
 * [Providing-logs-from-MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Providing-logs-from-MobiFlight)
@@ -32,7 +35,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Modules Reset to factory default](Modules-Reset-to-factory-default)
 * [Command Line Parameters to control MobiFlight start](Command-Line-Parameters)
 * [Connecting Mobiflight to MSFS2020 from a remote PC](Connecting-Mobiflight-to-MSFS2020-from-a-remote-PC)
-* [Mobiflight Connector BETA version installation](Mobiflight-Connector-BETA-version-installation)
 
 ### Examples and tutorials
 * [Getting Started 2023 Youtube video (Sebastian)](https://www.youtube.com/watch?v=pS8KGfYRNrY&t=94s&ab_channel=MobiFlight)&nbsp; <a href="https://www.youtube.com/watch?v=DuJetX3nACA"><img width="50px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/Logo_of_YouTube_%282013-2015%29.svg/2560px-Logo_of_YouTube_%282013-2015%29.svg.png" /></a>
@@ -62,9 +64,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
 * [Raspberry Pi Pico (RP2040) Level Shifting (3.3V->5V) to interface with other ICs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Raspberry-Pi-Pico-(RP2040)-Level-Shifting-(3.3V-%E2%80%90--5V)-to-interface-with-other-ICs)
 * [USB power delivery considerations](USB-power-supply-considerations)
-* [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
 * [Modules Reset to factory default](Modules-Reset-to-factory-default)
-* [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 * [[Using the selector knob on a Honeycomb Bravo]]
 * [[Controlling the brightness of LEDs and 7-segment modules]]
 * [[Using an adjustable 12 position switch as a GA starter]]
