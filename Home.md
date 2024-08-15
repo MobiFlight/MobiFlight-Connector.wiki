@@ -65,6 +65,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 ### Multiplexers and Shift Registers
 * [Beginner's guide to input multiplexers](Beginner's-guide-to-input-multiplexers)
 * [Key Matrix with standard MobiFlight and Multiplexers](Key-Matrix-with-standard-MobiFlight-and-Multiplexers)
+* [Adding lots of buttons with an input shift register](Adding-lots-of-buttons-with-an-input-shift-register)
 * [Controlling LEDs with an output shift register](Controlling-LEDs-with-an-output-shift-register)
 
 ### Other topics
