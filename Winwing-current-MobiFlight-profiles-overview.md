@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 31.07.2024.
+### Current available profiles. Last update 29.08.2024.
 
 #### MSFS
 * Fenix A320
