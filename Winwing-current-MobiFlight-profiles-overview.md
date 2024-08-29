@@ -19,6 +19,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Generic G1000
 * Aerosoft CRJ
 * ATR42 & ATR72
+* FlightFX Cirrus Vision Jet G2
 
 #### X-Plane
 * Toliss A319, A320, A321, A340
