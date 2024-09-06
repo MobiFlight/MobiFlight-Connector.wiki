@@ -5,7 +5,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 ### Current available profiles. Last update 06.09.2024.
 
 #### MSFS
-* Fenix A320
+* Fenix A319/A320/A321
 * FlyByWire A320
 * Headwind A330
 * Horizon A32x mods
