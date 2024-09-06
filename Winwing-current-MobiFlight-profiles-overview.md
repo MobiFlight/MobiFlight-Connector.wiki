@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 29.08.2024.
+### Current available profiles. Last update 06.09.2024.
 
 #### MSFS
 * Fenix A320
@@ -20,6 +20,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Aerosoft CRJ
 * ATR42 & ATR72
 * FlightFX Cirrus Vision Jet G2
+* FSS E-Jet Series on [FSS Website](https://docs.flightsim-studio.com/v/e-jet-series/supplements/hardware-integration)
 
 #### X-Plane
 * Toliss A319, A320, A321, A340
