@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 06.09.2024.
+### Current available profiles. Last update 12.09.2024.
 
 #### MSFS
 * Fenix A319/A320/A321
@@ -20,6 +20,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Aerosoft CRJ
 * ATR42 & ATR72
 * FlightFX Cirrus Vision Jet G2
+* MG HJET HA420 (Honda Jet)
 * FSS E-Jet Series on [FSS Website](https://docs.flightsim-studio.com/v/e-jet-series/supplements/hardware-integration)
 
 #### X-Plane
@@ -31,3 +32,6 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Hot Start Challenger 650
 * Rotate MD-11F
 * Zibo 738 
+
+#### P3D
+* FSLabs A32x on [Github](https://github.com/mjburn0428/WinWing-FCU-Profiles)
