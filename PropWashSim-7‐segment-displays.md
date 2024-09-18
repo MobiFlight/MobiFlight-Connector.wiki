@@ -1,7 +1,7 @@
-These are similar to the other 7segment modules with two differences:
+These are similar to the widely available 7segment modules. but with two differences:
 
 - There is no reverse voltage protection diode, so there is no voltage drop, if you chain the power as well, but of course if you accidentally connect the power wires backwards, you will likely destroy the MAX7219 chip.
-- The module contains two MAX7219 chips, so it has two chained displays, enabling you to have more than 8 digits (the 10 and 12 digit boards to build a radio panel with just one module.
+- The larger modules contain two MAX7219 chips, so there are two chained displays in one, enabling you to have more than 8 digits (the 10 and 12 digit boards to build a radio panel with just one module.
 
 ![image](https://github.com/user-attachments/assets/70a847f8-558d-439a-a100-72327729644f)
 
