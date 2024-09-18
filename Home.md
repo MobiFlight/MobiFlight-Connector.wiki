@@ -61,6 +61,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Example Servo motor](Example-Servo-motor)
 * [Configuring PMDG 737 Parking Brake Lever Auto-Release with a Servo in Mobiflight](Configuring-PMDG-737-Parking-Brake-Lever-Auto-Release-with-a-Servo-in-Mobiflight)
 * [Wiring and configuring a Stepper Motor for PMDG 737 Auto-Throttle](Wiring-and-configuring-a-Stepper-Motor-for-PMDG-737-Auto-Throttle)
+* [Using a servo motor for an elevator trim indicator]
 
 ### Multiplexers and Shift Registers
 * [Beginner's guide to input multiplexers](Beginner's-guide-to-input-multiplexers)
