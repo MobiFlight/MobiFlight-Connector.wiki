@@ -13,6 +13,9 @@ Servos demand a relatively high current, so an external power supply may be need
 
 ### Mobiflight configuration
 
+![image](https://github.com/user-attachments/assets/939093a7-7cbd-4bc0-9ee8-9b7034a9b8d7)
+
+
 We create an output config in Mobiflight, to display the value of the generic variable
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
