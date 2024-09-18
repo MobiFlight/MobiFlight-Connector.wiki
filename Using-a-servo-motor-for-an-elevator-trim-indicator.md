@@ -17,6 +17,8 @@ We create an output config in Mobiflight, to display the value of the generic va
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
 
+Please note that this variable takes values in the range from -1.0 to +1.0.
+
 ![image](https://github.com/user-attachments/assets/523b2e09-a7a8-478d-8fe1-aaf45bfe1539)
 
 ![image](https://github.com/user-attachments/assets/9103642c-fd14-4d2c-b989-84094069910e)
