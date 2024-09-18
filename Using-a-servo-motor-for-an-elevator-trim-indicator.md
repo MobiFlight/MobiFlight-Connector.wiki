@@ -21,7 +21,8 @@ Create the device configuration for the servo motor in Mobiflight Modules.  Spec
 
 ### Mobiflight output configuration
 
-Sim variable tab
+**Sim variable tab**
+
 Create an output config in Mobiflight, to display the value of the generic variable using the servo we connected.
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
@@ -29,6 +30,8 @@ Create an output config in Mobiflight, to display the value of the generic varia
 Please note that this variable takes values in the range from -1.0 to +1.0.
 
 ![image](https://github.com/user-attachments/assets/523b2e09-a7a8-478d-8fe1-aaf45bfe1539)
+
+**Modify tab**
 
 Because the simulator variable range is -1.0 to +1.0, it is necessary to change this value to a positive integer scale for use in the servo movements.  The servo only takes positive integer values.  
 
