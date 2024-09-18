@@ -21,9 +21,13 @@ Create the device configuration for the servo motor in Mobiflight Modules.  Spec
 
 ### Mobiflight output configuration
 
+Create an output config in Mobiflight, to display the value of the generic variable using the servo we connected.
+
 **Sim variable tab**
 
-Create an output config in Mobiflight, to display the value of the generic variable using the servo we connected.
+The sim variable can be selected from the Mobiflight presets dropdown menus.  For custom variables not available from the menus, you can directly enter the code into the code box (tick on the "Show preset code" opens this box).
+
+For the generic elevator trim position, use this variable.
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
 
@@ -33,9 +37,9 @@ Please note that this variable takes values in the range from -1.0 to +1.0.
 
 **Modify tab**
 
-Because the simulator variable range is -1.0 to +1.0, it is necessary to change this value to a positive integer scale for use in the servo movements.  The servo only takes positive integer values.  
+Because the simulator variable range is -1.0 to +1.0, it is necessary to change this value to a positive integer scale for use in the servo movements.  The servo only takes non-negative integer values.  
 
-In this case, we have chosen to use an interpolation modifier that takes as input the -1 and +1 in the left column, as received from the simulator.  Here we define the output to be 255 and 0 in the right column.  Please note that by specifying 255 first and 0 second, we are setting the movement to be inverted.  If this inversion is not required, then specify 0 first and 255 second.
+In this case, we have chosen to use an interpolation modifier that takes as input the -1.0 and +1.0 in the left column, as received from the simulator.  Here we define the output to be 255 and 0 in the right column.  Please note that by specifying 255 first and 0 second, we are setting the movement to be inverted.  If this inversion is not required, then specify 0 first and 255 second.
 
 ![image](https://github.com/user-attachments/assets/9103642c-fd14-4d2c-b989-84094069910e)
 
@@ -43,9 +47,9 @@ In this case, we have chosen to use an interpolation modifier that takes as inpu
 
 The display tab is where the parameters for the servo motor movement are specified.
 
-As mentioned before, the servo requires an non-negative ascending scale. This means that both Min and Max values need to be 0 or greater, and Max must always be greater than Min.  As we have chosen to use a servo scale of 0 to 255, as given by the output of the interpolation table defined in the previous section, we specify the same scale in the Min value and Max value boxes.
+As mentioned before, the servo requires a non-negative ascending scale. This means that both Min and Max values need to be 0 or greater, and Max must always be greater than Min.  As we have chosen to use a servo scale of 0 to 255, as given by the output of the interpolation table defined in the previous section, we specify the same scale in the Min value and Max value boxes.
 
-The Max rotation parameter is the percentage of the maximum movement that the servo motor can achieve, which typically is about 180 degrees.  In this example we are setting a max rotation of 50% which will correspond to about 90 degrees rotation.  In other words, the 0 percent position of the servo scale is matched to the Min value of the sim scale and the Max rotation percent position is matched to the Max value of the sim scale.
+The Max rotation parameter is the percentage of the maximum movement that the servo motor can achieve, which typically is about 180 degrees.  In this example, we are setting a max rotation of 50% which will correspond to about 90 degrees rotation.  In other words, the 0 percent position of the servo scale is matched to the Min value of the sim scale and the Max rotation percent position is matched to the Max value of the sim scale.
 
 ![image](https://github.com/user-attachments/assets/0c66df52-c508-4b38-a3c6-6740a9fe417a)
 
