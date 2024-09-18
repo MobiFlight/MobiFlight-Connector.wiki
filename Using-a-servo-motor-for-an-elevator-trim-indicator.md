@@ -12,8 +12,6 @@ Even small servo motors like the 9 gram type typically use 500 mA to 750 mA. Thi
 
 ### Mobiflight device configuration
 
-**Mobiflight device configuration**
-
 Create the device configuration for the servo motor in Mobiflight Modules.  Specify the data pin where the servo motor was connected.  In this example, it is pin 9.
 
 ![image](https://github.com/user-attachments/assets/681581e2-b5fc-4ed0-ba36-07a43505292f)
