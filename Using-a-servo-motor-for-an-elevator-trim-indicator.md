@@ -8,7 +8,7 @@ A 9g servo can be used for this example.  In addition to the 5v and GND wires, o
 
 Even small servo motors like the 9 gram type typically use 500 mA to 750 mA. This is a relatively high current for an Arduino, so use of an external power supply is recommended.
 
-![servo-motor-with-arduino-uno-wiring-diagram-schematic-circuit-tutorial-featured-image](https://github.com/user-attachments/assets/12cabc33-f0a8-4a8b-8684-5c98e67ac072)
+![image](https://github.com/user-attachments/assets/f7957181-0820-4f73-b8ba-d35d68d04bb3)
 
 ### Mobiflight device configuration
 
