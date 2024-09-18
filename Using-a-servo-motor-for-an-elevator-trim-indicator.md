@@ -19,15 +19,19 @@ Create the device configuration for the servo motor in Mobiflight Modules.  Spec
 
 ![image](https://github.com/user-attachments/assets/681581e2-b5fc-4ed0-ba36-07a43505292f)
 
+**Mobiflight output configuration**
 
-
-We create an output config in Mobiflight, to display the value of the generic variable
+Create an output config in Mobiflight, to display the value of the generic variable using the servo we connected.
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
 
 Please note that this variable takes values in the range from -1.0 to +1.0.
 
 ![image](https://github.com/user-attachments/assets/523b2e09-a7a8-478d-8fe1-aaf45bfe1539)
+
+Because the simulator variable range is -1.0 to +1.0, it is necessary to change this value to a positive integer scale for use in the servo movements.  The servo only takes positive integer values.  
+
+In this case, we have chosen to use an interpolation modifier that takes as input the -1 and +1 in the left column, as received from the simulator.  Here we define the output to be 255 and 0 in the right column.  Please note that by specifying 255 first and 0 second, we are setting the movement to be inverted.  If this inversion is not required, then specify 0 first and 255 second.
 
 ![image](https://github.com/user-attachments/assets/9103642c-fd14-4d2c-b989-84094069910e)
 
