@@ -4,4 +4,12 @@ This tutorial will cover how to configure Mobiflight with a servo motor to contr
 
 ### Wiring connections
 
+### Mobiflight configuration
+
+We create an output config in Mobiflight, to display the value of the generic variable
+
+`(A:ELEVATOR TRIM PCT, percent over 100)`
+
+
+
 
