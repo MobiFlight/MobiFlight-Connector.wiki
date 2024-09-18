@@ -6,7 +6,7 @@ This tutorial will cover how to configure Mobiflight with a servo motor to contr
 
 A 9g servo can be used for this example.  In addition to the 5v and GND wires, only one Arduino digital pin is needed to connect the servo.  In this tutorial we show pin 9 being used, but it can be any available pin.
 
-Even small servo motors like the 9 gram type typically use 500 mA to 750 mA. This is a relatively high current for an Arduino, so use of an external power supply is recommended.
+Even small servo motors like the 9 gram type typically use 500 mA to 750 mA. This is a relatively high current for an Arduino, so use of an external power supply is recommended.  Note the external power supply GND wire is also connected with the Arduino GND.
 
 ![image](https://github.com/user-attachments/assets/f7957181-0820-4f73-b8ba-d35d68d04bb3)
 
