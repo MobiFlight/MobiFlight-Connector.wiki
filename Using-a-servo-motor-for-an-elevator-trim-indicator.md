@@ -4,7 +4,7 @@ This tutorial will cover how to configure Mobiflight with a servo motor to contr
 
 ### Wiring connections
 
-![servo-motor-with-arduino-uno-wiring-diagram-schematic-circuit-tutorial-featured-image](https://github.com/user-attachments/assets/d6ca8db2-65cd-4a9f-9813-f368b7efb4c6)
+![servo-motor-with-arduino-uno-wiring-diagram-schematic-circuit-tutorial-featured-image](https://github.com/user-attachments/assets/12cabc33-f0a8-4a8b-8684-5c98e67ac072)
 
 
 ### Mobiflight configuration
