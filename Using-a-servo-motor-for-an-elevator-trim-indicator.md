@@ -13,7 +13,12 @@ Servos demand a relatively high current, so an external power supply may be need
 
 ### Mobiflight configuration
 
-![image](https://github.com/user-attachments/assets/939093a7-7cbd-4bc0-9ee8-9b7034a9b8d7)
+**Mobiflight device configuration**
+
+Create the device configuration for the servo motor in Mobiflight Modules.  Specify the data pin where the servo motor was connected.  In this example, it is pin 9.
+
+![image](https://github.com/user-attachments/assets/681581e2-b5fc-4ed0-ba36-07a43505292f)
+
 
 
 We create an output config in Mobiflight, to display the value of the generic variable
