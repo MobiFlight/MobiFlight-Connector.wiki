@@ -39,7 +39,22 @@ In this case, we have chosen to use an interpolation modifier that takes as inpu
 
 ![image](https://github.com/user-attachments/assets/9103642c-fd14-4d2c-b989-84094069910e)
 
+**Display tab**
+
+The display tab is where the parameters for the servo motor movement are specified.
+
+As mentioned before, the servo requires an non-negative ascending scale. This means that both Min and Max values need to be 0 or greater, and Max must always be greater than Min.  As we have chosen to use a servo scale of 0 to 255, as given by the output of the interpolation table defined in the previous section, we specify the same scale in the Min value and Max value boxes.
+
+The Max rotation parameter is the percentage of the maximum movement that the servo motor can achieve, which typically is about 180 degrees.  In this example we are setting a max rotation of 50% which will correspond to about 90 degrees rotation.  In other words, the 0 percent position of the servo scale is matched to the Min value of the sim scale and the Max rotation percent position is matched to the Max value of the sim scale.
+
 ![image](https://github.com/user-attachments/assets/0c66df52-c508-4b38-a3c6-6740a9fe417a)
 
+You may now set a test value at the bottom of the output config specification.  Press the Test button and the servo motor should move accordingly.  It is important to note that the zero position of the servo motor needs to be manually set to the minimum value in the gauge scale.  This implies detaching the needle and resetting it accordingly.
 
+Mobiflight will move the servo to the zero position on every exit and move to the current elevator trim position whenever it goes into run mode.
 
+### CONCLUSION
+
+Congratulations.
+
+You should now have a properly configured servo that will move according to the value of the elevator trim wheel position given by the simulator.
