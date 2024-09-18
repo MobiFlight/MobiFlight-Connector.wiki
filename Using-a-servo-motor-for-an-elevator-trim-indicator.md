@@ -1,4 +1,4 @@
-This tutorial will cover how to configure Mobiflight with a servo motor to control an elevator trim indicator gauge, like in a Cessna C172.
+This tutorial will cover how to configure Mobiflight with a servo motor to control an elevator trim indicator gauge, like in a Cessna C172.  We will not go into any details about how the elevator trim gauge internal mechanism should be built.  In general, the servo will move a needle in a limited range, controlled by Mobiflight depending on the value of the elevator trim position given by the flight simulator.
 
 ![image](https://github.com/user-attachments/assets/a15fbc4e-0a06-477e-9c57-c38e06f11dfd)
 
@@ -6,12 +6,12 @@ This tutorial will cover how to configure Mobiflight with a servo motor to contr
 
 A 9g servo can be used for this example.  In addition to the 5v and GND wires, only one Arduino digital pin is needed to connect the servo.  In this tutorial we show pin 9 being used, but it can be any available pin.
 
-Servos demand a relatively high current, so an external power supply may be needed.
+Even small servo motors of the 9 gram type typically use 500 mA to 750 mA. This is a relatively high current for an Arduino, so an external power supply should be used.
 
 ![servo-motor-with-arduino-uno-wiring-diagram-schematic-circuit-tutorial-featured-image](https://github.com/user-attachments/assets/12cabc33-f0a8-4a8b-8684-5c98e67ac072)
 
 
-### Mobiflight configuration
+### Mobiflight device configuration
 
 **Mobiflight device configuration**
 
@@ -19,8 +19,9 @@ Create the device configuration for the servo motor in Mobiflight Modules.  Spec
 
 ![image](https://github.com/user-attachments/assets/681581e2-b5fc-4ed0-ba36-07a43505292f)
 
-**Mobiflight output configuration**
+### Mobiflight output configuration
 
+Sim variable tab
 Create an output config in Mobiflight, to display the value of the generic variable using the servo we connected.
 
 `(A:ELEVATOR TRIM PCT, percent over 100)`
