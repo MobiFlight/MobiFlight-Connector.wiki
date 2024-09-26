@@ -22,7 +22,6 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * FlightFX Cirrus Vision Jet G2
 * MG HJET HA420 (Honda Jet)
 * FSS E-Jet Series on [FSS Website](https://docs.flightsim-studio.com/v/e-jet-series/supplements/hardware-integration)
-* Fokker F28
 * JustFlight BAe 146
 * Black Square Analog King Air
 * Black Square Turbine+Piston Duke
