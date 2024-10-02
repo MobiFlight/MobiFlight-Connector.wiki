@@ -1,5 +1,7 @@
 As you continue to build panels you may encounter situations where you have more LEDs to control than there are pins available on your Arduino. The solution is to use a shift register like the [74HC595](https://www.ti.com/lit/ds/symlink/sn74hc595.pdf). These allow you to have individual control of 8 LEDs while only using three pins on the Arduino. With the addition of a fourth pin you can also get PWM control of the LED brightness.
 
+MobiFlight supports up to 32 bits of shift registers in a chain (typically four eight-bit chips), and up to six chains can be connected to a single Arduino.
+
 # What you'll need
 
 1. A 74HC595 chip
