@@ -20,7 +20,7 @@ While outputs usually are tied to actual leds or displays, it's often also usefu
 
 Use these two things as additional *config references* for your warning light, you can very easily take care of the two additional cases your warning light should react to.
 
-![image](https://github.com/user-attachments/assets/432cb481-88da-4b79-8645-7c928893cd15)
+![image](https://github.com/user-attachments/assets/da954697-68a4-4dc9-8360-e5274ae9e22d)
 
 **Now, the image above has a lot to unpack**, but pay attention to two things:
 
