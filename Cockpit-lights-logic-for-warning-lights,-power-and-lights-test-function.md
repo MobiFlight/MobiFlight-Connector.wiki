@@ -20,7 +20,7 @@ While outputs usually are tied to actual leds or displays, it's often also usefu
 
 Use these two things as additional *config references* for your warning light, you can very easily take care of the two additional cases your warning light should react to.
 
-![image](https://github.com/user-attachments/assets/da954697-68a4-4dc9-8360-e5274ae9e22d)
+![image](https://github.com/user-attachments/assets/bfa1208b-1658-495f-bc47-c08a1fd6f7ad)
 
 **Now, the image above has a lot to unpack**, but pay attention to two things:
 
@@ -31,8 +31,8 @@ The config references are on the bottom: _panel is powered_ and _light test_. Th
 
 In the Transform field, "$" refers always to the sim variable the current config is referring to, the "ENG ON FIRE" state in this case.
 
-Then we have logical OR, represented by the pipe character "|" between $ and B, basically stating "light this light up if engine is on fire, OR, if lights test is pressed". 
+Then we have logical OR, represented by the pipe character "|" between $ and A, basically stating "light this light up if engine is on fire, OR, if lights test is pressed". 
 
-The final multiplication is with the logical state of power: If power is zero, multiplication results in a zero, so there is no light no matter how much fire there is on the engine, or if the test button is being pressed.
+The final multiplication is with the logical state of power: If panel power is zero, multiplication results in a zero, so there is no light no matter how much fire there is on the engine, or if the test button is being pressed.
 
 The transform field uses NCalc mathematical expression library that has quite a few useful functions and operators, you can check out the [NCalc GitHub page](https://github.com/ncalc/ncalc) for more documentation on the syntax.
