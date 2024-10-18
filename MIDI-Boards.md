@@ -36,6 +36,7 @@ Download X-Touch Editor from [Behringer Website](https://www.behringer.com/produ
 - Fader is of type "CC". Exact configuration, see screenshot.
 - All Buttons are of type "Note". Exact configuration, see screenshot.
 - Encoder Turns are of type "CC". Exact configuration, see screenshot.
+- Global channel is expected to be "1". If LEDs do not light up as expected, check this setting.
 
 ![fader (Benutzerdefiniert)](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/20a09ba5-81c1-486d-9c33-4b557e8cf3dc)
 ![enoders (Benutzerdefiniert)](https://github.com/MobiFlight/MobiFlight-Connector/assets/26673978/1e53fbae-6c18-4923-85c1-646d566b76c2)
