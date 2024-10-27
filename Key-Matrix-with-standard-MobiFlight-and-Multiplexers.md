@@ -55,6 +55,6 @@ Of course this might not seem the fully optimal solution, because:
 
 ![Fig.6](https://user-images.githubusercontent.com/25667790/225461462-86a0eb1a-d83a-4b74-9933-8a0c2f28ff8a.png)
 
-However, this solution is __immediately available with the current MobiFlight version__ (possibly increasing the number of configurable multiplexers, if a larger matrix is required), and some preliminary tests seem to have shown a satisfying performance.
+However, this two-muxes solution, although technically possible, is NOT __immediately available with the current MobiFlight version__ (possibly increasing the number of configurable multiplexers, if a larger matrix is required), and some preliminary tests seem to have shown a satisfying performance.
 
 *v1.0 - 2023-03-15 by Giorgio Croci Candiani (@GioCC) for Mobiflight*
