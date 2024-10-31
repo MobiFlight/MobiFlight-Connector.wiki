@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 19.10.2024.
+### Current available profiles. Last update 31.10.2024.
 
 #### MSFS
 * Fenix A319/A320/A321
@@ -27,6 +27,8 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Black Square Turbine+Piston Duke
 * Black Square TBM 850
 * iFly 737 Max
+* MD82 Maddog Leonardo
+* FlyByWire A380X
 
 #### X-Plane
 * Toliss A319, A320, A321, A340
