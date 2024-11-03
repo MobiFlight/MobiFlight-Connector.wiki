@@ -2,7 +2,7 @@
 
 1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  You will need Mobiflight version 10.3.0 or later.
 
-That's it! MobiFlight will show the Winwing FCU as a device when you create new input or output configs.
+That's it! MobiFlight 10.3.0 or later has the support for the Winwing FCU already built in.  It will show the Winwing FCU as a joystick device in the available devices dropdown menus, when you create new input or output configs.  As any other external joystick, Mobiflight will not list the Winwing FCU in the Mobiflight Modules dialog window.  External joysticks are not Mobiflight Modules. 
 
 ## Using existing profiles
 
