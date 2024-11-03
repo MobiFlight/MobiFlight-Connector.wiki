@@ -6,9 +6,9 @@ That's it! MobiFlight will show the Winwing FCU as a device when you create new 
 
 ## Using existing profiles
 
-Need a profile for your plane? [Check flightsim.to for profiles that work with many popular MSFS2020 planes](https://flightsim.to/discover/winwing%20mobiflight).
+Need a profile for your plane? [Check flightsim.to for mcc profiles that work with many popular MSFS2020 planes](https://flightsim.to/discover/winwing%20mobiflight).
 
-The first time you open one of the profiles in MobiFlight you will need you assign your WINWING FCU to the existing configuration. MobiFlight will show you a dialog like this when the profile is opened:
+All mcc files contain the original serial number of the devices used.  For this reason, the first time you open one of the downloaded mcc profiles in MobiFlight you will need to assign your new WINWING FCU serial number to the existing configuration. MobiFlight will show you a dialog like this when the profile is opened:
 
 ![A screenshot of a warning from MobiFlight saying a joystick in the config is referenced but not connected.](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/7cbc6a46-10d8-478f-a687-94ab1f844867)
 
@@ -16,7 +16,7 @@ Press OK on the dialog. You will then get a dialog like this:
 
 ![A screenshot of the MobiFlight orphaned serials dialog showing a WINWING device in the orphaned list and a WINWING device in the connected module dropdown.](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/36e19444-9e33-4c8f-8987-06194e74b366)
 
-Click on the WINWING device in the upper list, then select your WINWING device from the dropdown next to the Assign button. Then click Assign and **save your updated config file**.
+Click on the old WINWING serial number device in the upper list, then select your found WINWING device serial number from the dropdown next to the Assign button. Then click Assign and **save your updated config file**.
 
 ## Making your own profiles
 
