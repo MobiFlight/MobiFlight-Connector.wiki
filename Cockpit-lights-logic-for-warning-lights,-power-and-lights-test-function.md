@@ -1,14 +1,15 @@
 An aircraft warning light reacts to two things (or well, three): electrical power, the actual thing it is a warning for, like "Engine 1 is on fire", and in many cases a *lights test* button that is useful during the preflight checks to see that all warning lights are working.
 
-For obvious reasons the warning light test button cannot set the engine on fire for real, so that the fire warning light can be checked, so there is often a separate, parallel logic using a different simulator variable just for the test case.
+For obvious reasons the warning light test button cannot set the engine on fire for real, so that the fire warning light can be checked, so there is often a separate, parallel logic using a different simulator variable just for the test case. Some aircraft, like the PMDG 737 for MSFS2020 have the simulator variables for warning lights also react to the light test function, but many times this is not the case, and the warning light objects in the virtual cockpits check for the light test internally, and this is not visible to MobiFlight directly.
 
 ## Additional checks
 
-We need to do the same logic in MobiFlight: Use variables or the light test button state, and to check if the aircraft panel actually is powered up. These can differ per airplane a bit, but "Microsoft > Generic > Miscellaneous > CIRCUIT GENERAL PANEL ON" is a good starting point. This will also make sure your cockpit is "cold and dark" when power is off, all lights work only when you have power.
-
-The "lights test" might be a simvar in your particular aircraft (like a L-var), or if you are not sure, or want to do it from scratch for generic use, you can use a *MobiFlight variable* instead, so it is just internal to our own use and does not get shared with the simulator.
+Most of the time we thus need to do the same logic in MobiFlight: either read the "light test" state from the simulator, if it is available, or do such state variable ourselves using a _mobiflight variable_. We also need to check that the aircraft panel actually is powered up. These can differ per airplane a bit, but "Microsoft > Generic > Miscellaneous > CIRCUIT GENERAL PANEL ON" is a good starting point. This will also make sure your cockpit is "cold and dark" when power is off, all lights work only when you have power.
 
 ![image](https://github.com/user-attachments/assets/32cf5cb1-41d7-4576-99e2-627f67ea9597)
+
+> [!NOTE]  
+> You will learn a new concept: _Config references_. A config reference lets you use the value of another output config item in your logic.
 
 ## Config References
 
