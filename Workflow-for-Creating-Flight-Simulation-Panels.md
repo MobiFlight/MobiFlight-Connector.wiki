@@ -1,0 +1,35 @@
+## Overview
+MobiFlight and MobiFlght Connector give us the tools to interconnect hardware devices with our favorite flight simulator.  Many of the "hardware devices" are collections of knobs, buttons, switches, gauges, LEDs, and/or displays that represent a specific set of functions in the cockpit.  In complex aircraft there can be dozens of these groupings, commonly called "panels".  This wiki provides a systematic approach to reproducing a panel from any aircraft.  This isn't by any means the _only_ way to create a panel, but it's a good starting point for a serious cockpit build out.  There are a number of skills you either need to already have or be willing to learn which are described below.  This document is NOT a tutorial on any of those skills -- there are tons of fantastic tutorials on YouTube for all of them.
+
+## Assumptions
+The workflow documented here is assuming you're using 1/8" (3mm) acrylic sheets as the basis for your panels.  This is by far the most common material used for panel construction.  The workflow progresses from panel layout and construction to printed circuit board layout, but doesn't _require_ you use PCBs for your panels. If you prefer point-point-wiring, just stop the workflow after the panel is fabricated and proceed with your point-to-point approach.  I will not cover that approach, but will point out some modifications to the panel fabrication process that need to be considered if you do intend to take the point-to-point wiring approach. 
+
+## Prerequisites
+You'll need to have (or learn) the following skills and equipment for this workflow to be effective:
+* **Experience with some kind of 3D CAD tool**  
+I use Autodesk Fusion (formerly called Fusion 360) and will be showing screenshots from that tool to illustrate things.  If you've got experience with something else (SolidWorks, FreeCAD, Sketch-Up, etc.) be assured there are certainly going to be similar functions to the things Fusion does in your tool.  That said, if you have NOT built up skills in any particular CAD tool yet, I strongly recommend Autodesk Fusion (there is a free version for personal use) and excellent "learn Fusion" tutorials on YouTube.
+* **Access to a CO2 laser cutter**  
+White acrylic sheets cannot be cut with a diode laser, irrespective of the laser power.  The laser is the wrong frequency and simply will not cut the acrylic.  You'll either need your own CO2 laser (they're not cheap), access to one in a local Makerspace, or a willingness to send your panel design to an outside service that does custom laser cuts.  An workable alternative is to use a CNC machine to cut the panels.  CNC can produce panels at or near the same quality as a laser, so if you don't have access to a laser but do have access to a CNC machine, the same workflow described here will apply.
+* **Some knowledge of microcontrollers**   
+MobiFlight uses standard microcontrollers (several models of Arduino micros or the Raspberry Pi "Pico") to provide the interconnection between your controls and MobiFlight Connector which runs on your Windows PC and "talks" to your flight simulator application.  You don't need to able to program the Arduino or Pico yourself, but you need to be comfortable with what they are and how to wire them into your cockpit.
+* **Experience with a printed circuit board layout tool**  
+If you want to use PCBs you need to be able to design the circuits and layout your physical controls on a PCB to match your panel.  This may sound terrifying if you don't have experience in electronics -- but trust me: it's not that hard to learn what's needed for the large majority of panels.  It's rarely much more than converting the point-to-point wiring you'd be doing anyway between an Arduino (or other microcontroller) and your switches, LEDs, etc. into traces (etched copper paths) on a printed circuit board.  Using a PCB dramatically simplifies your cockpit build.   While you _could _ learn to etch your PCB design yourself, you absolutely don't need to do that (and I think I'm safe to say that nobody does that any more).  There are a dozen or more PCB fabrication shops all over the world that will do it for you at a very low cost.
+* **Experience with soldering**  
+While all of the PCB fab houses will also do component assembly for you, you're going to end up needing to be able to solder.  If you don't know how, there are dozens of good tutorials on YouTube and you can get inexpensive "learning to solder" kits from Amazon and/or AliExpress.  If you do know how to solder but haven't actually done it in years, it's still a good idea to watch one of those tutorials and get a kit to practice on -- you don't want to mess up your PCB when it gets back from the fab.
+
+***
+
+## Basic Workflow
+1. Get a screenshot of the panel you want to build
+1. Figure out the dimensions of that panel
+1. Sketch the panel in your CAD tool
+1. Insert the screenshot of the panel into your sketch
+1. Use the screenshot to place the cutouts for your switches, display, knobs, etc. into the panel sketch
+1. Export the sketch into a 2D drawing file (typically, DXF format)
+1. Use the exported DXF file to cut the panel parts from a sheet of acrylic
+1. Use the exported DXF file in your PCB design tool to locate exactly where to place physical components
+1. Export the completed PCB design as a STEP file
+1. Import the PCB step file back into your CAD tool to verify component location against your panel model
+1. Iterate steps 5-10 as necessary to fine tune your panel cutouts and/or your PCB component locations.
+
+
