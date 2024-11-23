@@ -6,6 +6,7 @@
 * [[MobiFlight Connector Uninstall]]
 * [[Modules Reset to factory default]]
 * [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
+* [[Verifying the WASM module installation and locating the MSFS2024 community folder]]
 * [[Using a Winwing FCU with MobiFlight]]
 
 ## User Interface
