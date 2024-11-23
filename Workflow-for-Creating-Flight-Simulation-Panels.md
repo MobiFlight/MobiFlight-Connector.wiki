@@ -16,6 +16,8 @@ MobiFlight uses standard microcontrollers (several models of Arduino micros or t
 If you want to use PCBs you need to be able to design the circuits and layout your physical controls on a PCB to match your panel.  This may sound terrifying if you don't have experience in electronics -- but trust me: it's not that hard to learn what's needed for the large majority of panels.  It's rarely much more than converting the point-to-point wiring you'd be doing anyway between an Arduino (or other microcontroller) and your switches, LEDs, etc. into traces (etched copper paths) on a printed circuit board.  Using a PCB dramatically simplifies your cockpit build.   While you _could _ learn to etch your PCB design yourself, you absolutely don't need to do that (and I think I'm safe to say that nobody does that any more).  There are a dozen or more PCB fabrication shops all over the world that will do it for you at a very low cost.
 * **Experience with soldering**  
 While all of the PCB fab houses will also do component assembly for you, you're going to end up needing to be able to solder.  If you don't know how, there are dozens of good tutorials on YouTube and you can get inexpensive "learning to solder" kits from Amazon and/or AliExpress.  If you do know how to solder but haven't actually done it in years, it's still a good idea to watch one of those tutorials and get a kit to practice on -- you don't want to mess up your PCB when it gets back from the fab.
+* **Access to a 3D printer**   
+Besides the panel itself you need to be able to reproduce the buttons and knobs on the panels.  For this you'll almost certainly need access to a 3D printer.  These aren't super-expensive and if you're going to be building lots of panels it's well worth the investment to buy one for yourself.  If you don't know much about 3D printing yet, watch some overviews on YouTube.  I invested early-on in both a good FDM printer and a good resin printer.  You'll end up using both when fabricating parts for your cockpit build.  If you have a Makerspace nearby, that's another good place to get access to 3D printers.
 
 ***
 
@@ -59,6 +61,31 @@ Here is an image of an empty pedestal from some random aircraft that shows the D
 This three-column center pedestal structure is pretty much a standard across commercial aircraft and dictates that all panels have exactly the same width and a set of fixed heights so that they'll line up with the mounting holes on the rails.
 
 With that in mind, we even have to figure out how to measure the width of the panel we're working on from above -- we _know_ it's 146mm wide because that's dictated by the standard.  We also know it's some multiple of 3/8" tall -- we just have to figure out what the multiple is, and we'll do that next.
+## Developing physical measurements from an image
+There are a number of tools available online to allow us to extract pretty decent measurements from an image if we have a known dimension.  The one that I use is here: [Photo Measure](https://eleif.net/photomeasure).  Here's how it works:
+![image](https://github.com/user-attachments/assets/a27ef5d0-4bce-4105-8a4d-0331904cd9d7)
+
+I drop my panel screenshot from above into the page:
+![image](https://github.com/user-attachments/assets/366777a8-93ef-48bf-baca-7d56938ebca2)
+
+Now we need a known dimension -- which we absolutely have: the panel is 146mm wide.  Drag a line from the top left corner of the panel to the top right corner.  Since it's your baseline reference, the line will be red: 
+
+![image](https://github.com/user-attachments/assets/8170befe-b9cd-4f12-a220-ce3ad4757be9)
+
+And now type in the known dimension:
+
+![image](https://github.com/user-attachments/assets/7dfb70a6-40cb-4bab-8992-8803989c3daa)
+
+From now on, any additional lines you draw will be in green and a scaled dimensional value will be displayed with the line.  Let's get the height of the panel:
+![image](https://github.com/user-attachments/assets/7027b89c-b112-4c2a-9cc1-18bbedbec0ef)
+
+Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  I can see that I didn't draw the red line all the way across the image and so my height measurement is going to be a little bit wrong -- but I don't care about that because all I'm trying to determine is which of the standard Dzus heights this must be.  Looking at a handy reference table:
+
+![image](https://github.com/user-attachments/assets/9a342991-95b6-45e3-ab11-89e1e9f9ffd2)
+
+I see that the closest matching height is for a so-called "6U" panel (6 Dzus units) that's 57.15mm tall.  With just that single photo measurement, I know the exact physical dimensions of this panel.  It's not an estimate -- it's the exact physical size of the panel.  If we make our panel this size it would fit in a real aircraft.
+
+While I'm here I can make any additional measurements I want.  In this case I grabbed the height and width of the buttons and diameters of the knobs on the dual-encoders.  Again, I want to emphasize that these measurements aren't _perfect_ -- but they're really close and almost certainly good enough for us to develop decent 3D models of the buttons and knobs.
 
 
 
