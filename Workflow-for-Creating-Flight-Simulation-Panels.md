@@ -19,7 +19,7 @@ While all of the PCB fab houses will also do component assembly for you, you're 
 
 ***
 
-## Basic Workflow
+## Basic Workflow (the TL;DR version)
 1. Get a screenshot of the panel you want to build
 1. Figure out the dimensions of that panel
 1. Sketch the panel in your CAD tool
@@ -31,5 +31,19 @@ While all of the PCB fab houses will also do component assembly for you, you're 
 1. Export the completed PCB design as a STEP file
 1. Import the PCB step file back into your CAD tool to verify component location against your panel model
 1. Iterate steps 5-10 as necessary to fine tune your panel cutouts and/or your PCB component locations.
+
+A full description of each step follows.
+
+## Detailed Workflow
+
+### Get a screenshot of the panel you want to build
+This is pretty straightforward.  Launch your simulator, load up your aircraft and use your camera controls to zoom in on the panel you want to replicate as a physical panel.  I'm building a cockpit for the HotStart Challenger 650 which runs in XPlane and we'll be building up one of the simple panels from that aircraft.  Here is a picture of part of the "pedestal" (the center console in a complex aircraft).  We're going to build the panel in the upper-left.
+
+![image](https://github.com/user-attachments/assets/e34f580c-5cf8-4586-a6f7-c31a94544840)
+
+Move the camera to zoom frame the panel as carefully as you can.
+
+![image](https://github.com/user-attachments/assets/0adc0854-f7a3-4701-89d2-677330a5f731)
+
 
 
