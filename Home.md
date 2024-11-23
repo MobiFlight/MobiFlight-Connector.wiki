@@ -15,6 +15,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Overview of supported boards](Modules)
 * [Flash module with MobiFlight firmware](Flash-module-with-MobiFlight-firmware)
 * [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
+* [[Verifying the WASM module installation and locating the MSFS2024 community folder]]
 * [[Using a Winwing FCU with MobiFlight]]
 
 ### MobiFlight Connector - User Interface
