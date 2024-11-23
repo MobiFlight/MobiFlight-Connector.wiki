@@ -41,9 +41,24 @@ This is pretty straightforward.  Launch your simulator, load up your aircraft an
 
 ![image](https://github.com/user-attachments/assets/e34f580c-5cf8-4586-a6f7-c31a94544840)
 
-Move the camera to zoom frame the panel as carefully as you can.
+Move the camera to zoom frame the panel as carefully as you can and use your favorite screenshot tool to get the image.  I just use the standard Windows snipping tool.
 
 ![image](https://github.com/user-attachments/assets/0adc0854-f7a3-4701-89d2-677330a5f731)
+
+Save this away someplace appropriate as you'll need it for step 4.    
+
+**Side Note:**  
+I _strongly_ encourage you to develop some kind of organized folder structure for your panels right from the beginning.  You're going to be collecting up images, notes, drawing files, 3D model STEP files, etc. for every panel.  You will drive yourself crazy later trying to find stuff if you don't stay organized.  
+
+### Figure out the panel dimensions
+We need to get the physical dimensions of the panel and that necessitates a diversion into some background about the standards for panels in all modern aircraft -- the real aircraft. The panels in all modern aircraft have a specific function:  a radio, or navigation functions, or aircraft trim, or lighting controls -- and on and on.  Each panel is modular -- it's designed so it can quickly swapped out for service and a similar panel swapped in to get the aircraft back in the air quickly.  This quick-swap mechanism -- and the resulting panel form-factor -- dates back to an engineer named William Dzus in the 1930's (yep, nearly 100 years ago).  He invented a quarter-turn, quick release fastener that is used in probably all aircraft in the world today.  Along with that came a rail system that the panels mount into -- and that defined form-factor that persists to this day.  Almost all panels are exactly 5 3/4" wide (146.05mm, but let's just call if 146mm).  Almost all panels are an integer multiple of 3/8" (9.53mm) tall.  The spacing of the mounting holes for every panel follows a similar pattern -- they're 5 3/8" center-to-center wide and a multiple of the panel height apart their up/down spacing.  
+
+Here is an image of an empty pedestal from some random aircraft that shows the Dzus rail system:
+![image](https://github.com/user-attachments/assets/afb7625e-8f9e-4d2f-86a3-528231e85d46)
+
+This three-column center pedestal structure is pretty much a standard across commercial aircraft and dictates that all panels have exactly the same width and a set of fixed heights so that they'll line up with the mounting holes on the rails.
+
+With that in mind, we even have to figure out how to measure the width of the panel we're working on from above -- we _know_ it's 146mm wide because that's dictated by the standard.  We also know it's some multiple of 3/8" tall -- we just have to figure out what the multiple is, and we'll do that next.
 
 
 
