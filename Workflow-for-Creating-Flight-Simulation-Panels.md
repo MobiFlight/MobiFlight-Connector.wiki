@@ -142,5 +142,22 @@ where
 
 `Dzus_height` = a integer between 5 and 25 (the height of the faceplate in Dzus units)
 
-If your CAD tool allows expressions you can use this formula on that dimension; if not, just use a calculator to get the dimension using the formula.  Note that the value you're calculating here is HALF of the actual panel height because it assumes you're using the mirroring technique described above.  If you want to just use the actual panel height don't do the "divide by two" thing in the formula (and double the width value from 73 to 146).  That said unless you want to repeat the cutout for the for the fasteners four times, I strongly encourage you to learn how to mirror parts of a sketch if you don't know how to do that already.  
+If your CAD tool allows expressions you can use this formula on that dimension; if not, just use a calculator to get the dimension using the formula.  Note that the value you're calculating here is HALF of the actual panel height because it assumes you're using the mirroring technique described above.  If you want to just use the actual panel height don't do the "divide by two" thing in the formula (and double the width value from 73 to 146).  That said unless you want to repeat the cutout for the for the fasteners four times, I strongly encourage you to learn how to mirror parts of a sketch if you don't know how to do that already. 
+
+### Other Notes
+Returning to the sketch again, some final notes.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/cdf0cab3-c981-473b-b1fc-6565ab642fc8">  
+
+Notice that the dimensions are all applied to a dashed border that goes around the entire faceplate.  This is called a "construction line" in Fusion and is used as a reference -- it's not part of the model we're building.  In this case it's a reference to the actual size of the _bottom plate_.  As mentioned earlier, the top plate is 0.8mm smaller all the way around. You can see that offset highlighted in the orange box above.  Fusion has an 'offset' function which will draw the a line either inside or outside of a reference line.  In this case, it's obviously "inside" of the reference.
+
+Notice that there is an expression on the location of the center point for the 180 degree arc that makes up part of the fastener cutout.  This actually didn't need to be a formula -- it's just 
+
+`Dzus_spacing * 1.5`
+
+and could simply be replace by the value 14.288.  I parameterized it before I realized it wasn't determined by the panel height and just never went back to simplify it.
+
+In Fusion, a light blue-shaded region represents a contiguous polygon that can be extruded into a 3D object, and that's our next task.
+
+
 
