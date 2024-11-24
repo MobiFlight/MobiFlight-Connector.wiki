@@ -215,7 +215,7 @@ Fusion automatically sets the transparency to about 50% so we can see the body u
 That's all there is to it for this step.  We can move on now to placing the cutouts. 
 
 ## Create the Holes ("Cutouts") for Controls  
-I create a new sketch on the surface of the top plate to keep the locations of the cutouts organized and just start to draw the circles and squares for the buttons and encoder shafts.  A good question, though, is how big should the cutouts be?  Recall that we measured a button for this panel earlier, and all 10 buttons are identical in size, the cutouts will be as well.  The measurements we made were 13.54 x 9.67mm. As discussed above, these measurements are certainly a little off.  For this panel I have access to the "real" button dimensions (13 x 9mm), but when I don't, I just round the photomeasure dimensions to (at most) then nearest tenth of a millimeter. Because there are TEN of these cutouts, we'll define expressions for button_cutout_width and button_cutout_height and use those for our dimensions when we create the rectangles.  That way if we need to tweak the dimensions later, we just need to change one or two values.  Keep in mind that the cutouts need to be about 0.2mm bigger than the button dimension. This will lead to a 0.1mm clearance around the button.  That might not be enough depending on how you fabricate your buttons.  Some resins have a tendency to expand when printing, for example. FDM-printed buttons will be even less predictable.  If you guess wrong on the clearance you'll have to tweak the button dimensions or the cutout dimensions.  
+I create a new sketch on the surface of the top plate to keep the locations of the cutouts organized and just start to draw the circles and squares for the buttons and encoder shafts.  A good question, though, is how big should the cutouts be?  Recall that we measured a button for this panel earlier, and since all 10 buttons are identical in size, the cutouts will be as well.  The measurements we made were 13.54 x 9.67mm. As discussed above, these measurements are certainly a little off.  For this panel I have access to the "real" button dimensions (13 x 9mm), but when I don't, I just round the photomeasure dimensions to (at most) then nearest tenth of a millimeter. Because there are TEN of these cutouts, we'll define expressions for button_cutout_width and button_cutout_height and use those for our dimensions when we create the rectangles.  That way if we need to tweak the dimensions later, we just need to change one or two values.  Keep in mind that the cutouts need to be about 0.2mm bigger than the button dimension. This will lead to a 0.1mm clearance around the button.  That might not be enough depending on how you fabricate your buttons.  Some resins have a tendency to expand when printing, for example. FDM-printed buttons will be even less predictable.  If you guess wrong on the clearance you'll have to tweak the button dimensions or the cutout dimensions.  
 
 <img width="250" alt="image" src="https://github.com/user-attachments/assets/bd2e3096-07fb-4110-84f9-5a9a3c3aa178">  
 
@@ -248,16 +248,16 @@ We're almost done -- but one element is missing:  the mounting holes that are on
 
 Use the completed cutout sketch to extrude holes through the faceplate bodies (both of them!)
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/50ab154b-2a20-40d3-b367-af792efa36fa">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/65ae4af1-0c7b-4305-9229-8438ece4ef1a">  
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/af90259a-40da-4dbb-baec-ae664d89b248">  
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c3035195-da36-4fee-9b33-aa408c8a2921">
 
 All those sharp corners are nicely rounded off with fillets in the real aircraft, and that's easily done here as well.  
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/e6e082a3-3766-47e1-90c4-1cd9fb24aaea">
 
 ### Final Steps for the Basic Faceplate
-We've got one more important step to get the faceplate ready for fabrication -- we need to generate an additional sketch for the top and bottom plates from the completed bodies we built so far.  In particular, the fillets we added in the last step are NOT in the sketch, nor are the cutouts.  You might have added other needed assembly items to the back and/or front plate.  We need to essentially merge all of those little details into a single drawing that can be used to cut each of the plates.  In Fusion, at least, this is easy to do.  We're going to define a new sketch on top of each of the two plates and then 'project' the entire plate.
+We've got one more important step to get the faceplate ready for fabrication -- we need to generate an additional sketch for the top and bottom plates from the completed bodies we built so far.  In particular, the fillets we added in the last step are NOT in any the sketch yet, and the cutouts are in their own sketch.  You might have added other needed assembly items to the back and/or front plate on separate sketches as well.  We need to essentially merge all of those little details into a single drawing that can be used to cut each of the plates.  In Fusion, at least, this is easy to do.  We're going to define a new sketch on top of each of the two plates and then 'project' the entire plate.
 
 Here, for example, is the bottom plate from my 'production' version of this panel (it has some additional holes for mounting the PCB, a detail I'll get into much later in this tutorial).  
 
