@@ -190,7 +190,7 @@ Why, you're going to wonder at some point, is the template limited to 5U and abo
 In Fusion, a light blue-shaded region represents a contiguous polygon that can be extruded into a 3D object, and that's our next task.
 
 ## Build the Faceplate 3D Model
-###Overview and Starting Notes
+### Overview and Starting Notes
 We're going to have two distinct 'bodies' (that's what Fusion calls a basic 3D object), one for the bottom plate and one for the top plate.  These are just simple extrusions from the sketches we made.  Since this isn't a tutorial on Fusion or 3D modeling (or not exactly, anyway) I'm going to assume you know how to do that.  An interesting question though, is "how much should I extrude?"  On the surface this is simple -- we've already said we're using 3mm acrylic sheets.  Extrude each plate to be 3mm thick, right?  Well -- maybe?  Here's the deal:  3mm acrylic usually _isn't_ 3mm thick when you actually measure it with calipers.  I've seen it vary from 2.6mm to 2.9mm thick.  I've never actually had a piece that was a full 3mm thick.  For the vast majority of panels you'll build, this is unimportant.  Use 3mm, or use a value closer to the average value you've seen from your supplier. For your coarse model of the faceplate this really doesn't matter -- I want you to be aware of the issue, though, in case you have a panel where a few 10ths of a millimeter DO matter for the faceplate thickness.  For my panels it generally DOES matter because of the way I attach my PCBs to my faceplates -- more on that later.
 
 ### Extruded Bottom and Top Faceplates
