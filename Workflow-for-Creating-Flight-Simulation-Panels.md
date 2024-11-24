@@ -43,11 +43,11 @@ A full description of each step follows.
 ### Get a screenshot of the panel you want to build
 This is pretty straightforward.  Launch your simulator, load up your aircraft and use your camera controls to zoom in on the panel you want to replicate as a physical panel.  I'm building a cockpit for the HotStart Challenger 650 which runs in XPlane and we'll be building up one of the simple panels from that aircraft.  Here is a picture of part of the "pedestal" (the center console in a complex aircraft).  We're going to build the panel in the upper-left.
 
-![image](https://github.com/user-attachments/assets/e34f580c-5cf8-4586-a6f7-c31a94544840)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/280ee653-a141-4dd5-a776-4f2400d2ef68">
 
 Move the camera to zoom frame the panel as carefully as you can and use your favorite screenshot tool to get the image.  I just use the standard Windows snipping tool.
 
-![image](https://github.com/user-attachments/assets/0adc0854-f7a3-4701-89d2-677330a5f731)
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/0adc0854-f7a3-4701-89d2-677330a5f731">
 
 Save this away someplace appropriate as you'll need it for step 4.    
 
@@ -58,6 +58,7 @@ I _strongly_ encourage you to develop some kind of organized folder structure fo
 We need to get the physical dimensions of the panel and that necessitates a diversion into some background about the standards for panels in all modern aircraft -- the real aircraft. The panels in all modern aircraft have a specific function:  a radio, or navigation functions, or aircraft trim, or lighting controls -- and on and on.  Each panel is modular -- it's designed so it can quickly swapped out for service and a similar panel swapped in to get the aircraft back in the air quickly.  This quick-swap mechanism -- and the resulting panel form-factor -- dates back to an engineer named William Dzus in the 1930's (yep, nearly 100 years ago).  He invented a quarter-turn, quick release fastener that is used in probably all aircraft in the world today.  Along with that came a rail system that the panels mount into -- and that defined a form-factor that persists to this day.  Almost all panels are exactly 5 3/4" wide (146.05mm, but let's just call if 146mm).  Almost all panels are an integer multiple of 3/8" (9.53mm) tall.  The spacing of the mounting holes for every panel follows a similar pattern -- they're 5 3/8" center-to-center wide and a multiple of the panel height apart their up/down spacing.  
 
 Here is an image of an empty pedestal from some random aircraft that shows the Dzus rail system:
+
 ![image](https://github.com/user-attachments/assets/afb7625e-8f9e-4d2f-86a3-528231e85d46)
 
 This three-column center pedestal structure is pretty much a standard across commercial aircraft and dictates that all panels have exactly the same width and a set of fixed heights so that they'll line up with the mounting holes on the rails.
@@ -65,28 +66,43 @@ This three-column center pedestal structure is pretty much a standard across com
 With that in mind, we don't even have to figure out how to measure the width of the panel we're working on from above -- we _know_ it's 146mm wide because that's dictated by the standard.  We also know it's some multiple of 3/8" tall -- we just have to figure out what the multiple is, and we'll do that next.
 
 ## Developing physical measurements from an image
-There are a number of tools available online to allow us to extract pretty decent measurements from an image if we have a known dimension.  The one that I use is here: [Photo Measure](https://eleif.net/photomeasure).  Here's how it works:
-![image](https://github.com/user-attachments/assets/a27ef5d0-4bce-4105-8a4d-0331904cd9d7)
+There are a number of tools available online to allow us to extract pretty decent measurements from an image if we have a known dimension.  The one that I use is here: https://eleif.net/photomeasure  
+
+Here's how it works:  
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/f67b3997-c0bc-4291-9ff2-a920f33c39d7">  
 
 I drop my panel screenshot from above into the page:
-![image](https://github.com/user-attachments/assets/366777a8-93ef-48bf-baca-7d56938ebca2)
 
-Now we need a known dimension -- which we absolutely have: the panel is 146mm wide.  Drag a line from the top left corner of the panel to the top right corner.  Since it's your baseline reference, the line will be red: 
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c50c868e-3fe6-4f20-a12f-18d803ac488d">
 
-![image](https://github.com/user-attachments/assets/8170befe-b9cd-4f12-a220-ce3ad4757be9)
+Now we need a known dimension -- which we absolutely have: the panel is 146mm wide.  Drag a line from the left side of the panel to the right side of the panel.  Since it's your baseline reference, the line will be red: 
 
-And now type in the known dimension and get the height of the panel by dragging a line from the top of the panel to the bottom.
-![image](https://github.com/user-attachments/assets/7027b89c-b112-4c2a-9cc1-18bbedbec0ef)
-Any additional lines you draw after the first will be in green and a scaled dimensional value will be displayed with the line.  Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  I can see that I didn't draw the red line all the way across the image and so my height measurement is going to be a little bit wrong -- but I don't care about that because all I'm trying to determine is which of the standard Dzus heights this must be.  Looking at a handy reference table:
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/8850d713-008f-410d-9eda-085ff0bac3f6">
 
-![image](https://github.com/user-attachments/assets/9a342991-95b6-45e3-ab11-89e1e9f9ffd2)
+Type in the known dimension and note that the measurement on the red dimension line updates to that value.
 
-I see that the closest matching height is for a so-called "6U" panel (6 Dzus units) that's 57.15mm tall.  With just that single photo measurement, I know the exact physical dimensions of this panel.  It's not an estimate -- it's the exact physical size of the panel.  If we make our panel this size it would fit in a real aircraft.
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/784d3424-1ead-4907-9e74-74ac643e43bc">
+
+Any additional lines you draw after the first will be in green and a scaled dimensional value will be displayed with the line. Drag a line from the top of the panel to the bottom.  
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/c86c32c8-5ec0-4e5c-873f-eb68612fe831">
+
+Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  The actual height value we'll use is whatever standard Dzus height measurement this is closes to.  Looking at a handy reference table:
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/e5eee1e4-f3b8-4278-9c54-dc4ebec870a9">
+
+I see that the closest matching height is for a so-called "6U" panel (6 Dzus units) that's 57.15mm tall.  With just that single photo measurement, I now know the exact physical dimensions of this panel.  It's not an estimate -- it's the actual physical size of the panel.  If we make our panel this size it would fit in a real aircraft.
 
 While I'm here I can make any additional measurements I want.  In this case I grabbed the height and width of the buttons and diameters of the knobs on the dual-encoders.  Again, I want to emphasize that these measurements aren't _perfect_ -- but they're really close and almost certainly good enough for us to develop decent 3D models of the buttons and knobs.
 
-![image](https://github.com/user-attachments/assets/fe00a4da-9f90-4871-9e83-0f4f97a96047)
-Note that you can save the image with the measurements on it as a JPG.  That will be pretty handy later since you're NOT going to remember those measurements.  It can go in the organizational folder you created right after I told you to do that, right?  :-)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/a809152f-d9c3-4d1c-a7a2-1f74802a6bbf">  
+
+Note that you can save the image with the measurements on it as a JPG.  That will be pretty handy later since you're NOT going to remember those measurements.  I always right-click on the image and do the "Save as" thing so I can give it a meaningful name.  It can go in the organizational folder you created right after I told you to do that, right?  :-)  
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/da1e1166-e7e2-4569-b84b-65e198dc8cd1">  
+
+` `  
 
 **Side Note:  Terminology**  
 To me, the "panel" is the full package -- the faceplate, the PCB, the knobs, buttons, and switches, the microcontroller, an and all the other supporting bits like screws and brackets that hold everything together.  The first step of our process is to model the _faceplate _-- the thing that the knobs and switches stick out from and that has markings and text on it.  I may slip up from time to time and call the faceplate a "panel", but I'll try to be consistent.
