@@ -1,8 +1,10 @@
 ## Overview
-MobiFlight and MobiFlght Connector give us the tools to interconnect hardware devices with our favorite flight simulator.  Many of the "hardware devices" are collections of knobs, buttons, switches, gauges, LEDs, and/or displays that represent a specific set of functions in the cockpit.  In complex aircraft there can be dozens of these groupings, commonly called "panels".  This wiki provides a systematic approach to reproducing a panel from any aircraft.  This isn't by any means the _only_ way to create a panel, but it's a good starting point for a serious cockpit build out.  There are a number of skills you either need to already have or be willing to learn which are described below.  This document is NOT a tutorial on any of those skills -- there are tons of fantastic tutorials on YouTube for all of them.
+MobiFlight and MobiFlght Connector give us the tools to interconnect hardware devices with our favorite flight simulator.  Many of the "hardware devices" are collections of knobs, buttons, switches, gauges, LEDs, and/or displays that represent a specific set of functions in the cockpit.  In complex aircraft there can be dozens of these groupings, commonly called "panels" or "avionics panels".  This wiki provides a systematic approach to reproducing an avionics panel from any aircraft.  This isn't by any means the _only_ way to create a panel, but it's a good starting point for a serious cockpit build out.  There are a number of skills you either need to already have or be willing to learn which are described below.  This document is NOT a tutorial on any of those skills -- there are tons of fantastic tutorials on YouTube for all of them.
 
 ## Assumptions
-The workflow documented here is assuming you're using 1/8" (3mm) acrylic sheets as the basis for your panels.  This is by far the most common material used for panel construction.  The workflow progresses from panel layout and construction to printed circuit board layout, but doesn't _require_ you use PCBs for your panels. If you prefer point-point-wiring, just stop the workflow after the panel is fabricated and proceed with your point-to-point approach.  I will not cover that approach, but will point out some modifications to the panel fabrication process that need to be considered if you do intend to take the point-to-point wiring approach. 
+The workflow documented here is assuming you're using 1/8" (3mm) acrylic sheets as the basis for your panels.  This is by far the most common material used for panel construction.  I always use 7328 white cast acrylic ("7328" is a translucency specification). It's largely opaque, but just translucent enough to allow for excellent backlighting.  
+
+The workflow progresses from panel layout and construction to printed circuit board layout, but doesn't _require_ you use PCBs for your panels. If you prefer point-point-wiring, just stop the workflow after the panel is fabricated and proceed with your point-to-point approach.  I will not cover that approach, but will point out some modifications to the panel fabrication process that need to be considered if you do intend to take the point-to-point wiring approach. 
 
 ## Prerequisites
 You'll need to have (or learn) the following skills and equipment for this workflow to be effective:
@@ -24,15 +26,15 @@ Besides the panel itself you need to be able to reproduce the buttons and knobs 
 ## Basic Workflow (the TL;DR version)
 1. Get a screenshot of the panel you want to build
 1. Figure out the dimensions of that panel
-1. Sketch the panel in your CAD tool
-1. Insert the screenshot of the panel into your sketch
-1. Use the screenshot to place the cutouts for your switches, display, knobs, etc. into the panel sketch
+1. Create a rough model faceplate in your CAD tool -- just the outline
+1. Insert the screenshot of the panel into your model
+1. Use the screenshot to place the cutouts for your switches, display, knobs, etc. into the faceplate sketch
 1. Export the sketch into a 2D drawing file (typically, DXF format)
-1. Use the exported DXF file to cut the panel parts from a sheet of acrylic
+1. Use the exported DXF file to cut the faceplate parts from a sheet of acrylic
 1. Use the exported DXF file in your PCB design tool to locate exactly where to place physical components
 1. Export the completed PCB design as a STEP file
-1. Import the PCB step file back into your CAD tool to verify component location against your panel model
-1. Iterate steps 5-10 as necessary to fine tune your panel cutouts and/or your PCB component locations.
+1. Import the PCB step file back into your CAD tool to verify component location against your faceplate model
+1. Iterate steps 5-10 as necessary to fine tune your faceplate cutouts and/or your PCB component locations.
 
 A full description of each step follows.
 
@@ -53,14 +55,15 @@ Save this away someplace appropriate as you'll need it for step 4.
 I _strongly_ encourage you to develop some kind of organized folder structure for your panels right from the beginning.  You're going to be collecting up images, notes, drawing files, 3D model STEP files, etc. for every panel.  You will drive yourself crazy later trying to find stuff if you don't stay organized.  
 
 ### Figure out the panel dimensions
-We need to get the physical dimensions of the panel and that necessitates a diversion into some background about the standards for panels in all modern aircraft -- the real aircraft. The panels in all modern aircraft have a specific function:  a radio, or navigation functions, or aircraft trim, or lighting controls -- and on and on.  Each panel is modular -- it's designed so it can quickly swapped out for service and a similar panel swapped in to get the aircraft back in the air quickly.  This quick-swap mechanism -- and the resulting panel form-factor -- dates back to an engineer named William Dzus in the 1930's (yep, nearly 100 years ago).  He invented a quarter-turn, quick release fastener that is used in probably all aircraft in the world today.  Along with that came a rail system that the panels mount into -- and that defined form-factor that persists to this day.  Almost all panels are exactly 5 3/4" wide (146.05mm, but let's just call if 146mm).  Almost all panels are an integer multiple of 3/8" (9.53mm) tall.  The spacing of the mounting holes for every panel follows a similar pattern -- they're 5 3/8" center-to-center wide and a multiple of the panel height apart their up/down spacing.  
+We need to get the physical dimensions of the panel and that necessitates a diversion into some background about the standards for panels in all modern aircraft -- the real aircraft. The panels in all modern aircraft have a specific function:  a radio, or navigation functions, or aircraft trim, or lighting controls -- and on and on.  Each panel is modular -- it's designed so it can quickly swapped out for service and a similar panel swapped in to get the aircraft back in the air quickly.  This quick-swap mechanism -- and the resulting panel form-factor -- dates back to an engineer named William Dzus in the 1930's (yep, nearly 100 years ago).  He invented a quarter-turn, quick release fastener that is used in probably all aircraft in the world today.  Along with that came a rail system that the panels mount into -- and that defined a form-factor that persists to this day.  Almost all panels are exactly 5 3/4" wide (146.05mm, but let's just call if 146mm).  Almost all panels are an integer multiple of 3/8" (9.53mm) tall.  The spacing of the mounting holes for every panel follows a similar pattern -- they're 5 3/8" center-to-center wide and a multiple of the panel height apart their up/down spacing.  
 
 Here is an image of an empty pedestal from some random aircraft that shows the Dzus rail system:
 ![image](https://github.com/user-attachments/assets/afb7625e-8f9e-4d2f-86a3-528231e85d46)
 
 This three-column center pedestal structure is pretty much a standard across commercial aircraft and dictates that all panels have exactly the same width and a set of fixed heights so that they'll line up with the mounting holes on the rails.
 
-With that in mind, we even have to figure out how to measure the width of the panel we're working on from above -- we _know_ it's 146mm wide because that's dictated by the standard.  We also know it's some multiple of 3/8" tall -- we just have to figure out what the multiple is, and we'll do that next.
+With that in mind, we don't even have to figure out how to measure the width of the panel we're working on from above -- we _know_ it's 146mm wide because that's dictated by the standard.  We also know it's some multiple of 3/8" tall -- we just have to figure out what the multiple is, and we'll do that next.
+
 ## Developing physical measurements from an image
 There are a number of tools available online to allow us to extract pretty decent measurements from an image if we have a known dimension.  The one that I use is here: [Photo Measure](https://eleif.net/photomeasure).  Here's how it works:
 ![image](https://github.com/user-attachments/assets/a27ef5d0-4bce-4105-8a4d-0331904cd9d7)
@@ -72,14 +75,9 @@ Now we need a known dimension -- which we absolutely have: the panel is 146mm wi
 
 ![image](https://github.com/user-attachments/assets/8170befe-b9cd-4f12-a220-ce3ad4757be9)
 
-And now type in the known dimension:
-
-![image](https://github.com/user-attachments/assets/7dfb70a6-40cb-4bab-8992-8803989c3daa)
-
-From now on, any additional lines you draw will be in green and a scaled dimensional value will be displayed with the line.  Let's get the height of the panel:
+And now type in the known dimension and get the height of the panel by dragging a line from the top of the panel to the bottom.
 ![image](https://github.com/user-attachments/assets/7027b89c-b112-4c2a-9cc1-18bbedbec0ef)
-
-Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  I can see that I didn't draw the red line all the way across the image and so my height measurement is going to be a little bit wrong -- but I don't care about that because all I'm trying to determine is which of the standard Dzus heights this must be.  Looking at a handy reference table:
+Any additional lines you draw after the first will be in green and a scaled dimensional value will be displayed with the line.  Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  I can see that I didn't draw the red line all the way across the image and so my height measurement is going to be a little bit wrong -- but I don't care about that because all I'm trying to determine is which of the standard Dzus heights this must be.  Looking at a handy reference table:
 
 ![image](https://github.com/user-attachments/assets/9a342991-95b6-45e3-ab11-89e1e9f9ffd2)
 
@@ -87,5 +85,44 @@ I see that the closest matching height is for a so-called "6U" panel (6 Dzus uni
 
 While I'm here I can make any additional measurements I want.  In this case I grabbed the height and width of the buttons and diameters of the knobs on the dual-encoders.  Again, I want to emphasize that these measurements aren't _perfect_ -- but they're really close and almost certainly good enough for us to develop decent 3D models of the buttons and knobs.
 
+![image](https://github.com/user-attachments/assets/fe00a4da-9f90-4871-9e83-0f4f97a96047)
+Note that you can save the image with the measurements on it as a JPG.  That will be pretty handy later since you're NOT going to remember those measurements.  It can go in the organizational folder you created right after I told you to do that, right?  :-)
 
+**Side Note:  Terminology**  
+To me, the "panel" is the full package -- the faceplate, the PCB, the knobs, buttons, and switches, the microcontroller, an and all the other supporting bits like screws and brackets that hold everything together.  The first step of our process is to model the _faceplate _-- the thing that the knobs and switches stick out from and that has markings and text on it.  I may slip up from time to time and call the faceplate a "panel", but I'll try to be consistent.
+
+## Model the faceplate in your CAD tool
+### Some Background  
+Real aircraft faceplates are typically two-piece affairs -- a thin aluminum structural plate, about 1-2mm thick, topped with a 4-6mm thick "light plate" that allows the panel to be backlit.  We're approximating this by using a stack of two 3mm acrylic sheets.  We use two, rather than a single 6mm sheet because the two layers are not quite identical.  Glance at the panel we're modeling above and you'll see the top-most plate (what would be the light plate in a real aircraft) has cutouts for the Dzus fasteners.  The mounting holes are in the bottom plate; it doesn't have the same cutouts. In addition, real aircraft panels typically have a very small "reveal" between the top and bottom plates. This is term woodworkers will understand immediately, but it just means that there is a gap between the edge of the top plate and the bottom plate. "Small" in this case is only 0.8mm.  If you look at the picture above of the pedestal you'll see that there is an apparent gap between each of the avionics panels. That gap is only between the top plates.  There is no gap between the bottom plates -- they're flush with each other.  The top and bottom plates will ultimately be glued together to form the complete faceplate for our panel.  What is identical are the "cutouts" for the controls that will protrude above the faceplates.  The cutouts go through both the top and the bottom plate and need to be perfectly aligned with each other.
+
+### A Faceplate Template  
+I'm going to take some of the mystery out of sketching the panel by giving you a template you can use to make any panel between 5U and 25U tall. 
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/bd87fca9-656f-4c6e-b357-e723088af33d">
+
+This example shown is a 5U panel.  There are a number of interesting things to note about the sketch.  First, note that the faceplate is symmetrical along both the x and y axes.  If you sketch just the top-left quadrant of the panel, i.e., just this:
+
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/d7948de8-4f1d-4697-968e-59725c986772">
+
+...and then mirror that along the X-axis you get
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/32c610d6-12b1-40c1-96b2-d04c89a2fd96">
+
+...mirror again on the Y-axis and you have a complete faceplate sketch
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d043cdfd-8c1f-4001-8a9e-bba014b80142">
+
+The other interesting (and important!) thing of note is that only one dimension value needs to be changed to transform the sketch into the correct dimensions for any panel between 5U and 25U.  
+
+<img width="280" alt="image" src="https://github.com/user-attachments/assets/315be1c5-145e-4473-894b-fe42259c5b4a">
+
+The dimension in the red box determines the correct Dzus height.  Unless you're a Fusion user, the little 'fx:' prefix on the dimension value might be mysterious.  That simply indicates that the value is coming from an expression (like a formula in Excel).  The expression hiding behind the value is simply this:
+
+** `( Dzus_spacing / 2 ) * Dzus_height`
+
+where
+
+`Dzus_spacing` = 9.525 (a constant value)
+
+`Dzus_height` = a integer between 5 and 25 (the height of the faceplate in Dzus units)
 
