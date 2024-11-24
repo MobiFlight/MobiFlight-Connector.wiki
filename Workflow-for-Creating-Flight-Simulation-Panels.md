@@ -165,8 +165,9 @@ Let's have a look now at the sketch for the bottom plate.
 ###Bottom Plate.
 The bottom plate is nothing more than a rectangle with some holes in it for the mounting screws  
 
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/f058fbd1-9faf-4a4c-9be3-b954904cb220">  
-Fabrication note:  I'm using M4 cap screws as my faux-Dzus fasteners, hence the 4.5mm clearance hole on the bottom plate.  If you want to use a different screw or have a pile of money you don't know where to spend and want to use real Dzus rails and fasteners, adjust that dimension as needed.  
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/f058fbd1-9faf-4a4c-9be3-b954904cb220">    
+
+Fabrication note:  I'm using M4 cap screws as my faux-Dzus fasteners, hence the 4.5mm clearance hole on the bottom plate.  If you want to use a different screw or have a pile of money you don't know where to spend and want to use real Dzus rails and fasteners, adjust that dimension as needed.    
 
 I'll turn on the top plate sketch as well since that gives us a reference for where the outside edges of the bottom plate are (remember the dashed construction line on the top plate?), as well as a reference for where the mounting holes need to go.  
 
