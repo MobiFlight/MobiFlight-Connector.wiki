@@ -88,7 +88,7 @@ Any additional lines you draw after the first will be in green and a scaled dime
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/c86c32c8-5ec0-4e5c-873f-eb68612fe831">
 
-Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  The actual height value we'll use is whatever standard Dzus height measurement this is closes to.  Looking at a handy reference table:
+Of note, the measurements from the various image tools are not 100% accurate because they're very sensitive to the initial line you draw for the "known dimension"  The actual height value we'll use is whatever standard Dzus height measurement this is closest to.  Looking at a handy reference table:
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/e5eee1e4-f3b8-4278-9c54-dc4ebec870a9">
 
@@ -102,7 +102,7 @@ Note that you can save the image with the measurements on it as a JPG.  That wil
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/da1e1166-e7e2-4569-b84b-65e198dc8cd1">  
 
-` `  
+``  
 
 **Side Note:  Terminology**  
 To me, the "panel" is the full package -- the faceplate, the PCB, the knobs, buttons, and switches, the microcontroller, an and all the other supporting bits like screws and brackets that hold everything together.  The first step of our process is to model the _faceplate _-- the thing that the knobs and switches stick out from and that has markings and text on it.  I may slip up from time to time and call the faceplate a "panel", but I'll try to be consistent.
@@ -134,11 +134,13 @@ The other interesting (and important!) thing of note is that only one dimension 
 
 The dimension in the red box determines the correct Dzus height.  Unless you're a Fusion user, the little 'fx:' prefix on the dimension value might be mysterious.  That simply indicates that the value is coming from an expression (like a formula in Excel).  The expression hiding behind the value is simply this:
 
-** `( Dzus_spacing / 2 ) * Dzus_height`
+`( Dzus_spacing / 2 ) * Dzus_height`
 
 where
 
 `Dzus_spacing` = 9.525 (a constant value)
 
 `Dzus_height` = a integer between 5 and 25 (the height of the faceplate in Dzus units)
+
+If your CAD tool allows expressions you can use this formula on that dimension; if not, just use a calculator to get the dimension using the formula.  Note that the value you're calculating here is HALF of the actual panel height because it assumes you're using the mirroring technique described above.  If you want to just use the actual panel height don't do the "divide by two" thing in the formula (and double the width value from 73 to 146).  That said unless you want to repeat the cutout for the for the fasteners four times, I strongly encourage you to learn how to mirror parts of a sketch if you don't know how to do that already.  
 
