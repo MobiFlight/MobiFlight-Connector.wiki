@@ -181,8 +181,8 @@ When you use an expression instead of an absolute value for a dimension it let's
 
 That wraps up the sketch for the bottom plate.
 
-###The inevitable question
-Why, you're going to wonder at some point, is the template limited to 5U and above (25U isn't really an upper limit -- I've just never come across an avionics panel taller than that).  What about 2U, 3U, and 4U panels?  Do they exist?   Yes, there are panels that size, but if you try to use the formula above to make a 4U or smaller panel you'll see that the cutouts for the fasteners get smashed together.  That's because 2U, 3U, and 4U panels don't have four mounting holes -- they only have two.  
+###The inevitable question  
+Why, you're going to wonder at some point, is the template limited to 5U and above? (25U isn't really an upper limit -- I've just never come across an avionics panel taller than that.)  What about 2U, 3U, and 4U panels?  Do they exist?   Yes, there are panels that size, but if you try to use the formula above to make a 4U or smaller panel you'll see that the cutouts for the fasteners get smashed together.  That's because 2U, 3U, and 4U panels don't have four mounting holes -- they only have two.  
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/339a732f-ee79-4689-904d-0751c379b78a">
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/117fc4f7-2eb7-458a-a178-2f41316cedb2">
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/9bdc5b08-e79c-45aa-8b91-3c9c29bbe579">  
