@@ -44,6 +44,8 @@
 * [[Brightness of LCD displays with I2C]]
 * [[Using three-position switches]]
 * [[Transponder with one Rotary]]
+* [[Workflow for Creating Flight Simulation Panels ‐ Part 1]]
+
 
 ## MSFS2020
 * [[MSFS2020 RPN Tips and Tricks]]
