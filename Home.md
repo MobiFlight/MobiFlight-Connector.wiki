@@ -69,6 +69,8 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Key Matrix with standard MobiFlight and Multiplexers](Key-Matrix-with-standard-MobiFlight-and-Multiplexers)
 * [Adding lots of buttons with an input shift register](Adding-lots-of-buttons-with-an-input-shift-register)
 * [Controlling LEDs with an output shift register](Controlling-LEDs-with-an-output-shift-register)
+### Flight Sim Panel Construction
+* [[Workflow for Creating Flight Simulation Panels ‐ Part 1]]
 
 ### Other topics
 * [Playing-sounds-by-sending-keystrokes-to-AutoHotKey](Playing-sounds-by-sending-keystrokes-to-AutoHotKey)
