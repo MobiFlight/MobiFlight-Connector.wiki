@@ -41,7 +41,7 @@ Besides the panel itself you need to be able to reproduce the buttons and knobs 
 1. Import the PCB step file back into your CAD tool to verify component location against your faceplate model
 1. Iterate steps 5-10 as necessary to fine tune your faceplate cutouts and/or your PCB component locations.
 
-A full description of each step follows in two parts.  Part one will cover steps 1-6 which will get you through a file that can be used to fabricate the faceplate (either via laser cutting or a starting place for CNC-based cutting).   Part two will cover how to extend the CAD work done in steps 1-6 to help with PCB fabrication.  Part two will be added later.
+A full description of each step follows in two parts.  Part one will cover steps 1-7 which will get you through a file that can be used to fabricate the faceplate (either via laser cutting or a starting place for CNC-based cutting).   Part two will cover how to extend the CAD work done in steps 1-6 to help with PCB fabrication.  Part two will be added later.
 
 ## Detailed Workflow
 
