@@ -1,8 +1,6 @@
 # Using a WINWING FCU with MobiFlight
 
-1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  For MSFS2020, you will need Mobiflight version 10.3.0 or later. 
-
-  For use with MSFS2024, you will need the Beta version 10.4.0.1 or later. 
+1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  For MSFS2020, you will need Mobiflight version 10.3.0 or later.  For use with MSFS2024, you will need the Beta version 10.4.0.1 or later. 
 
 That's it! MobiFlight 10.3.0 or later has the support for the Winwing FCU already built in.  It will show the Winwing FCU as a joystick device in the available devices dropdown menus, when you create new input or output configs.  As any other external joystick, Mobiflight will not list the Winwing FCU in the Mobiflight Modules dialog window.  External joysticks are not Mobiflight Modules. 
 
