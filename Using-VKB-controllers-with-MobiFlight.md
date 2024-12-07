@@ -1,14 +1,11 @@
 # Using VKB controllers with MobiFlight
 
-VKB controller support is currently in beta. To get the current beta version, follow these steps:
-
-1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  You will need Mobiflight Beta 10.3.0.1 or later versions.
-2. Enable beta versions by going to `Extras` in the menu, selecting `Settings`, and checking the box next to `Yes, I would like to receive beta version upgrades`
-3. Restart MobiFlight to get prompted to install the beta version. Install it.
+To control LEDs on VKB controllers and get the best encoder experience, you need version 10.4 or newer of MobiFlight connector.
 
 ## TL;DR Quick Start
 
 If you have a standard VKB combo (e.g. any STECS version sold on the store, any GNX combo sold on the store, any single GNX module upgraded with HID controller), your LEDs are ready to go as soon as you are on the correct version of MobiFlight.
+Note: Controller configurations are currently designed for STECS with Mk1 grips (analog stick in the OTS position). If your STECS came with a Mk2 grip (analog stick in the MB1 position), download the [the Mk2 definition files](https://github.com/cbrauers/VKB-Mobiflight-Definer/releases/download/v0.2.0/MTGR_Mk2.zip) and place them in your Mobiflight/Joysticks folder.
 
 To enable responsive encoders, make sure you are running firmware 2.18.5 or later on your VKB controller. You can get the firmware images and update tools at https://www.vkbcontrollers.com/pages/downloads
 
@@ -20,6 +17,49 @@ On the next start of MobiFlight Connector, responsive encoders should be availab
 ## Sample config
 
 If you have a FSM.GA module with a GNX-HID controller installed, a great way to get started is with [this config file](https://flightsim.to/file/79589/vkb-fsm-ga-mobiflight-profile) by UntoldForce that turns the FSM.GA into a fully functional autopilot panel in Microsoft Flight Simulator (2020). Please make sure no in-game bindings are active and assign the orphaned FSM.GA to your own FSM.GA in MobiFlight Connector. No other VKB device benefits as much from responsive encoder support.
+
+## Custom device configs / My LEDs are not responding / I have no button names
+
+The number of module combinations in VKB's ecosystem are practically endless. While a large selection of pre-made profiles exists, it is impossible to prepare profiles for every combination that you might build. To help create config files for custom combos, you can use the [VKB/Mobiflight Definer Tool|https://github.com/cbrauers/VKB-Mobiflight-Definer/releases/latest]. Here is a quick overview on how to use it:
+
+![Controller selection](https://github.com/user-attachments/assets/495456b2-8aba-40f6-9630-82864252e501)
+
+Upon startup, you are presented with a list of controllers. Select the controller you want to create a definition file for by typing the number of your controller and pressing Enter.
+
+![Base selection](https://github.com/user-attachments/assets/96405f83-96fb-4482-a58e-7edcd0dabe69)
+
+Select the base unit of your controller by typing in the corresponding number and pressing Enter.
+Note that for Gladiator NXT, this also includes the grip, since the base button numbering adjusts to the connected grip upon autoconfig. Traditional NXT and EVO are distinguished because of button labelling, choose NXT if you have an En2 encoder, EVO if you have an Sw1 switch.
+For STECS, it also includes the ATEM, since that module becomes part of the base unit after installation.
+GNX module combos without attached joystick or throttle use the GNX-HID USB Controller.
+
+![Adding modules](https://github.com/user-attachments/assets/5ed9ce8a-0960-465b-ba37-e8a98b60102b)
+
+After selecting your base, you can add modules. Note that for optimum results, you should add modules in the same order that VKB's autoconfig detects them:
+On GNX-series bases (Gladiator NXT, Gladiator NXT EVO, GNX-HID USB controller), add GNX modules in the same order in which they appear in the list: First SEM, then THQ (with WW2 grip last, if used), then FSM.GA. If you have a STEM connected, add that after all GNX modules.
+On STECS bases, add STECS modules in the same order in which they appear in the list: Left grip, right grip, STEM. Add GNX modules, once again from top to bottom, after all STECS modules. This will make the following steps easier.
+Select each module and press Enter.
+
+You will be prompted for a button number. If you followed the order above correctly, the button number is usually correct, but just to be sure, you can use the VKBDevCfg test tab to double-check. If you need to edit the button number, enter the correct button number. Afterwards, press Enter.
+
+If your module has LEDs, you will be prompted for an LED number. If you followed the order above correctly, the LED number is usually correct. You can verify the LED number by looking at the devices Base entry next to LedsN under Global -> External -> External devices. You should not need to edit this if you have added devices in the correct order unless your stick has been configured manually. Press Enter to confirm.
+
+Repeat this process until all modules have been added.
+
+![Using VKBDevCfg to validate button mappings](https://github.com/user-attachments/assets/43602d16-9564-42dc-b945-ade29a07bc0b)
+
+In the above screenshot you can see a manual correction for the button ID using the tools provided by VKBdevCfg.
+
+Finally, select module 0 ("No additional modules") to complete setup. Follow the prompts to set up encoders if your combo includes them. Using this feature and mapping your encoders in Mobiflight will drastically improve your experience with using encoders.
+Once again, if you followed the above instructions on module order, the encoders will be assigned the correct IDs. You can verify encoder IDs using the [Encoder Visualizer](https://github.com/cbrauers/EncoderVisualizer/releases/latest) tool.
+
+![Encoder visualizer](https://github.com/user-attachments/assets/41cd43ad-fe14-4af4-bc80-ae6f1273f1dc)
+
+When you turn a physical encoder, the corresponding encoder on in the application will turn with it.
+
+After completing the configuration, the definition file will be created in the output folder. Copy it to the Mobiflight/Joysticks folder to be able to use your new combo in MobiFlight.
+
+Note that if you have done extensive remapping in VKBdevCfg or use a combination of STECS button modules not listed in the definer tool, you may need to edit your definition file manually. The sections below provide some background and technical details to help you adjust your config file.
 
 ## Fundamentals
 
