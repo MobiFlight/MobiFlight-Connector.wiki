@@ -8,6 +8,7 @@
 * [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
 * [[Verifying the WASM module installation and locating the MSFS2024 community folder]]
 * [[Using a Winwing FCU with MobiFlight]]
+* [[Using VKB controllers with MobiFlight]]
 
 ## User Interface
 * [[Providing logs from MobiFlight]]
