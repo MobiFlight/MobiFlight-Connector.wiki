@@ -36,13 +36,14 @@ GNX module combos without attached joystick or throttle use the GNX-HID USB Cont
 ![Adding modules](https://github.com/user-attachments/assets/5ed9ce8a-0960-465b-ba37-e8a98b60102b)
 
 After selecting your base, you can add modules. Note that for optimum results, you should add modules in the same order that VKB's autoconfig detects them:
-On GNX-series bases (Gladiator NXT, Gladiator NXT EVO, GNX-HID USB controller), add GNX modules in the same order in which they appear in the list: First SEM, then THQ (with WW2 grip last, if used), then FSM.GA. If you have a STEM connected, add that after all GNX modules.
-On STECS bases, add STECS modules in the same order in which they appear in the list: Left grip, right grip, STEM. Add GNX modules, once again from top to bottom, after all STECS modules. This will make the following steps easier.
+- On GNX-series bases (Gladiator NXT, Gladiator NXT EVO, GNX-HID USB controller), add GNX modules in the same order in which they appear in the list: First SEM, then THQ (with WW2 grip last, if used), then FSM.GA. If you have a STEM connected, add that after all GNX modules.
+- On STECS bases, add STECS modules in the same order in which they appear in the list: Left grip, right grip, STEM. Add GNX modules, once again from top to bottom, after all STECS modules. This will make the following steps easier.
 Select each module and press Enter.
 
 You will be prompted for a button number. If you followed the order above correctly, the button number is usually correct, but just to be sure, you can use the VKBDevCfg test tab to double-check. If you need to edit the button number, enter the correct button number. Afterwards, press Enter.
 
-If your module has LEDs, you will be prompted for an LED number. If you followed the order above correctly, the LED number is usually correct. You can verify the LED number by looking at the devices Base entry next to LedsN under Global -> External -> External devices. You should not need to edit this if you have added devices in the correct order unless your stick has been configured manually. Press Enter to confirm.
+If your module has LEDs, you will be prompted for an LED number. If you followed the order above correctly, the LED number is usually correct. You can verify the LED number by looking at the devices Base entry next to LedsN under 
+[Global -> External -> External devices](https://github.com/user-attachments/assets/bb35d50b-a454-477e-b01a-71fa9bcb0ea7). You should not need to edit this if you have added devices in the correct order unless your stick has been configured manually. Press Enter to confirm.
 
 Repeat this process until all modules have been added.
 
