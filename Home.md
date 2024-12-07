@@ -17,6 +17,7 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Verifying the WASM module installation and locating the MSFS2020 community folder]]
 * [[Verifying the WASM module installation and locating the MSFS2024 community folder]]
 * [[Using a Winwing FCU with MobiFlight]]
+* [[Using VKB controllers with MobiFlight]]
 
 ### MobiFlight Connector - User Interface
 * [Mobiflight Connector Main Window](Mobiflight-Connector-Main-Window)
