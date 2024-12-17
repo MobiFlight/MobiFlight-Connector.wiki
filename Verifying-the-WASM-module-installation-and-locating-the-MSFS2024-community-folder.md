@@ -1,8 +1,19 @@
 # Verifying the WASM module installation and locating MSFS 2024 community folder
 
-If MobiFlight isn't showing a green checkmark for the WASM module here are two things to do to verify it is installed correctly.
+If MobiFlight isn't showing a green checkmark for the WASM module here are some steps to take.
 
-## Verifying the WASM module installation in MSFS2024
+## Try re-installing the module
+
+> [!IMPORTANT]
+> MSFS2024 must be completely closed before installing the module.
+
+1. Make sure MSFS2024 is completely closed. It *must* be closed before installing the WASM module.
+2. Run MobiFlight and select _Extras_ > _Microsoft Flight Simulator_ > _Install WASM module_.
+3. After install is complete run MSFS2024 and see if the module is detected correctly.
+
+![image](https://github.com/user-attachments/assets/019cfd6d-9e9c-4d54-8c8a-895acf1a95ae)
+
+## Verify the WASM module installation is in the correct folder
 
 1. Run Microsoft Flight Simulator 2024
 2. Select _Marketplace_ from the main screen
@@ -26,7 +37,7 @@ The Community folder is opened in the file manager window, and within, you shoul
 ![image](https://github.com/user-attachments/assets/24060be7-340a-4966-9117-1ffb13895de5)
 
 
-## Verifying the WASM module installation in MSFS2024
+## Verify the WASM module installation in MSFS2024
 
 1. Run Microsoft Flight Simulator 2024
 2. Select _Settings_ from the main screen (the cogwheel icon on the top right corner of the screen)
