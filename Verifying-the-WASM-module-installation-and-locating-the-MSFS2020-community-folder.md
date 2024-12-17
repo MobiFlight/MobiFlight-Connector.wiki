@@ -1,6 +1,17 @@
 # Verifying the WASM module installation and locating the MSFS2020 community folder
 
-If MobiFlight isn't showing a green checkmark for the WASM module here are two things to do to verify it is installed correctly.
+If MobiFlight isn't showing a green checkmark for the WASM module here are some steps to take.
+
+## Try re-installing the module
+
+> [!IMPORTANT]
+> MSFS2020 must be completely closed before installing the module.
+
+1. Make sure MSFS2020 is completely closed. It *must* be closed before installing the WASM module.
+2. Run MobiFlight and select _Extras_ > _Microsoft Flight Simulator_ > _Install WASM module_.
+3. After install is complete run MSFS2020 and see if the module is detected correctly.
+
+![image](https://github.com/user-attachments/assets/019cfd6d-9e9c-4d54-8c8a-895acf1a95ae)
 
 ## Verifying the WASM module installation
 
