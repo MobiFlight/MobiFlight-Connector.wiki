@@ -79,6 +79,12 @@ If necessary, you can manually install the WASM module by copying it from the Mo
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/9524118/dc8478f4-f427-4256-b840-8e5d30fb34e7)
 
+
+## IF MSFS2024 WAS INSTALLED USING GAMEPASS ON PC
+The location of the Community Folder is
+
+C:\Users\YourUsername\AppData\Local\Packages\Microsoft.Limitless_8wekyb3d8bbwe\LocalCache\Packages\Community
+
 ## Disabling developer mode
 
 After doing either of the above steps you can disable developer mode by [following steps 1-4 above](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Verifying-the-WASM-module-installation-and-locating-the-MSFS2024-community-folder#verifying-the-wasm-module-installation-in-msfs2024-1), but setting _Developer Mode_ to _Off_ in step 4.
