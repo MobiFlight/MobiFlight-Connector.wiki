@@ -20,7 +20,7 @@ If you have a FSM.GA module with a GNX-HID controller installed, a great way to 
 
 ## Custom device configs / My LEDs are not responding / I have no button names
 
-The number of module combinations in VKB's ecosystem are practically endless. While a large selection of pre-made profiles exists, it is impossible to prepare profiles for every combination that you might build. To help create config files for custom combos, you can use the [VKB/Mobiflight Definer Tool|https://github.com/cbrauers/VKB-Mobiflight-Definer/releases/latest]. Here is a quick overview on how to use it:
+The number of module combinations in VKB's ecosystem are practically endless. While a large selection of pre-made profiles exists, it is impossible to prepare profiles for every combination that you might build. To help create config files for custom combos, you can use the [VKB/MobiFlight Definer Tool](https://github.com/cbrauers/VKB-Mobiflight-Definer/releases/latest). Here is a quick overview on how to use it:
 
 ![Controller selection](https://github.com/user-attachments/assets/495456b2-8aba-40f6-9630-82864252e501)
 
