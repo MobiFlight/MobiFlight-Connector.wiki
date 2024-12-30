@@ -35,8 +35,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * M20R Mooney Ovation Carenado
 * Focker F28
 * RJ Professional
-* FSLabs A321 [FSLabs Forum](https://forums.flightsimlabs.com/files/file/3638-profiles-for-winwing-fcu-efis-left-and-right/) (Account and bought plane necessary)
-
+* FSLabs A321
 
 #### X-Plane
 * Toliss A319, A320, A321, A340
