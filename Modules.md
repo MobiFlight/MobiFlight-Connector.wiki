@@ -7,7 +7,7 @@ There is a wide range of Arduino module types available on the market, but not a
 The following arduino modules are currently supported:
 
 * [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) (AT2560 chip) or compatible board
-* [Arduino Mega Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-1) (AT2560 chip) or compatible board
+* [Arduino Mega Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-usb-c) (AT2560 chip) or compatible board
 * [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) (AT328P chip) or compatible board
 * [Arduino Nano](https://docs.arduino.cc/hardware/nano) (AT328P chip) or compatible board
 * [Arduino Pro Micro](https://www.sparkfun.com/products/12640) (AT16U4 chip) or compatible board
