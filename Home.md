@@ -27,7 +27,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Sim Variables (for Output)](Sim-Variables-(for-Output))
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
-* [MobiFlight Connector Files Structure](MobiFlight-Connector-Files-Structure)
 * [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
 * [Modules Reset to factory default](Modules-Reset-to-factory-default)
 
