@@ -18,7 +18,6 @@ The menu bar contains the following items
 
 * **Extras**
   * ![The Extras menu](https://github.com/user-attachments/assets/e96429a5-c164-412f-a1a2-292f3bd5f872)
-  * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/669b6d3e-1bba-4e24-b3d5-87815daceb39)
   * **Hubhop** - Download latest presets to update the MSFS2020 events database
   * **Microsoft Flight Simulator** - Install the WASM module for Microsoft Flight Simulator and update legacy "events.txt" file.
   * **Copy logs to clipboard** - Copies the MobiFlight logs to the clipboard for easy sharing in Discord support discussions
@@ -36,7 +35,7 @@ The menu bar contains the following items
   * **Release notes** - Notes about the latest release
 
 ### Main toolbar
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/cf48451e-86cb-4eaf-a4d0-8b2f8a6dd223)
+![Main toolbar](https://github.com/user-attachments/assets/b6d83415-a1b6-49b7-bb6c-8d97bc6b8f6d)
 
 * **Save** - save the current configuration. It is enabled if there are changes made to the current configuration.
 * **Run** - executes the current configuration. It is only clickable if supported modules are recognized (MobiFlight Board or Arcaze) and your flight sim is running
@@ -52,7 +51,8 @@ The menu bar contains the following items
 * **Exit**- Closes the application. If there are still unsaved changes, you will see a message that informs you and gives you the possibility to first save your changes or discard them - as you like.
 
 ### Config view - "Output"
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/c3f6c674-a92c-45dd-93bd-f89c767a0643)
+
+<img width="730" alt="Output tab" src="https://github.com/user-attachments/assets/f8b9c095-48e2-4718-99b0-19a43b52b5cd" />
 
 The configuration list on the output tab shows you all entries of the currently loaded file (see file name in title bar).
 The config list items contain the following information:
@@ -74,7 +74,7 @@ The config list items contain the following information:
   * **Drag and Drop** As of Beta version 9.7.1.9, you can drag and drop output config lines to change their position in the list.
 
 ### Configuration list - Inputs
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/09ddcf00-6bf1-4d9a-a5ed-68110625143e)
+<img width="725" alt="Input tab" src="https://github.com/user-attachments/assets/0923d92a-4b82-4132-828a-96fe56b58d3f" />
 
 The configuration list on the inputs tab shows you all entries of the currently loaded file (see file name in title bar) concerning input configuration.
 The config list items contain the following information:
@@ -104,23 +104,23 @@ To change the actual order of the config items, you can drag 'n drop individual 
 ### Statusbar
 Found at the bottom left corner of the Mobiflight window.
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/30ff96c8-9e49-4e9a-8a2d-c15f39bbc04e)
+![Status bar](https://github.com/user-attachments/assets/1363e5b2-ca1c-4cb6-be7b-043513f71839)
 
-* **Modules -** shows the status of currently connected modules. You can click on a module to directly access the MobiFlight board settings dialog. 
-  * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/227e4928-5830-42f8-937e-6f4e29f9def4)
-  * yellow - No supported module has been found
-  * green - at least one supported module has been recognized on your PC
+* **Connected devices-** Shows the status of currently connected modules, joysticks, and MIDI devices. You can click on a module to directly access the MobiFlight board settings dialog.
+  * ![Connected devices menu open](https://github.com/user-attachments/assets/b9790acf-9baf-4cd8-a782-3be11f45c934)
+  * yellow - No supported module, joystick, or MIDI device found
+  * green - at least one supported module, joystick, or MIDI device has been recognized on your PC
 
 * **Sim Status**- indicates the status of your flight sim connection.
-  * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/7145e9db-67dc-4d5a-84e2-33b4883f6868)
+  * ![Sim status menu](https://github.com/user-attachments/assets/4a24bfc9-fd55-4d97-a9eb-9d6394006a9d)
   * yellow - There is no flight sim connection - Possible reasons: 
-    * your flightsimulator has not been started yet,
+    * your flight simulator has not been started yet,
     * your flight simulator has not started the connection interface (e.g. SimConnect, FSUIPC).
     * for SimConnect - the WASM module is not started, make sure it is installed correctly.
-  * green - MobiFlight is successfully connected to your flight sim.
+  * green - MobiFlight is successfully connected to your flight sim
 
 * **Aircraft profile status** - Indicates the currently loaded aircraft in the simulator
-  * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/0a6e4e91-b12f-4fd0-84b6-585d159592b1)
+  * ![Aircraft profile status menu](https://github.com/user-attachments/assets/17c1041e-eae0-4d47-aea3-e811bc03010c)
   * Green - The linked profile for the current aircraft in the simulator is loaded.
   * Link current config. Active when the current profile loaded in Mobiflight is not linked to the current aircraft loaded in the simulator. Pressing will link this profile to the current aircraft loaded.
   * Open linked config. Active if the current aircraft loaded in the simulator has a linked profile, not currently loaded.
@@ -128,7 +128,7 @@ Found at the bottom left corner of the Mobiflight window.
   * Auto-load linked config. Will automatically load the linked profile whenever the linked aircraft is loaded in the simulator.
 
 * **Status Info...** - Bottom right corner of the main Mobiflight window.  It indicates status of your execution mode
-  * ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/aca9cd7e-30fa-408e-bec6-4d1c57c40ab8)
+  * ![Status info section of status bar](https://github.com/user-attachments/assets/7a174c9d-f86a-4e66-9db0-e003b5ab4476)
   * "Status Info..." - The software is currently not in Run Mode. You stopped it or an have not yet started it. While not running, the FSUIPC values will and attached devices will not be updated.
   * "Running..." - Currently MobiFlight Connector is in "Run-Mode". Values are read from and written to FSUIPC, output and input devices are also updated.  Hint: As long as the little dots move around, the application is running fine. Should they stop to move it is likely that an error occured and the "Run mode" stopped or the application has to be restarted (latter case happens only very rarely).
   * **Hubhop last update** - NEW FEATURE The date shown next to the Hubhop logo is the date of the last event database update. 
