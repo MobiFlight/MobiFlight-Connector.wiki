@@ -1,6 +1,6 @@
 ## Main Window
 
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/01dafef8-0494-466f-8c5e-436936310adf)
+![The main MobiFlight window](https://github.com/user-attachments/assets/b0ba020c-8830-4b68-a390-2ea123433f60)
 
 ### Main menu
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/98cb37e5-23a3-46ad-bb5e-0d88d9f99d7c)
