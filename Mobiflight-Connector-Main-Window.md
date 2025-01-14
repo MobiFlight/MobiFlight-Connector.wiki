@@ -3,7 +3,8 @@
 ![The main MobiFlight window](https://github.com/user-attachments/assets/b0ba020c-8830-4b68-a390-2ea123433f60)
 
 ### Main menu
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/98cb37e5-23a3-46ad-bb5e-0d88d9f99d7c)
+
+<img width="730" alt="The main window menu bar" src="https://github.com/user-attachments/assets/b8291090-df7c-4211-b80b-5a88d2147178" />
 
 The menu bar contains the following items
 
