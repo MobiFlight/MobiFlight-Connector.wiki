@@ -207,7 +207,9 @@ You can open the Config Wizard with the following actions:
 * Use space bar when the focus is set on "..."-Button - e.g. after using the tab-key.
 
 ### "Sim Variable" Tab
-![](images/config-wizard/config-wizard-sim-variable-animated.gif)
+
+![Animated screenshot of the sim variable tab showing the four different variable types](https://github.com/user-attachments/assets/ef582aa0-5514-4b8b-acfb-ef4d374344a6)
+
 
 The "Sim Variable"-tab allows you to define how to read or access the data that you would like to use in your configuration. There are several options for reading data:
 
