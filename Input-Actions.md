@@ -1,9 +1,7 @@
-MobiFlight provides different options as Input Actions when a user triggers an Input Event, e.g. by pressing a button, turning an encoder or potentiometer.
-
-> With MobiFlight 9.4 you can now copy an input action from one tab to another
-<img src="images/input-action-copy-paste.png" align="center" width="400" />
+MobiFlight provides different options as Input Actions when a user triggers an input event, e.g. by pressing a button, turning an encoder or potentiometer.
 
 ## Input Events
+
 * Button - onPress
 * Button - onRelease
 * Encoder - on Left
@@ -12,33 +10,35 @@ MobiFlight provides different options as Input Actions when a user triggers an I
 * Encoder - on RightFast
 * Analog Input - onChange
 
-For these events, the following Input Actions are available:
+For these events, the following actions are available:
 
-## MSFS2020 - Custom Input
-> This input type only works for MSFS2020
+## Microsoft Flight Simulator
 
-<img src="images/input-action-wasm-input.png" align="center" width="400" />
+> [!TIP]
+> This is the preferred method of interacting with Microsoft Flight Simulator 2020 and 2024.
 
+![Screenshot of the Microsoft Flight Simulator action type](https://github.com/user-attachments/assets/9c6245a0-9bb9-4c7a-9175-e8d2191758c2)
 
-> This action requires the installation of the latest WASM module.
+The preset list contains thousands of known events for flight simulator. For popular aircraft chances are the event you want to trigger is in the dropdowns. Use the search box and dropdowns to find the one you need.
 
-You can provide the code in the text box that shall be executed by MobiFlight. The code can have a maximum length of 255 characters.
-There is no syntax check.
+To enter custom event code check the `Show Preset Code` option.
 
-You can use simple replacements, e.g. @ for the current input value (makes sense for the potentiometer), and you can reference placeholders defined for the config (on the config reference tabs). 
+You can use simple replacements such as @ for the current input value from an analog input (e.g. potentiometer), and you can reference placeholders defined for the config on the config reference tabs. [MSFS RPN expressions](https://docs.flightsimulator.com/html/Additional_Information/Reverse_Polish_Notation.htm) are also supported.
 
-**Expression syntax is not possible** to prevent conflicts with the code.
-## MobiFlight Variable
-<img src="images/input-action-mobiflight-variable.png" align="center" width="400" />
+## MobiFlight - variable
+
+![Screenshot of the MobiFlight - variable action type](https://github.com/user-attachments/assets/37f0b7b3-d320-4c36-b567-c00eb7670b3e)
 
 You can store values in MobiFlight variables when a user triggers an input event.
 
 ### Settings
+
 * Type - Number or String. Number stores value for variable as number; String stores value for variable as String.
 * Name - The name of the variable. There are no restriction or conventions. Names are case-senstive, e.g. "myVar" is not the same as "MYVAR" or "myvar"
 * Value - the value that you would like to store. You can use replacements, e.g. @ for the current input value (makes sense for the potentiometer), and you can reference placeholders defined for the config (on the config reference tabs). The value field also supports expressions.
 
-## Retrigger Switches
+## MobiFlight - Retrigger Switches
+
 <img src="images/input-action-mobiflight-retrigger-switches.png" align="center" width="400" />
 
 The retrigger input action allows you to send all current switch states from all connected boards to MobiFlight which will then execute all actions for these events.
@@ -46,9 +46,11 @@ This is helpful when your cockpit state and the state of your switches got out o
 
 ## FSUIPC - Offset
 
-> This input type requires FSUIPC and works for all simulators that have FSUIPC support (FSX, P3D)
+> [!IMPORTANT]
+> If you fly with Microsoft Flight Simulator 2020 or 2024 use the [Microsoft Flight Simulator](#microsoft-flight-simulator)
+> action type instead. For PMDG aircraft in MSFS see the [FSUIPC - PMDG - EventId](#fsuipc---pmdg-eventid) action type.
 
-> Some PMDG functions are only accessible through FSUIPC in MSFS2020
+This input type requires FSUIPC and works for all simulators that have FSUIPC support (FSX, P3D)
 
 <img src="images/input-action-fsuipc-offset.png" align="center" width="400" />
 
@@ -56,9 +58,9 @@ You can set a value of an FSUIPC offset. The options are very similiar to the on
 
 The main difference is, that you have the "value"-field where you specify the actual value that shall be written to the FSUIPC offset.
 You can reference the current value of the offset "$" and can use <a href="en/documentation/software.html#Expression-Engine">the expression engine syntax for complex calculations</a>.
-Have a look at the example configuration for default planes that ships with MobiFlight Connector to see how to configure different offsets like for COM and NAV avionics.
 
 ### Settings
+
 * Load preset - select a preset from the list and click `use`-button to load the values into the `base settings`
 * Base settings - the differnt values that describe a FSUIPC offset:
   * Offset
