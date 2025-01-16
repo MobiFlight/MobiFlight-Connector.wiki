@@ -252,11 +252,9 @@ Offset, Value Typeand Byte Size of an Offset are all provided in the FSUIPC docu
   Both PDFs are available in the freely available FSUIPC SDK and also normally ship with you FSUIPC installation files, see Peter Dowson's FSUIPC Website <a class=" external" title="http://www.schiratti.com/dowson.html" href="http://www.schiratti.com/dowson.html" rel="external nofollow" target="_blank">http://www.schiratti.com/dowson.html</a> for up-to-date links.
  
 #### X-Plane DataRef
-![](images/config-wizard/config-wizard-sim-variable-xplane-animated.gif)
 
-* **DatRef** - provide the path to the DataRef
-* **Transform** - like with other sim variables you can also transform the value using the expression syntax.
- 
+![Animated screenshot of the X-Plane DataRef sim variable option](https://github.com/user-attachments/assets/18b76959-e8f9-4049-bac8-8eb305ea3442)
+
 ### Modify Tab
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/34c3c5dd-24e1-44bf-aa06-c31515ca51bb)
