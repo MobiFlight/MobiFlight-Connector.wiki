@@ -24,7 +24,6 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [Input Actions](Input-Actions)
 * [Joystick Support](Joysticks)
 * [Midi Boards Support](Midi-Boards)
-* [Sim Variables (for Output)](Sim-Variables-(for-Output))
 * [Merging configuration files](Merging-configuration-files)
 * [Disabling specific COM ports](disabling-specific-com-ports)
 * [MobiFlight Connector How does it work](MobiFlight-Connector-How-does-it-work)
