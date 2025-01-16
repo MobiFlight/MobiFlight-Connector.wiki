@@ -25,6 +25,7 @@ The following are not supported but might have a very similar sounding name, so 
 * [Arduino Micro](https://store.arduino.cc/arduino-micro)
 * [Arduino Pro Mini](https://store.arduino.cc/usa/arduino-pro-mini)
 * [Arduino Leonardo](https://store.arduino.cc/arduino-leonardo-with-headers)
+* Arduino Pro Micro 8MHz
 * Any ESP32-based module
 * Any other Arduino module not on the list (see Supported Modules)
 
