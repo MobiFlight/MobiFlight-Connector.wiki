@@ -213,20 +213,23 @@ You can open the Config Wizard with the following actions:
 
 The "Sim Variable"-tab allows you to define how to read or access the data that you would like to use in your configuration. There are several options for reading data:
 
-#### SimConnect (MSFS2020)
-Preferred option to access data from the Microsoft Flight Simulator 2022. This connection type uses SimConnect and the MobiFlight WASM 
+#### SimConnect (MSFS)
+Preferred option to access data from the Microsoft Flight Simulator. This connection type uses SimConnect and the MobiFlight WASM 
 module. Make sure you have the WASM module installed correctly.
 
-![](images/config-wizard/config-wizard-sim-variable-simconnectanimated.gif)
+![Animated screenshot of the GEAR POSITION preset getting selected in the SimConnect (MSFS) tab](https://github.com/user-attachments/assets/dc8bcc02-a50c-4a12-b3dc-04457644886c)
 
 #### MobiFlight Variable
 You can read the values of your MobiFlight variables.
 
-![](images/config-wizard/config-wizard-sim-variable-mfvar-animated.gif)
+![Animated screenshot of the MobiFlight Variable sim variable option](https://github.com/user-attachments/assets/5ffba3d2-f70d-4a14-a93f-956ecb1ddc4f)
 
 #### FSUIPC Offset
   
-![](images/config-wizard/config-wizard-sim-variable-fsuipc-animated.gif)
+![Animated screenshot of the FSUIPC Offset sim variable option](https://github.com/user-attachments/assets/f3e92ccc-6f48-429c-97a8-40b60bead6ce)
+
+> [!IMPORTANT]> If you are using Microsoft Flight Simulator do not use FSUIPC offsets unless you are using a PMDG airplane. Use the
+> [#sim-variable-tab](sim variable) presets instead.
 
 * **Use preset** - You can use predefined Settings that come with the MobiFlight Connector. It is the easiest way to use FSUIPC Offsets. You load a preset by:
   * **Selecting the desired function**from the drop down list, you can type the beginning of an item to reduce the number of items in the list
