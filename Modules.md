@@ -44,11 +44,11 @@ Complete the following steps for a successful installation:
 
 After having uploaded the MobiFlight Firmware you can configure the module according to your needs. Go to "Extras" > "Settings" > "MobiFlight Modules" - or - click "MobiFlight Modules" on the toolbar.
 
-## Download driver for Windows
+## CH340G drivers
 
 Many of the Arduino clones use the CH340G chip for communication with the PC. These modules will not be automatically detected correctly by Windows and also won't show in MobiFlight. You will have to install the CH340 chipset drivers manually. Given the large number of clones using counterfeit CH340G chips it is best to [take some specific extra steps to install a known good driver](https://www.badcasserole.com/arduino-nano-with-ch340-chips-connection-issues/).
 
-## FTDI based chipsets
+## FTDI drivers
 
 If your Arduino is still not correctly detected by Windows and still doesn't show in MobiFlight, chances are that it is using a different chipset based on FTDI. You can verify by opening Device Manager and check the information for your board (it should show a yellow excalmation mark). The properties will likely mention FTDI in one of the sections.
 
