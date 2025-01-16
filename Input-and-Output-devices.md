@@ -27,7 +27,7 @@ Switches comes as momentary buttons (push button), latch buttons (they stay pres
 Encoders are important for building cockpits because many avionics use them.
 
 #### Device Settings
-<img src="images/input-type-encoder.png" width="400" />
+![Screenshot of the encoder device settings](https://github.com/user-attachments/assets/9ef01ef7-fbab-4b12-9a31-13a78f28eb94)
 
 **Pin Settings**
 * Left Pin
@@ -93,15 +93,19 @@ Input Shift Registers allow to increase the number of buttons. Read more informa
 * The name of the device (max 16 characters)
 
 #### Events
-Input Shift Registers support the the same events like a button.
+
+Input Shift Registers support the same events as buttons.
 
 #### Devices
+
 * SPI input shift register, e.g. 74HC165
 
 ### Input Multiplexer
-Multiplexer allow to increase the number of buttons.
+
+Multiplexer allow to increase the number of buttons. [Read more information about how to configure and use multiplexers with MobiFlight](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Beginner's-guide-to-input-multiplexers).
 
 #### Device Settings
+
 <img src="images/input-type-multiplexer.png" width="400" />
 
 **Pin Settings**
