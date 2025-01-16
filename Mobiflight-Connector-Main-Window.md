@@ -430,8 +430,10 @@ First you select the desired device by choosing the MobiFlight Board (module) an
 Depending on the type you will see different Input settings options.
 
 #### Type Button
+
 A button offers four separate action options or events.
-![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6ab788bc-914c-410a-9cfa-72cdf957849d)
+
+![Animated screenshot of selecting a button on press action](https://github.com/user-attachments/assets/3e9d794f-8fbd-403a-b4ce-5e1d4fddb5b4)
 
 * **On Press** - Is evaluated the moment the button is pressed
 * **On Release** - Is evaluated when the button is released, if the press time was less than the specified Long Release time
