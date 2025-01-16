@@ -21,6 +21,7 @@ MobiFlight treats Joystick similar to regular [MobiFlight Buttons](https://githu
 MobiFlight treats Joystick similar to regular MobiFlight [Analog Inputs](https://github.com/MobiFlight/MobiFlight-Connector/wiki/Input-and-Output-devices#analog-inputs). This means that you can assign any MobiFlight action to the "OnChange" event. You can reference the current axis reading as "@".
 
 ### Joystick Hat Switch
+
 MobiFlight treats a hat switch like 8 individual buttons, one button for each direction:
 * Up (↑)
 * Up Right (↗)
@@ -33,17 +34,14 @@ MobiFlight treats a hat switch like 8 individual buttons, one button for each di
 
 Each direction is available from the device drop down menu and you can assign individual actions for "OnPress" and "OnRelease". 
 
-## Honeycomb Bravo Support
-With the latest MobiFlight version you can also use the built in LEDs and lights of the Honeycomb Bravo Throttle Quadrant in your output configurations.
-The Bravo lights behave similar to the regular MobiFlight outputs. Bravo lights only support `On` or `Off` and not PWM signals.
+## Joystick outputs
 
-If you have a Bravo Throttle connected before starting MobiFlight you can use it in your output configs:
+MobiFlight supports joysticks as output devices for some joysticks, such as the Honeycomb Bravo Throttle Quadrant.
 
 <img width="759" alt="image" src="https://user-images.githubusercontent.com/86157512/193905678-f072df2a-be27-43fb-8c04-e283931c9f1b.png">
 
-You can select the LED status lights from the list with meaningful names:
+Joysticks with output device support will show as modules in the output config dialog, usually with meaningful names for the LEDs:
 
 <img width="470" alt="image" src="https://user-images.githubusercontent.com/86157512/193905741-544349d9-ddb3-4fb3-b43f-430ce8ea9ac4.png">
 
 Value greater than 0 are always converted to 1.
-
