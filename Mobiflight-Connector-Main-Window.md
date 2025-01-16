@@ -230,7 +230,7 @@ You can read the values of your MobiFlight variables.
 
 > [!IMPORTANT]
 > If you are using Microsoft Flight Simulator do not use FSUIPC offsets unless you are using a PMDG airplane. Use the
-> [#sim-variable-tab](sim variable) presets instead.
+> [sim variable presets](#sim-variable-tab) instead.
 
 * **Use preset** - You can use predefined Settings that come with the MobiFlight Connector. It is the easiest way to use FSUIPC Offsets. You load a preset by:
   * **Selecting the desired function**from the drop down list, you can type the beginning of an item to reduce the number of items in the list
