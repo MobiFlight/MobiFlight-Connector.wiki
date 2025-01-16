@@ -14,7 +14,7 @@ The following modules are currently supported:
 * [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) (RP2040 chip) or compatible board.
 
 > [!WARNING]
-> Many inexpensive Arduino boards use the CH340G chip for serial communication with the PC and counterfeit chips are rampant. If you purchase one
+> Many inexpensive Arduino boards use the CH340G chip for serial communication with the PC and counterfeit chips are common. If you purchase one
 > of these devices be aware you will need to [follow some additional steps](https://www.badcasserole.com/arduino-nano-with-ch340-chips-connection-issues/) to use them with MobiFlight.
 
 ### Not supported modules
@@ -30,14 +30,14 @@ The following are not supported but might have a very similar sounding name, so 
 
 ## Installation
 
-> Connect, install arduino driver, start Mobiflight Connector, Upload Mobiflight Firmware, use it - it's so easy!
+> Connect, install Arduino driver, start MobiFlight Connector, upload Mobiflight Firmware, use it - it's so easy!
 
 Complete the following steps for a successful installation:
 
-* Connect the Arduino Board via an USB cable - directly at the PC or preferrably on your USB Hub with external power supply
-* If it is your first arduino board, you have to install the Driver for Windows so that the board is recognized.
+* Connect the Arduino Board via an USB cable - directly at the PC or preferably on your USB Hub with external power supply
+* If it is your first Arduino board, you have to install the Driver for Windows so that the board is recognized.
 * Now start MobiFlight Connector
-* The arduino board will be detected as a compatible board
+* The Arduino board will be detected as a compatible board
 * Upload the MobiFlight Firmware to your Arduino board with the built-in Upload function of Mobiflight Connector
 * Congratulations! - You now have your own MobiFlight Board
 
@@ -45,21 +45,10 @@ After having uploaded the MobiFlight Firmware you can configure the module accor
 
 ## Download driver for Windows
 
-> For Windows 10, the generic Arduino Uno & Mega Driver is already inculded and your Arduino should be detected correctly.
-CH-340 based chipsets
+Many of the Arduino clones use the CH340G chip for communication with the PC. These modules will not be automatically detected correctly by Windows and also won't show in MobiFlight. You will have to install the CH340 chipset drivers manually. Given the large number of clones using counterfeit CH340G chips it is best to [take some specific extra steps to install a known good driver](https://www.badcasserole.com/arduino-nano-with-ch340-chips-connection-issues/).
 
-Many of the Arduino Mega clones these days come with a different chipset, namely CH-340. These modules will not be automatically detected correctly by Windows and also won't show in MobiFlight. You will have to install the CH-340 chipset drivers manually.
+## FTDI based chipsets
 
-So, if you have a CH-340 based Arduino, [follow the tutorial for the CH-340 driver installation on the SparkFun website](https://learn.sparkfun.com/tutorials/how-to-install-ch340-drivers/all).
-FTDI based chipsets
+If your Arduino is still not correctly detected by Windows and still doesn't show in MobiFlight, chances are that it is using a different chipset based on FTDI. You can verify by opening Device Manager and check the information for your board (it should show a yellow excalmation mark). The properties will likely mention FTDI in one of the sections.
 
-If your Arduino is still not correctly detected by Windows and still doesn't show in MobiFlight, chances are that it is using a different chipset based on FTDI. You can verify by opening Device Manager, and check the information for your board (it should show a yellow excalmation mark). The properties will likely mention FTDI in one of the sections.
-
-So if you have a FTDI chipset based Arduino, [follow the tutorial for the FTDI driver installation on the SparkFun website.](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all)
-Older Windows Versions
-
-First of all, consider upgrading your older windows version to Win10. If you still have to stick to your older version, the necessary driver is part of the Arduino Software which you can [download at Arduino.cc-page directly](http://arduino.cc/en/Main/Software) werden.
-
-The installation of the driver is also documented on the [official arduino website](http://arduino.cc/de/Guide/Windows#toc4)
-
-Again, do yourself a favor and consider upgrading your Windows installation as soon as possible.
+If you have a FTDI-based Arduino, [follow the tutorial for the FTDI driver installation on the SparkFun website.](https://learn.sparkfun.com/tutorials/how-to-install-ftdi-drivers/all)
