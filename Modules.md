@@ -4,19 +4,18 @@ There is a wide range of Arduino module types available on the market, but not a
 
 ### Supported modules
 
-The following arduino modules are currently supported:
+The following modules are currently supported:
 
-* [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) (AT2560 chip) or compatible board
-* [Arduino Mega 2560 Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-usb-c) (AT2560 chip) or compatible board
-* [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) (AT328P chip) or compatible board
-* [Arduino Nano](https://docs.arduino.cc/hardware/nano) (AT328P chip) or compatible board
-* [Arduino Pro Micro](https://www.sparkfun.com/products/12640) (AT16U4 chip) or compatible board
-* [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) (RP2040 chip) or compatible board
+* [Arduino Mega 2560 R3](http://arduino.cc/de/Main/ArduinoBoardMega2560) (AT2560 chip) or compatible board.
+* [Arduino Mega 2560 Pro Mini](https://shop.mobiflight.com/product/arduino-mega-2560-pro-mini-usb-c) (AT2560 chip) or compatible board.
+* [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) (AT328P chip) or compatible board.
+* [Arduino Nano](https://docs.arduino.cc/hardware/nano) (AT328P chip) or compatible board.
+* [Arduino Pro Micro 16MHz](https://www.sparkfun.com/products/12640) (AT16U4 chip) or compatible board. Only the 16MHz variant is supported. Do not buy the 8MHz version.
+* [Raspberry Pi Pico](https://www.raspberrypi.com/products/raspberry-pi-pico/) (RP2040 chip) or compatible board.
 
-> Most clones work flawlessly. If your module is not detected by MobiFlight, it might have a new Vendor ID (VID) and Product ID (PID) which is not recognized, yet. Please report this in the forum.
-### Experimental modules
-
-* Raspberry Pi Pico (MobiFlight 9.7)
+> [!WARNING]
+> Many inexpensive Arduino boards use the CH340G chip for serial communication with the PC and counterfeit chips are rampant. If you purchase one
+> of these devices be aware you will need to [follow some additional steps](https://www.badcasserole.com/arduino-nano-with-ch340-chips-connection-issues/) to use them with MobiFlight.
 
 ### Not supported modules
 
@@ -26,7 +25,8 @@ The following are not supported but might have a very similar sounding name, so 
 * [Arduino Micro](https://store.arduino.cc/arduino-micro)
 * [Arduino Pro Mini](https://store.arduino.cc/usa/arduino-pro-mini)
 * [Arduino Leonardo](https://store.arduino.cc/arduino-leonardo-with-headers)
-* any other Arduino module not on the list (see Supported Modules)
+* Any ESP32-based module
+* Any other Arduino module not on the list (see Supported Modules)
 
 ## Installation
 
