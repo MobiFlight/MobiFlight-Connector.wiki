@@ -54,7 +54,7 @@ MobiFlight Pin | 74HC165 input | 74HC165 pin
 
 # Connecting multiple chips in series
 
-MobiFlight supports up to four 74HC165 chips connected in parallel. When wiring the chips, it is important to wire them so the right most chip in the series is the one connected to the Arduino's data input line. The clock and latch pins are shared across all chips.
+MobiFlight supports up to four 74HC165 chips connected in series. When wiring the chips, it is important to wire them so the right most chip in the series is the one connected to the Arduino's data input line. The clock and latch pins are shared across all chips.
 
 <img width="954" alt="Chained input shifters" src="https://user-images.githubusercontent.com/9524118/148668026-f78060b7-bad8-4dd8-b655-0b5956b1d041.png">
 
