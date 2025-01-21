@@ -66,8 +66,7 @@
 <p>Toggle the state of the parking brake - you'll see the LED turning on and off accordingly!</p>
 <h3>Congratulations!</h3>
 <p>Hey, you got it right - the first experiment with the MobiFlight solution has been successful! Try out other configurations or head over to the next tutorial, where you connect a button to toggle the state of the parking brake.</p>
-<p>Tell us in the <a href="forum.html">Forum</a> about your progress and your projects!</p>
-<p>If you have trouble with this tutorial, start from the beginning again or ask for help on the <a href="forum.html">forum</a> also - the MobiFlight community will try to help you.</p>
+
 <p></p>
 </div>
 
