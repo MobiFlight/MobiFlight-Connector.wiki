@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/stepper-motor/) to learn how to use stepper motors with MobiFlight.
+
 MobiFlight supports both stepper driver electronics with a separate power supply, and also direct connection of very small (mostly automotive gauge) stepper motors connected directly to the arduino pins. For heavier steppers there are options like the TB6000 controller that on its own end has some flexibility on how it can be connected with differemt types of electronics.
 
 ![image](https://user-images.githubusercontent.com/2587818/218672377-62120e83-fd06-4b12-b1e4-6aa9768fcb3a.png)
