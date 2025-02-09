@@ -1,4 +1,5 @@
-# How to provide logs from MobiFlight
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/sharing-logs/) for steps to provide logs.
 
 ## Step 1: Enable logging
 
