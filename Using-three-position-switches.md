@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/button-switch/) to learn how to use switches with MobiFlight.
+
 Three position switches are common in flight simulation.  You can see them used in an aircraft for landing lights switches, panel lights brightness switches, APU Start switches and many other places.  There are several different types of three position switches that can be used in Mobiflight.  
 
 1. **ON-OFF-ON SPDT with three terminals**.  This is by far, the most common and simple type to use.  The two end terminals are connected to the middle common terminal depending on whether the switch is in up or down position, with nothing connected while the switch is in the middle position.  
