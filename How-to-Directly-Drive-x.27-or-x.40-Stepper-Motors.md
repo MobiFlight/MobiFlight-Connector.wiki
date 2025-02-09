@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/stepper-motor/) to learn how to use stepper motors with MobiFlight.
+
 For this tutorial, you need the following components
 * MobiFlight Connector
 * MobiFlight Compatible Arduino with the newest MobiFlight Firmware
