@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/multiplexer/) to learn how to use multiplexers with MobiFlight.
+
 ## What is the purpose of multiplexers in MobiFlight?
 
 In MobiFlight, multiplexers are _currently_ used as **multipliers** of **digital inputs**.
