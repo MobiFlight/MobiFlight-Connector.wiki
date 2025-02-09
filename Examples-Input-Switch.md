@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/button-switch/) to learn how to use switches with MobiFlight.
+
 <div class="col-md-8 col-xs-12">
 <div class="ce_text">
 
