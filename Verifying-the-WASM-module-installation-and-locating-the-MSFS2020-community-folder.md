@@ -1,5 +1,3 @@
-# Verifying the WASM module installation and locating the MSFS2020 community folder
-
 > [!WARNING]
 > This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/wasm-module/) for step-by-step instructions.
 
