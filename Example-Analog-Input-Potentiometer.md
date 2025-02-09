@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/potentiometer/) to learn how to use potentiometers and other analog inputs with MobiFlight.
+
 # Analog Input Potentiometer
 A potentiometer is a manually adjustable variable resistor with 3 terminals. Two of the terminals are connected to the opposite ends of a resistive element, and the third terminal connects to a sliding contact, called a wiper, moving over the resistive element.  MobiFlight 8.3.0 introduced support for analog input (potentiometers).  This allows us to use potentiometers to send axis type inputs to the simulator like flaps, elevator, rudder, aileron, trims, throttle, sound volume controls, lighting brightness controls, etc.  
 
