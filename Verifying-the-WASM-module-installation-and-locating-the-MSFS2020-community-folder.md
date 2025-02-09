@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!CAUTION]
 > This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/wasm-module/) for step-by-step instructions.
 
 If MobiFlight isn't showing a green checkmark for the WASM module here are some steps to take.
