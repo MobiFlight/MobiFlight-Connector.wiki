@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/stepper-motor/) to learn how to use stepper motors with MobiFlight.
+
 <div class="col-md-8 col-xs-12">
 <div class="ce_text">
 
