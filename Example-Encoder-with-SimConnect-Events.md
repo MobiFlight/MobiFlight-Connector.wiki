@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/encoder/) to learn how to use encoders with MobiFlight.
+
 ## How to setup an encoder with SimConnect events in Mobiflight
 
 A digital rotary encoder or simply "encoder" is used quite often in building simulator panels.  For example, encoders are very often used in autopilot panels for the knobs to control the settings for altitude, heading, speed and vertical speed.  They can be used in substitution of potentiometers in controlling the cabin and panel light dimmers and also in radio panels to tune the COM and NAV frequencies.
