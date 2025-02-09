@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/seven-segment-display/) to learn how to use 7-segment displays with MobiFlight.
+
 These are similar to the widely available 7segment modules. but with two differences:
 
 - There is no reverse voltage protection diode, so there is no voltage drop, if you chain the power as well, but of course if you accidentally connect the power wires backwards, you will likely destroy the MAX7219 chip.
