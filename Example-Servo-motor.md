@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/servo/) to learn how to use servos with MobiFlight.
+
 <div class="col-md-8 col-xs-12">
 <div class="ce_text">
 
