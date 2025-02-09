@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This tutorial is obsolete. See the [updated documentation](https://docs.mobiflight.com/devices/seven-segment-display/) to learn how to use 7-segment displays with MobiFlight.
+
 ### Setting up 7-Segment LED modules with Mobiflight and SimConnect Events
 
 The type of 7-segment LED modules supported in Mobiflight is the MAX7219 chip.  MAX7219 is an integrated serial input/output common-cathode display driver that is very popular for arduino projects with each chip capable of driving up to eight digits.  A commonly found package in all the online stores is the one using this chip with eight numeric display blocks.  These complete modules are used often to display numeric information in simulator panels such as speed, or heading settings in an autopilot or the barometric pressure setting for the altimeter.
