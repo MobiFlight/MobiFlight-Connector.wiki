@@ -10,6 +10,8 @@ Also be aware that in order for FSUIPC7 to be able to read the data from PMDG, y
 
 ![image](https://github.com/MobiFlight/MobiFlight-Connector/assets/86563553/6c1b2a39-3575-479f-86cf-38c0229c9fdc)
 
+Please make sure there is a blank line after the [SDK] section at the end of the file. 
+
 **LIST OF EVENTS (will be updated as necessary)**
 
 1. Overhead Electrical panel Meter Display top line: Offset 0x64BC char(13) 
