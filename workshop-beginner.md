@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/workshops/) for information on building the beginner workshop project.
+
 # Workshop - Beginner
 The workshop is aimed at everyone who would like to try out building their first device with MobiFlight for enhancing their flight simulation experience.
 
