@@ -1,5 +1,5 @@
-> [!NOTE]  
-> MobiFlight versions 10 and above contain built-in support for blink modifier for outputs
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/modifiers/blink/) for information on using the blink modifier in MobiFlight.
 
 # How to Create a Blinking LED Using Mobiflight and WASM Module
 
