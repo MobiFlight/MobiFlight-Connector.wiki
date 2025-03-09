@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is no longer maintained. For current information see the [MobiFlight documentation website](https://docs.mobiflight.com/).
+
 This open source project integrates standard hardware with your flight simulator - MobiFlight allows you to build your individual cockpit in a fast, cheap and super-flexible way!
 
 ## How to get started
