@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/midi-devices/) for information on using MIDI devices with MobiFlight.
+
 # Content
 MobiFlight currently contains ready to use configurations for the following MIDI boards:
 - [Settings](#settings)
