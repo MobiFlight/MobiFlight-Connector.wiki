@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/workshops/) for information on building the advanced workshop project.
+
 # Workshop - Advanced
 The workshop is aimed at everyone who would like to try out building their first device with MobiFlight for enhancing their flight simulation experience. For the configuration, advanced MobiFlight techniques and concepts are demonstrated. Prior experience is beneficial, but not necessarily required.
 
