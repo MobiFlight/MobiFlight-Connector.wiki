@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/devices/) for information on devices supported by MobiFlight.
+
 The following device types are currently supported by the MobiFlight firmware:
 
   * [Input devices](#input-devices) 
