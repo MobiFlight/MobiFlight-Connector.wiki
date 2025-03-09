@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/solving-flashing-errors/) for information on troubleshooting firmware issues with MobiFlight.
+
 ### Arduino board is not recognized by MFConnector correctly
 
 If you are having problems getting Mobiflight to recognize your supported board for the first time, and the firmware upload fails, here is what you need to do.
