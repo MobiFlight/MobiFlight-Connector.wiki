@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 26.12.2024.
+### Current available profiles. Last update 14.03.2025.
 
 #### MSFS
 * Fenix A319/A320/A321
@@ -36,6 +36,8 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Focker F28
 * RJ Professional
 * FSLabs A321
+* iniBuilds A350
+* Boeing 747
 
 #### X-Plane
 * Toliss A319, A320, A321, A340
