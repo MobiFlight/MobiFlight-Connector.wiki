@@ -5,7 +5,7 @@
 
 Python is the external MobiFlight scripting language, e.g. needed to connect custom aircraft APIs to the WinWing CDUs.
 
-**Required Python environment:**
+**Required Python environment (all 3 are checked by MobiFlight):**
 - Minimum installed Python version: `v3.10`
 - Python path is set in the windows PATH system variable.
 - Installed Python packages: `websockets, gql, SimConnect`
