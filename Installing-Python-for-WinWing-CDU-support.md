@@ -1,5 +1,5 @@
 > [!NOTE]  
-> **For current beta 10.5.2.3**
+> **For current BETA 10.5.2.3**
 > * There is an issue with the WinWing PFP3N, a line might be missing. A fix is in the works.
 > * Using multiple MCDU or PFP3N at the some time does not work correctly at the moment. You can disable CDUs in Settings->Peripherals.
 
