@@ -1,6 +1,6 @@
 ## This is an experiment, 3D printer boards are not officially supported by MobiFlight. 
 
-Many especially older 3d printer mainboards are based on the Arduino Mega 2560, and some setups even had a "3d printer shield" - an add-on board that plugged on top of a regular Arduino Mega and contained additional electronics to drive the stepper motors heaters, fans and other electronics. You can find a lot of RAMPS 1.4 + various stepper driver bundles on Aliexpress etc.
+Many especially older 3d printer mainboards are based on the Arduino Mega 2560, and some setups even had a "3d printer shield" - an add-on board that plugged on top of a regular Arduino Mega and contained additional electronics to drive the stepper motors heaters, fans and other electronics. You can find a lot of [RAMPS 1.4](https://reprap.org/wiki/RAMPS_1.4) + various stepper driver bundles on Aliexpress etc.
 
 **Naturally you should know your way around electronics to do something like this**, what each of the outputs and inputs on a 3D printer expect and how they work, and also understand that I am not an expert, so anything in this document is what I have tried, but it might well be wrong too. So use this information at your own risk, of course.
 
