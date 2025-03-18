@@ -1,7 +1,7 @@
 > [!NOTE]  
-> **For current BETA 10.5.2.3**
-> * There is an issue with the WinWing PFP3N, a line might be missing. A fix is in the works.
-> * Using multiple MCDU or PFP3N at the some time does not work correctly at the moment. You can disable CDUs in Settings->Peripherals.
+> **For current BETA 10.5.2.4**
+> * Do not run SimAppPro in parallel, and after using SimAppPro reconnect device to USB port.
+> * Be aware, only default font is supported.
 
 Python is the external MobiFlight scripting language, e.g. needed to connect custom aircraft APIs to the WinWing CDUs.
 
