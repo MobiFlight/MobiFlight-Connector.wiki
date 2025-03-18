@@ -1,5 +1,5 @@
 > [!NOTE]  
-> **For current BETA 10.5.2.4**
+> **Remarks WinWing CDUs for current BETA 10.5.2.4**
 > * Do not run SimAppPro in parallel, and after using SimAppPro reconnect device to USB port.
 > * Be aware, only default font is supported.
 
