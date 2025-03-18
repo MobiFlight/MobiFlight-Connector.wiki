@@ -4,7 +4,7 @@ Many especially older 3d printer mainboards are based on the Arduino Mega 2560, 
 
 **Naturally you should know your way around electronics to do something like this**, what each of the outputs and inputs on a 3D printer expect and how they work, and also understand that I am not an expert, so anything in this document is what I have tried, but it might well be wrong too. So use this information at your own risk, of course.
 
-I happened to have a spare Velleman K8400 board that flashed with Mobiflight without problems, as it is very much an Arduino Mega 2560.
+I happened to have a spare Velleman K8400 board that flashed with Mobiflight without problems, as it is very much an Arduino Mega 2560 + RAMPS shield, but it is just a combined design that has everything in on one custom circuit board.
 
 ![image](https://user-images.githubusercontent.com/2587818/182562966-22ce9cb9-2070-46f7-b8ff-6ed17b6bbf9f.png)
 
