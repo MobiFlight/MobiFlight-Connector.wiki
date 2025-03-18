@@ -1,6 +1,6 @@
 > [!NOTE]  
 > **Remarks WinWing CDUs for current BETA 10.5.2.4**
-> * Do not run SimAppPro in parallel, and after using SimAppPro reconnect device to USB port.
+> * Do not run SimAppPro in parallel. After using SimAppPro unplug and replug device to USB port.
 > * Be aware, only default font is supported.
 > * [Supported Aircraft](https://github.com/MobiFlight/MobiFlight-Connector/wiki/WinWing-CDU-supported-aircraft)
 
