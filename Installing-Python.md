@@ -2,6 +2,7 @@
 > **Remarks WinWing CDUs for current BETA 10.5.2.4**
 > * Do not run SimAppPro in parallel, and after using SimAppPro reconnect device to USB port.
 > * Be aware, only default font is supported.
+> * [Supported Aircraft](https://github.com/MobiFlight/MobiFlight-Connector/wiki/WinWing-CDU-supported-aircraft)
 
 Python is the external MobiFlight scripting language, e.g. needed to connect custom aircraft APIs to the WinWing CDUs.
 
