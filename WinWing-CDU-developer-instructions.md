@@ -40,7 +40,7 @@ Color identifiers:
 
 Special chars:
 --------------------
-For the special chars like <- or -> use the unicode syntax. For example in python:
+For special chars like <- or -> use the unicode syntax. For example in python:
 
 ```
 '\u2610'  # ballot box
