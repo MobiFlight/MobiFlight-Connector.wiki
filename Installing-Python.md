@@ -21,12 +21,12 @@ Python is the external MobiFlight scripting language, e.g. needed to connect cus
 ```
 pip install websockets gql simconnect
 ```
-For websockets at least v14.0 is required. A package can be updated with:
-```
-pip install websockets --upgrade
-```
-To list the installed packages and versions:
+List and check all installed packages and versions with:
 ```
 pip freeze
+```
+Minimum required version for websockets is v14.0. If list shows lower version, update with:
+```
+pip install websockets --upgrade
 ```
 
