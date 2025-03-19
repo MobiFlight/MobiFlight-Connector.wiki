@@ -2,7 +2,7 @@ Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
 
-### Current available profiles. Last update 14.03.2025.
+### Current available FCU profiles. Last update 19.03.2025.
 
 #### MSFS
 * Fenix A319/A320/A321
@@ -49,6 +49,7 @@ Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search fo
 * Rotate MD-11F
 * Zibo 738 
 * iniBuilds A300, A310, Beluga
+* Riviere A220
 
 #### P3D
 * FSLabs A32x on [Github](https://github.com/mjburn0428/WinWing-FCU-Profiles)
