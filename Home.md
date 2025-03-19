@@ -137,3 +137,4 @@ The Github Wiki is a new place where we are starting to collect more up-to-date 
 * [[Winwing current MobiFlight profiles overview]]
 * [[Installing Python]]
 * [[WinWing CDU supported aircraft]]
+* [[WinWing CDU developer instructions]]
