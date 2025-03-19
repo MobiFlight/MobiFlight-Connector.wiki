@@ -4,7 +4,7 @@ For each supported plane a python script will be shipped with MobiFlight. The py
 
 The currently provided scripts can be found in the MobiFlight installation folder in `\Scripts\Winwing`. For example `\Scripts\Winwing\fenix_winwing_cdu.py`
 
-Please try to minimize the use of extra python packages. Use the same packages as already used in other existing scripts. For example "websockets" or "gql" in fenix example.
+Please try to minimize the use of extra python packages. Use the same packages as already used in other existing scripts. For example "websockets" or "gql" in fenix example. Also put everything in one python file.
 
 MobiFlight websocket Interface:
 ------------------------
