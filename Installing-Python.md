@@ -17,7 +17,7 @@ Python is the external MobiFlight scripting language, e.g. needed to connect cus
 
 ![python_installer](https://github.com/user-attachments/assets/785c9710-e582-4d82-93cc-f20de156dc8f)
 
-### 2. Install the following Python packages via command line. `C:\>`
+### 2. Install the following Python packages via command line. `C:\>FolderDoesNotMatter\`
 (It does not matter in which folder you are, just execute on the command line.)
 ```
 pip install websockets gql simconnect
