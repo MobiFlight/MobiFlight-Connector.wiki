@@ -1,5 +1,5 @@
 > [!CAUTION]
-> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/joysticks/) for information on using joysticks with MobiFlight.
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/game-controllers/) for information on using joysticks with MobiFlight.
 
 MobiFlight can also work with your Joysticks and you can assign MobiFlight actions to buttons, axis and hat switches. For the Honeycomb Bravo you can also assign the lights as Output Configs.
 
