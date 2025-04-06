@@ -1,4 +1,5 @@
-
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/game-controllers/winwing/winwing-cdu/) for information on using WINWING CDU devices with MobiFlight.
 
 | Platform | Aircraft    | Supported configurations | Comment                     |
 |----------|-------------|--------------------------|-----------------------------|
