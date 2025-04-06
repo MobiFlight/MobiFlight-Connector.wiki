@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/game-controllers/winwing/) for information on using WINWING devices with MobiFlight.
+
 Profiles for MSFS can be found on https://flightsim.to/. Just search for winwing.
 
 Profiles for X-Plane can be found on https://forums.x-plane.org/. Just search for winwing.
