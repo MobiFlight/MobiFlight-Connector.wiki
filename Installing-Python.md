@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/installing-python/) for information on installing Python for use with MobiFlight.
+
 > [!NOTE]  
 > **Remarks WinWing CDUs for current BETA 10.5.2.4**
 > * Do not run SimAppPro in parallel. After using SimAppPro unplug and replug device to USB port.
