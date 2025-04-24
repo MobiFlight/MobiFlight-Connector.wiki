@@ -1,12 +1,5 @@
 > [!CAUTION]
-> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/installing-python/) for information on installing Python for use with MobiFlight.
-
-> [!NOTE]  
-> **Remarks WinWing CDUs for current BETA 10.5.2.4**
-> * Do not run SimAppPro in parallel. After using SimAppPro unplug and replug device to USB port.
-> * Be aware, only default font is supported.
-> * [Supported Aircraft](https://github.com/MobiFlight/MobiFlight-Connector/wiki/WinWing-CDU-supported-aircraft)
-> * [Developer instructions](https://github.com/MobiFlight/MobiFlight-Connector/wiki/WinWing-CDU-developer-instructions)
+> ## This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/installing-python/) for information on installing Python for use with MobiFlight.
 
 Python is the external MobiFlight scripting language, e.g. needed to connect custom aircraft APIs to the WinWing CDUs.
 
