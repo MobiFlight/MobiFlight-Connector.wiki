@@ -1,5 +1,5 @@
 > [!CAUTION]
-> ## This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/installing-python/) for information on installing Python for use with MobiFlight.
+> # This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/guides/installing-python/) for information on installing Python for use with MobiFlight.
 
 Python is the external MobiFlight scripting language, e.g. needed to connect custom aircraft APIs to the WinWing CDUs.
 
