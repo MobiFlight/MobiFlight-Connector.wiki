@@ -1,5 +1,8 @@
 # Using VKB controllers with MobiFlight
 
+> [!CAUTION]
+> This guide is obsolete. See the [updated guide](https://docs.mobiflight.com/game-controllers/vkb/) for information on configuring VKB controllers for use in MobiFlight.
+
 To control LEDs on VKB controllers and get the best encoder experience, you need version 10.4 or newer of MobiFlight connector.
 
 ## TL;DR Quick Start
