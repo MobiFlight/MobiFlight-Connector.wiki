@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This page is no longer maintained. For current information see the [MobiFlight documentation website](https://docs.mobiflight.com/features/command-line-parameters/).
+
 There is a set of command line parameters that you can use to control MobiFlight Connector's start up behavior:
 
 ### Auto-load config file
