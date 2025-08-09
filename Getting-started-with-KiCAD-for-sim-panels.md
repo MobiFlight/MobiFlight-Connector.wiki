@@ -24,8 +24,9 @@ So we can identify the following connections:
 - MIC COM2
 - MIC EXT
 
-Three positions for each:
-- AUTO
+Most 3-position toggle switches are ON-OFF-ON type, so they use 2 pins each. We can also just choose to ignore the SPEAKER and use two position toggles, which would work fine as an audio panel, most people use a headset anyway. But we can wire them both here just to cover the case of three position switces.
+
+- AUTO (SPEAKER and PHONE)
 - COM1
 - COM2
 - NAV1
@@ -33,14 +34,16 @@ Three positions for each:
 - ADF
 - DME
 - MKR audio
-- Marker lights brightness / test
+- Marker lights brightness
 
 And the leds:
 - Inner marker
 - Middle marker
 - Outer marker
 
-Most 3-position toggle switches are ON-OFF-ON type, so they use 2 pins. Lets edit the schema and lay this out. When you doubleclick the schema in KiCAD main window, you get the schema editor with an empty page. Lets click the "Add symbol" tool.
+So GND, 21 switch pins and 3 leds would be 1 + 21 + 3 = 25 pins for the IDC connector if I calculated right.
+
+Lets edit the schema and lay this out. When you doubleclick the schema in KiCAD main window, you get the schema editor with an empty page. Lets click the "Add symbol" tool.
 
 <img width="533" height="431" alt="image" src="https://github.com/user-attachments/assets/ddf44ef5-b50a-45dc-b8f3-b4d098330ee2" />
 
@@ -58,4 +61,23 @@ You can pick a footprint from the selector that says "No default footprint" by d
 
 But now we want the regular 5mm leds in this case, since the panel has clearly space for them. There are two main categories for footprints: SMD (surface mount) and THT (through-hole). Look up "LED THT 5mm" that is the most common basic LED. That'll do great here.
 
-Lets place those three leds, click three times on the schematic page.
+Make sure the "Place repeated copies" is checked, and lets place those three leds. Click three times on the schematic page.
+
+<img width="437" height="164" alt="image" src="https://github.com/user-attachments/assets/136cec1e-ccd2-47a8-ab9a-833d13747fb2" />
+
+Next we need the IDC connector. Lets look up "IDC". Searching for "IDC" does not really work, because the schematic symbols are _logical_ components, and the IDC connector is a _footprint_ type, so we cannot find it with symbol search. On the schematic a pin header and a IDC connection, or a parallel port connector are the same: just pins grouped into a connector of whatever type defined by the footprint. 
+
+But since the IDC connector is two rows of pins, lets search for "conn_02x25" instead. And under there we see "Connector_Generic" and specifically _Conn_02x25_Odd. Great. Except not, we get twice as many pins as we wanted, and a huge connector. 
+
+The naming convention for connectors is based on the number of _rows_ instead of total number of pins! So lets try again with 02x13 (26 pins) and we will find what we want. Two things to consider here:
+
+- There are different pin layouts for 2x13, what I usually like to use is the "odd / even", so the pin numbering is based on the pins on the flat cable, there are also symbols where the pins just walk around the connector like you would walk around a building. Either work, but for now lets choose the "odd even" version.
+- The footprint selector now has IDC connectors since it is a two row connector! Lets pick "IDC header 2x13 P2.54mm vertical"
+
+<img width="763" height="930" alt="image" src="https://github.com/user-attachments/assets/42f90c11-1ac1-49ad-b905-280368f1e07c" />
+
+We now found our connector, how cool is that? Lets add it!
+
+<img width="318" height="358" alt="image" src="https://github.com/user-attachments/assets/58082207-ba9a-42ba-ab16-a90a10b93cec" />
+
+
