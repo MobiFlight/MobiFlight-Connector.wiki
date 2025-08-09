@@ -52,9 +52,10 @@ We are laying out _symbols_ at this point, so we need to think of functionality.
 
 Lets look. You get the "Choose symbol" window that has a ton of components that KiCAD comes with. Lets look up the led first. Typing "LED" in the search field, we see "LED" under "Device" category, this is what we want, and on the right side we have options to select footprints. These are  two things: The _symbol_ is in your _schematic_, and the _footprint_ is what gets placed on the PCB.
 
-<img width="880" height="764" alt="image" src="https://github.com/user-attachments/assets/23b72b88-a6ba-4d5f-9348-9115fcb146fb" />
-
+<img width="765" height="696" alt="image" src="https://github.com/user-attachments/assets/ab782267-806e-4344-8d5f-41c0eb2a8a14" />
 
 You can pick a footprint from the selector that says "No default footprint" by default. But if you are unsure, just don't pick any at this point, the footprints can be changed later. Sometimes we also need to create our own, which is not impossibly hard either. 
 
 But now we want the regular 5mm leds in this case, since the panel has clearly space for them. There are two main categories for footprints: SMD (surface mount) and THT (through-hole). Look up "LED THT 5mm" that is the most common basic LED. That'll do great here.
+
+Lets place those three leds, click three times on the schematic page.
