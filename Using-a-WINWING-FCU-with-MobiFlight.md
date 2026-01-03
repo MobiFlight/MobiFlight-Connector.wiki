@@ -1,4 +1,4 @@
-> [!WARNING]
+> [!CAUTION]
 > This page is no longer maintained. [See the Mobiflight documentation for the latest information](https://docs.mobiflight.com/game-controllers/winwing/).
 
 # Using a WINWING FCU with MobiFlight
