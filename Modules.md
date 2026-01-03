@@ -1,3 +1,6 @@
+> [!CAUTION]
+> This page is no longer maintained. [See the MobiFlight documentation for the current list of supported boards](https://docs.mobiflight.com/boards/).
+
 ## Compatible Arduino Modules
 
 There is a wide range of Arduino module types available on the market, but not all modules are supported by MobiFlight. Please use the following information to make the right choice when buying an arduino module. Especially, take a look at the list of boards that are not supported - names of the Arduino boards are sometimes very similar, so double-check that when ordering your board.
