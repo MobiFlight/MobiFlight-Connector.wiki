@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is no longer maintained. [See the Mobiflight documentation for the latest information](https://docs.mobiflight.com/game-controllers/winwing/).
+
 # Using a WINWING FCU with MobiFlight
 
 1. [Download and install MobiFlight](https://www.mobiflight.com/en/download.html).  For MSFS2020, you will need Mobiflight version 10.3.0 or later.  For use with MSFS2024, you will need the Beta version 10.4.0.1 or later. 
